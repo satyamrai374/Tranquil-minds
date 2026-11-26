@@ -8,6 +8,37 @@ $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Our Treatments';
 $hero_cta2_link   = '#treatments';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "Mental Health Conditions Treated at Tranquil Minds",
+      "url": "https://tranquilmindsmentalhealth.com/conditions.php",
+      "about": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Conditions We Treat", "item": "https://tranquilmindsmentalhealth.com/conditions.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What mental health conditions does Tranquil Minds treat in Monticello, MN?", "acceptedAnswer": {"@type": "Answer", "text": "Tranquil Minds treats Major Depressive Disorder, Treatment-Resistant Depression, Anxiety Disorders, OCD, PTSD, ADHD/ADD, Bipolar Disorder, Postpartum Depression, Adolescent Mental Health (15+), Sleep Disorders, Chronic Pain, and Smoking Cessation."}},
+        {"@type": "Question", "name": "What if I am experiencing more than one condition at the same time?", "acceptedAnswer": {"@type": "Answer", "text": "Co-occurring conditions like anxious depression or ADHD with anxiety are very common. Our psychiatric evaluation looks at the whole picture to build one coordinated treatment plan."}},
+        {"@type": "Question", "name": "Do I need a referral to be evaluated?", "acceptedAnswer": {"@type": "Answer", "text": "No referral is needed. You can book a free 15-minute consultation online or call 612-429-8280 to get started."}}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -68,13 +99,20 @@ $hero_cta2_link   = '#treatments';
                 <?php endforeach; ?>
             </div>
 
-            <!-- Reassurance note -->
-            <div class="mt-12 max-w-3xl mx-auto fade-in-section">
+            <!-- Reassurance note & quick screening links -->
+            <div class="mt-12 max-w-4xl mx-auto fade-in-section space-y-5">
                 <div class="flex items-start gap-4 bg-white border border-primary/8 rounded-2xl px-6 py-5 shadow-sm">
                     <svg class="w-6 h-6 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                     <p class="text-sm text-gray-600 leading-relaxed">
                         <span class="font-bold text-primary">Not sure where you fit?</span> That’s completely okay. Many people experience more than one of these at once. Reach out for a free consultation and we’ll help you find the right path.
                     </p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="depression-assessment.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Take 2-Min PHQ-9 Self-Test &rarr;</a>
+                    <a href="creyos.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD &amp; Cognitive Testing &rarr;</a>
+                    <a href="insurance.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance Plans &rarr;</a>
+                    <a href="locations.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">68+ Minnesota Areas Served &rarr;</a>
+                    <a href="faq.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Read Full FAQ &rarr;</a>
                 </div>
             </div>
         </div>

@@ -41,6 +41,127 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
     <meta name="description" content="<?php echo $page_description; ?>">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tranquilmindsmentalhealth.com/psychiatry/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Compassionate Psychiatry &amp; Medication Management | Monticello &amp; MN Telehealth">
+    <meta property="og:description" content="Board-certified psychiatric care, collaborative medication management, and non-medication options in Monticello, MN and via Telehealth statewide. Seen within days, not months.">
+    <meta property="og:url" content="https://tranquilmindsmentalhealth.com/psychiatry/">
+    <meta property="og:image" content="https://tranquilmindsmentalhealth.com/assets/hero_image.jpg">
+    <meta property="og:site_name" content="Tranquil Minds Mental Health">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Compassionate Psychiatry &amp; Medication Management | Tranquil Minds MN">
+    <meta name="twitter:description" content="Fast-access psychiatry, personalized medication management, and FDA-cleared NeuroStar TMS in Monticello &amp; Minnesota Telehealth.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://tranquilmindsmentalhealth.com/#clinic",
+          "name": "Tranquil Minds Mental Health",
+          "url": "https://tranquilmindsmentalhealth.com/",
+          "telephone": "+1-612-429-8280",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "154 E Broadway St, Suite 2",
+            "addressLocality": "Monticello",
+            "addressRegion": "MN",
+            "postalCode": "55362",
+            "addressCountry": "US"
+          },
+          "areaServed": {
+            "@type": "State",
+            "name": "Minnesota"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "08:00",
+              "closes": "17:00"
+            }
+          ],
+          "sameAs": [
+            "https://neurostar.com/",
+            "https://www.facebook.com/tranquilmindsmentalhealthmn",
+            "https://www.instagram.com/tranquilmindsmentalhealth"
+          ]
+        },
+        {
+          "@type": "MedicalWebPage",
+          "@id": "https://tranquilmindsmentalhealth.com/psychiatry/#webpage",
+          "url": "https://tranquilmindsmentalhealth.com/psychiatry/",
+          "name": "Psychiatry & Medication Management | Tranquil Minds Mental Health MN",
+          "description": "Board-certified psychiatric care, collaborative medication management, and Telehealth psychiatry in Monticello, MN and statewide across Minnesota.",
+          "about": {
+            "@id": "https://tranquilmindsmentalhealth.com/#clinic"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://tranquilmindsmentalhealth.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Psychiatry & Medication Management",
+              "item": "https://tranquilmindsmentalhealth.com/psychiatry/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will I be forced to take medication?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely not. Psychiatric care is a collaborative partnership. During your evaluation, we discuss all available options—including non-medication interventions like Neurostar® TMS therapy, lifestyle modifications, and psychotherapy. You are always in control of your treatment decisions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly can I be seen for an appointment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Unlike large hospital systems with 3 to 6-month waitlists, we strive to offer appointments within the same week. When you submit your consultation request, our coordinator will reach out promptly to find a time that works best for your schedule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer Telehealth video appointments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes! We provide secure, HIPAA-compliant telehealth psychiatry appointments for patients residing anywhere in Minnesota, as well as in-person appointments at our welcoming clinic in Monticello, MN."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you take over management of my existing prescriptions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. If you are transitioning from another provider or feel your current medications aren't working as well as they should, we perform a thorough review, optimize doses, eliminate unnecessary prescriptions, and ensure smooth continuation of your care."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What age groups do you treat?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We treat adolescents (ages 15 and older) and adults. We specialize in adolescent anxiety, ADHD, and school stress, as well as adult mood, trauma, and depressive disorders."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../assets/logo/Tranquil-logo.png">

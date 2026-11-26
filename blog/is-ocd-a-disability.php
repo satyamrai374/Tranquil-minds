@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'OCD';
 $page_title       = "Is OCD a Disability? Legal Rights, ADA & Benefits Guide";
 $page_description = "Is OCD a disability? Yes. Learn how severe OCD qualifies under the ADA, Social Security Blue Book 12.06, common symptoms, diagnosis, and care in Monticello, MN.";
 $hero_title       = 'Is OCD a Disability?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Legal Rights, ADA &amp; Clinical Guide.</span>';
@@ -390,6 +391,19 @@ $hero_cta2_link   = '#content';
                                     Call 612-429-8280
                                 </a>
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- Related Care & Guides -->
+                    <div class="not-prose mt-8 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related OCD Treatment &amp; Guides</h3>
+                        <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
+                            <a href="../ocd.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">OCD Treatment Overview</a>
+                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS for OCD</a>
+                            <a href="../ocd-treatment-monticello-mn.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">OCD Care in Monticello</a>
+                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy &amp; ERP</a>
+                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                            <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Book Free Consult &rarr;</a>
                         </div>
                     </div>
 

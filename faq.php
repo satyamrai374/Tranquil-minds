@@ -8,11 +8,7 @@ $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Contact Us';
 $hero_cta2_link   = 'contact.php';
-?>
-<?php include 'header.php'; ?>
-<?php include 'hero-service.php'; ?>
 
-    <?php
     $faqGroups = [
         [
             'id'    => 'getting-started',
@@ -85,7 +81,40 @@ $hero_cta2_link   = 'contact.php';
             ],
         ],
     ];
-    ?>
+
+$faq_entities = [];
+foreach ($faqGroups as $fg) {
+    foreach ($fg['items'] as $fi) {
+        $faq_entities[] = [
+            '@type' => 'Question',
+            'name' => html_entity_decode(strip_tags($fi['q']), ENT_QUOTES, 'UTF-8'),
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => html_entity_decode(strip_tags($fi['a']), ENT_QUOTES, 'UTF-8'),
+            ],
+        ];
+    }
+}
+$faq_schema_json = json_encode([
+    '@context' => 'https://schema.org',
+    '@graph' => [
+        [
+            '@type' => 'FAQPage',
+            'mainEntity' => $faq_entities,
+        ],
+        [
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => [
+                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://tranquilmindsmentalhealth.com/'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Frequently Asked Questions', 'item' => 'https://tranquilmindsmentalhealth.com/faq.php'],
+            ],
+        ],
+    ],
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+$page_schema = '<script type="application/ld+json">' . $faq_schema_json . '</script>';
+?>
+<?php include 'header.php'; ?>
+<?php include 'hero-service.php'; ?>
 
     <!-- ===== JUMP NAV ===== -->
     <section class="py-12 bg-[#FAFAFF] relative overflow-hidden">
@@ -105,6 +134,22 @@ $hero_cta2_link   = 'contact.php';
                 <?php foreach ($faqGroups as $g): ?>
                 <a href="#<?php echo $g['id']; ?>" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-primary text-sm font-bold hover:bg-primary hover:text-white hover:border-primary transition-all duration-300"><?php echo $g['label']; ?></a>
                 <?php endforeach; ?>
+            </div>
+
+            <!-- Deep-Dive Service & Resource Links -->
+            <div class="max-w-3xl mx-auto mt-14 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7 fade-in-section">
+                <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore Detailed Clinical Guides</h3>
+                <p class="text-sm text-gray-500 mb-4">Looking for deeper answers on a specific therapy, insurance plan, or screening tool?</p>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS</a>
+                    <a href="what-is-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">What Is TMS Therapy?</a>
+                    <a href="medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medication Management</a>
+                    <a href="psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy</a>
+                    <a href="creyos.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD Testing</a>
+                    <a href="insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                    <a href="conditions.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Conditions We Treat</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                </div>
             </div>
         </div>
     </section>
@@ -138,6 +183,22 @@ $hero_cta2_link   = 'contact.php';
                     </div>
                 </div>
                 <?php endforeach; ?>
+            </div>
+
+            <!-- Deep-Dive Service & Resource Links -->
+            <div class="max-w-3xl mx-auto mt-14 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7 fade-in-section">
+                <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore Detailed Clinical Guides</h3>
+                <p class="text-sm text-gray-500 mb-4">Looking for deeper answers on a specific therapy, insurance plan, or screening tool?</p>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS</a>
+                    <a href="what-is-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">What Is TMS Therapy?</a>
+                    <a href="medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medication Management</a>
+                    <a href="psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy</a>
+                    <a href="creyos.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD Testing</a>
+                    <a href="insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                    <a href="conditions.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Conditions We Treat</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                </div>
             </div>
         </div>
     </section>

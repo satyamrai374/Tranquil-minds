@@ -3,9 +3,52 @@ $page_schema = '
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalTherapy",
-  "name": "Psychotherapy",
-  "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php"
+  "@graph": [
+    {
+      "@type": "MedicalTherapy",
+      "name": "Psychotherapy (Talk Therapy & CBT)",
+      "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php",
+      "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
+      "provider": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Psychotherapy", "item": "https://tranquilmindsmentalhealth.com/psychotherapy.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is psychotherapy, exactly?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Psychotherapy — or talk therapy — is a collaborative process with a trained professional to help you understand your thoughts and emotions, work through challenges, and develop healthier ways of coping. It is confidential and tailored to you."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need therapy if I’m already on medication?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Many people benefit from both. Medication can ease symptoms while therapy helps you understand patterns and build lasting skills — together they often work better than either alone. It is entirely your choice."}
+        },
+        {
+          "@type": "Question",
+          "name": "What happens in the first session?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Mostly, we get to know each other. We will talk about what brought you in and what you are hoping for. There is no pressure to dive into anything you are not ready to share — it moves at your pace."}
+        },
+        {
+          "@type": "Question",
+          "name": "How long will I need to be in therapy?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It varies widely. Some people come for a few focused sessions, others for longer-term support. We will revisit your goals together and you are always in control of how long you continue."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is what I say kept private?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Therapy is confidential, within the standard legal and safety limits we will explain up front. Your privacy and trust are the foundation of the work."}
+        }
+      ]
+    }
+  ]
 }
 </script>
 ';
@@ -313,6 +356,19 @@ $hero_cta2_link   = '#approach';
                         </div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+
+                <!-- Related Services & Insurance Guides -->
+                <div class="mt-12 bg-white border border-primary/10 rounded-3xl p-7 fade-in-section">
+                    <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Care &amp; Coverage Guides</h3>
+                    <p class="text-sm text-gray-500 mb-4">Learn how insurance covers therapy in Minnesota and how psychotherapy pairs with our clinical services:</p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="blog/is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Is Psychotherapy Covered by Insurance?</a>
+                        <a href="blog/does-medicaid-cover-psychotherapy.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicaid Psychotherapy Coverage</a>
+                        <a href="medication-management.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medication Management</a>
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Verify Your Insurance</a>
+                    </div>
                 </div>
             </div>
         </div>

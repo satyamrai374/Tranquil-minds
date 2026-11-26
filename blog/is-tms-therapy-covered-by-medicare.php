@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "Is TMS Therapy Covered by Medicare? | TMS Therapy in Monticello MN";
 $page_description = "Discover if TMS therapy in Monticello, MN is covered by Medicare and what you can expect in terms of out-of-pocket costs with a psychiatrist in Monticello, MN.";
 $hero_title       = 'Medicare Coverage for TMS in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
@@ -18,6 +19,23 @@ $hero_cta2_link   = '#content';
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
                     
+                    <!-- Quick Answer / AEO Snapshot -->
+                    <div class="not-prose my-8 p-6 sm:p-8 bg-[#FAFAFF] border-2 border-primary/20 rounded-3xl shadow-sm">
+                        <div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest mb-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-accent animate-pulse"></span>
+                            Quick Answer for Patients &amp; Families
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Is TMS Therapy Covered by Medicare?</h2>
+                        <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                            <strong>Yes. Medicare Part B (and most Medicare Advantage Part C plans) covers NeuroStar® TMS therapy</strong> for eligible beneficiaries diagnosed with severe Major Depressive Disorder who have not achieved relief from prior antidepressant trials and psychotherapy. Tranquil Minds verifies your Medicare benefits and manages clinical documentation for you.
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
+                            <a href="../insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance-Covered TMS &rarr;</a>
+                            <a href="tms-cost-insurance.php" class="text-accent hover:underline">TMS Out-of-Pocket Costs &rarr;</a>
+                            <a href="#contact" class="text-accent hover:underline">Verify Medicare Benefits &rarr;</a>
+                        </div>
+                    </div>
+
                     <!-- Introduction section -->
                     <p class="lead text-xl text-primary font-medium mb-6">If you or a loved one is struggling with major depressive disorder and considering Transcranial Magnetic Stimulation (TMS) therapy, one of the most common questions is: <strong>"Will Medicare cover this treatment?"</strong></p>
                     <p>Fortunately, the short answer is yes. Medicare does cover TMS therapy, but there are specific eligibility criteria that must be met.</p>
@@ -258,6 +276,19 @@ $hero_cta2_link   = '#content';
                         </details>
                     </div>
 
+                    <!-- Related Care & Guides -->
+                    <div class="not-prose mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Insurance &amp; TMS Guides</h3>
+                        <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
+                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
+                            <a href="../insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Insurance-Covered TMS</a>
+                            <a href="tms-cost-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Cost With Insurance</a>
+                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="../treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Treatment-Resistant Depression</a>
+                            <a href="../depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -340,6 +371,19 @@ $hero_cta2_link   = '#content';
             "text": "While TMS has a high success rate, it is not a cure-all. If you do not experience significant improvement after a full course of treatment, our clinical team will work with you to reassess your diagnosis and explore other options."
           }
         }
+      ]
+    }
+    </script>
+
+    <!-- 3. BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Is TMS Therapy Covered by Medicare?", "item": "https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare.php"}
       ]
     }
     </script>

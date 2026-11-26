@@ -8,6 +8,45 @@ $hero_cta1_text   = 'Verify Your Insurance';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Call 612-429-8280';
 $hero_cta2_link   = 'tel:+16124298280';
+
+$faqs = [
+    ['q' => 'How do I know if you accept my insurance?', 'a' => 'The simplest way is to reach out — share your plan details and our team will verify your specific coverage and benefits before your first visit.'],
+    ['q' => 'Do you handle pre-authorization?', 'a' => 'Yes. We manage the entire pre-authorization process with your insurer so you don\'t have to navigate it alone.'],
+    ['q' => 'Is Neurostar® TMS covered by insurance?', 'a' => 'Often, yes. Most major insurers, including Medicare, cover TMS for treatment-resistant depression. We\'ll confirm your coverage and handle the authorization.'],
+    ['q' => 'What if my plan isn\'t listed?', 'a' => 'We work with many plans beyond those shown. Get in touch and we\'ll check whether we can work with your specific insurance.'],
+    ['q' => 'What if I don\'t have insurance?', 'a' => 'We offer self-pay options and are happy to discuss ways to make care affordable. Please reach out so we can find a solution that works for you.'],
+];
+
+$ins_faq_entities = [];
+foreach ($faqs as $f) {
+    $ins_faq_entities[] = [
+        '@type' => 'Question',
+        'name' => $f['q'],
+        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']],
+    ];
+}
+$page_schema = '<script type="application/ld+json">' . json_encode([
+    '@context' => 'https://schema.org',
+    '@graph' => [
+        [
+            '@type' => 'WebPage',
+            'name' => 'Insurance & Coverage | Tranquil Minds Mental Health',
+            'url' => 'https://tranquilmindsmentalhealth.com/insurance.php',
+            'about' => ['@id' => 'https://tranquilmindsmentalhealth.com/#clinic'],
+        ],
+        [
+            '@type' => 'FAQPage',
+            'mainEntity' => $ins_faq_entities,
+        ],
+        [
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => [
+                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://tranquilmindsmentalhealth.com/'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Insurance & Coverage', 'item' => 'https://tranquilmindsmentalhealth.com/insurance.php'],
+            ],
+        ],
+    ],
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -140,15 +179,7 @@ $hero_cta2_link   = 'tel:+16124298280';
                     <h2 class="text-4xl md:text-5xl text-primary leading-tight" style="font-family: 'Bauhaus Soft', cursive;">Insurance Questions</h2>
                 </div>
                 <div class="space-y-4 fade-in-section">
-                    <?php
-                    $faqs = [
-                        ['q' => 'How do I know if you accept my insurance?', 'a' => 'The simplest way is to reach out — share your plan details and our team will verify your specific coverage and benefits before your first visit.'],
-                        ['q' => 'Do you handle pre-authorization?', 'a' => 'Yes. We manage the entire pre-authorization process with your insurer so you don\'t have to navigate it alone.'],
-                        ['q' => 'Is Neurostar® TMS covered by insurance?', 'a' => 'Often, yes. Most major insurers, including Medicare, cover TMS for treatment-resistant depression. We\'ll confirm your coverage and handle the authorization.'],
-                        ['q' => 'What if my plan isn\'t listed?', 'a' => 'We work with many plans beyond those shown. Get in touch and we\'ll check whether we can work with your specific insurance.'],
-                        ['q' => 'What if I don\'t have insurance?', 'a' => 'We offer self-pay options and are happy to discuss ways to make care affordable. Please reach out so we can find a solution that works for you.'],
-                    ];
-                    foreach ($faqs as $f): ?>
+                    <?php foreach ($faqs as $f): ?>
                     <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                         <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
                             <span class="text-primary font-bold text-base md:text-lg"><?php echo $f['q']; ?></span>
@@ -159,6 +190,19 @@ $hero_cta2_link   = 'tel:+16124298280';
                         <div class="px-6 pb-6 -mt-1"><p class="text-gray-500 text-base leading-relaxed"><?php echo $f['a']; ?></p></div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+
+                <!-- Related Coverage Guides -->
+                <div class="mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7 fade-in-section">
+                    <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">In-Depth Insurance &amp; Cost Guides</h3>
+                    <p class="text-sm text-gray-500 mb-4">Explore detailed eligibility criteria, copay expectations, and prior authorization guides:</p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance-Covered TMS Guide</a>
+                        <a href="blog/is-tms-therapy-covered-by-medicare.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare TMS Coverage</a>
+                        <a href="blog/tms-cost-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How Much Does TMS Cost?</a>
+                        <a href="blog/is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy Insurance Guide</a>
+                        <a href="blog/does-medicaid-cover-psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicaid Psychotherapy Benefits</a>
+                    </div>
                 </div>
             </div>
         </div>

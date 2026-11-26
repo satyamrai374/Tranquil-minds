@@ -149,6 +149,7 @@ $hero_cta1_text   = 'How TMS Treats Depression';
 $hero_cta1_link   = '#science';
 $hero_cta2_text   = 'Book Consultation';
 $hero_cta2_link   = '#contact';
+$default_condition = 'Depression';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -165,6 +166,26 @@ $hero_cta2_link   = '#contact';
             <span class="text-primary font-semibold">Depression TMS</span>
         </div>
     </div>
+
+    <!-- ===== AEO AT-A-GLANCE SNAPSHOT ===== -->
+    <section class="bg-[#FAFAFF] pt-8 pb-2">
+        <div class="container mx-auto px-6">
+            <div class="bg-white border border-primary/10 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                    <div class="max-w-3xl">
+                        <span class="inline-block text-xs font-bold uppercase tracking-widest text-accent mb-2">At a Glance · Certified NeuroStar® TMS &amp; Psychiatric Care · Buffalo, MN</span>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                            <strong>Serving Buffalo, MN from 154 E Broadway St, Suite 2, Monticello, MN 55362:</strong> FDA-cleared, non-invasive 19-minute outpatient NeuroStar® TMS sessions with zero downtime (83% clinical response rate, 62% remission rate for adult depression), in-network with most major Minnesota health plans and scheduled within days—not months.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 flex-shrink-0">
+                        <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
+                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ===== CLINICAL FOCUS ===== -->
     <section id="science" class="py-16 bg-[#FAFAFF] relative overflow-hidden">
@@ -212,7 +233,7 @@ $hero_cta2_link   = '#contact';
                                 <strong>2. Emotional Numbness:</strong> The pills took away extreme sadness, but also erased joy, excitement, and motivation.
                             </div>
                             <div class="p-3 bg-[#FAFAFF] rounded-xl border border-primary/5">
-                                <strong>3. Unrelenting Brain Fog:</strong> Fatigue and memory issues make simple tasks feel overwhelming. Test cognitive vitality with <a href="creyos-cognitive-testing.php" class="text-accent hover:underline font-semibold">Creyos testing</a>.
+                                <strong>3. Unrelenting Brain Fog:</strong> Fatigue and memory issues make simple tasks feel overwhelming. Test cognitive vitality with <a href="creyos.php" class="text-accent hover:underline font-semibold">Creyos testing</a>.
                             </div>
                         </div>
 
@@ -245,7 +266,7 @@ $hero_cta2_link   = '#contact';
                         <li>• Success drops below 15% after 2 trials</li>
                         <li>• Requires continuous daily medication</li>
                     </ul>
-                    <a href="psychiatry.php" class="text-accent font-bold text-xs hover:underline">Psychiatric Medication Review &rarr;</a>
+                    <a href="medication-management.php" class="text-accent font-bold text-xs hover:underline">Psychiatric Medication Review &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">NeuroStar® TMS Therapy</h3>
@@ -334,7 +355,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Many patients successfully taper down or discontinue medications after achieving remission under the direct guidance of Roxanne DoBrava, PMHNP-BC. Others maintain a lower dosage to preserve optimal emotional wellness. Learn about our <a href="psychiatry.php" class="text-accent hover:underline">psychiatric medication management</a>.
+                            Many patients successfully taper down or discontinue medications after achieving remission under the direct guidance of Roxanne DoBrava, PMHNP-BC. Others maintain a lower dosage to preserve optimal emotional wellness. Learn about our <a href="medication-management.php" class="text-accent hover:underline">psychiatric medication management</a>.
                         </div>
                     </div>
                 </div>
@@ -384,4 +405,30 @@ $hero_cta2_link   = '#contact';
         </div>
     </section>
 
+
+    <!-- ===== RELATED GUIDES & INTERNAL LINKS ===== -->
+    <section class="py-12 bg-white border-t border-primary/10">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="bg-cream rounded-3xl p-8 border border-primary/10">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-accent">Next Steps for Buffalo, MN Patients</span>
+                        <h3 class="text-2xl text-primary mt-1" style="font-family: 'Bauhaus Soft', cursive;">Explore Clinical Programs, Coverage &amp; Guides</h3>
+                    </div>
+                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="depression.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
+                    <a href="tms-adults.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
+                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                </div>
+            </div>
+        </div>
+    </section>
 <?php include 'footer.php'; ?>

@@ -1,11 +1,38 @@
 <?php
+$default_condition = 'Adolescent Mental Health';
 $page_schema = '
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalTherapy",
-  "name": "TMS for Adolescents",
-  "url": "https://tranquilmindsmentalhealth.com/tms-adolescents.php"
+  "@graph": [
+    {
+      "@type": "MedicalTherapy",
+      "name": "NeuroStar® TMS Therapy for Adolescents (Ages 15-21)",
+      "url": "https://tranquilmindsmentalhealth.com/tms-adolescents.php",
+      "recognizingAuthority": {"@type": "Organization", "name": "U.S. Food and Drug Administration (FDA)"},
+      "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
+      "indication": ["Adolescent Major Depressive Disorder (Ages 15-21)"],
+      "provider": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"},
+        {"@type": "ListItem", "position": 3, "name": "TMS for Adolescents", "item": "https://tranquilmindsmentalhealth.com/tms-adolescents.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What ages is TMS approved for?", "acceptedAnswer": {"@type": "Answer", "text": "Neurostar® TMS is FDA-cleared as an add-on treatment for depression in adolescents ages 15 to 21. We will confirm it is the right fit during a consultation."}},
+        {"@type": "Question", "name": "Is TMS safe for teenagers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. TMS is non-invasive, drug-free, and well tolerated. The most common side effect is mild scalp discomfort that usually fades after the first week."}},
+        {"@type": "Question", "name": "Will it interfere with school?", "acceptedAnswer": {"@type": "Answer", "text": "Very little. Sessions are short (about 19 minutes) with no downtime, so most teens fit them around school and activities."}},
+        {"@type": "Question", "name": "Are parents involved?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. We keep families informed and involved throughout, while creating a supportive, respectful space for your teen."}},
+        {"@type": "Question", "name": "Is it covered by insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Many plans cover TMS for depression. Our team will help you verify your specific benefits."}}
+      ]
+    }
+  ]
 }
 </script>
 ';
@@ -300,6 +327,16 @@ $hero_cta2_link   = '#how';
                         <div class="px-6 pb-6 -mt-1"><p class="text-gray-500 text-base leading-relaxed"><?php echo $f['a']; ?></p></div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+                <div class="mt-10 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-6 fade-in-section">
+                    <div class="text-xs font-bold uppercase tracking-widest text-primary/60 mb-3">Related Teen Care &amp; Guides</div>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="adolescent-mental-health.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Adolescent Mental Health</a>
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Overview</a>
+                        <a href="blog/is-neurostar-tms-therapy-safe.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Adolescent TMS Safety</a>
+                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage</a>
+                        <a href="adolescent-tms-therapy-monticello-mn.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Monticello Teen TMS</a>
+                    </div>
                 </div>
             </div>
         </div>

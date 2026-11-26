@@ -510,6 +510,19 @@ HTML;
                         This article is for general educational purposes and is not insurance, legal, or medical advice. Coverage varies by plan; please confirm your benefits with your insurer or our care team.
                     </p>
 
+                    <!-- Related Care & Guides -->
+                    <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Therapy &amp; Insurance Resources</h3>
+                        <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
+                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy Services</a>
+                            <a href="does-medicaid-cover-psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Does Medicaid Cover Psychotherapy?</a>
+                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
+                            <a href="../medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Book Free Consult &rarr;</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -620,6 +633,18 @@ HTML;
           "name": "Can I use my HSA or FSA to pay for therapy?",
           "acceptedAnswer": { "@type": "Answer", "text": "Generally, yes. Psychotherapy to treat a diagnosed mental health condition is typically a qualified medical expense, so you can use HSA or FSA funds for copays, coinsurance, and deductible costs." }
         }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Is Psychotherapy Covered by Insurance?", "item": "https://tranquilmindsmentalhealth.com/blog/is-psychotherapy-covered-by-insurance"}
       ]
     }
     </script>

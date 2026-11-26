@@ -1,20 +1,36 @@
 <?php
+$default_condition = 'Depression';
 $page_schema = '
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalCondition",
-  "name": "Depression",
-  "possibleTreatment": [
+  "@graph": [
     {
-      "@type": "MedicalTherapy",
-      "name": "Transcranial Magnetic Stimulation (TMS)",
-      "url": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"
+      "@type": "MedicalCondition",
+      "name": "Major Depressive Disorder (Depression)",
+      "possibleTreatment": [
+        {"@type": "MedicalTherapy", "name": "Transcranial Magnetic Stimulation (TMS)", "url": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"},
+        {"@type": "MedicalTherapy", "name": "Medication Management", "url": "https://tranquilmindsmentalhealth.com/medication-management.php"},
+        {"@type": "MedicalTherapy", "name": "Psychotherapy", "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php"}
+      ]
     },
     {
-      "@type": "MedicalTherapy",
-      "name": "Psychotherapy",
-      "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Conditions We Treat", "item": "https://tranquilmindsmentalhealth.com/conditions.php"},
+        {"@type": "ListItem", "position": 3, "name": "Depression Treatment", "item": "https://tranquilmindsmentalhealth.com/depression.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How do I know if it\'s depression or just a rough patch?", "acceptedAnswer": {"@type": "Answer", "text": "If symptoms like low mood, fatigue, or loss of interest have lasted most days for two weeks or more — and they are affecting your work, relationships, or daily life — it is worth talking to a professional. A free consultation is a low-pressure first step to find out."}},
+        {"@type": "Question", "name": "What if antidepressants haven\'t worked for me before?", "acceptedAnswer": {"@type": "Answer", "text": "You are not out of options. Treatment-resistant depression is one of our areas of focus. Therapies like Neurostar® TMS work differently than traditional medication, and a fresh look at your plan can help many people who have not found relief elsewhere."}},
+        {"@type": "Question", "name": "Is TMS therapy painful or does it require sedation?", "acceptedAnswer": {"@type": "Answer", "text": "No. Neurostar® TMS is non-invasive and requires no sedation. You stay fully awake and alert, sessions last about 20–40 minutes, and most people return to their normal day immediately afterward."}},
+        {"@type": "Question", "name": "Do you accept insurance?", "acceptedAnswer": {"@type": "Answer", "text": "We accept most major insurance plans, and many depression treatments — including TMS — are covered. During your consultation we will help you verify your specific benefits."}},
+        {"@type": "Question", "name": "How soon will I start to feel better?", "acceptedAnswer": {"@type": "Answer", "text": "Every person and treatment is different. Some options work gradually over several weeks, while others act more rapidly. We will set clear expectations for your specific plan and track your progress closely."}}
+      ]
     }
   ]
 }
@@ -59,7 +75,7 @@ $hero_cta2_link = '#treatments';
                     </p>
 
                     <!-- Key points -->
-                    <div class="space-y-3">
+                    <div class="space-y-3 mb-7">
                         <?php
                         $points = [
                             'A medical condition rooted in brain chemistry — not a personal failing',
@@ -74,6 +90,18 @@ $hero_cta2_link = '#treatments';
                             <span class="text-gray-700 text-base leading-relaxed"><?php echo $pt; ?></span>
                         </div>
                         <?php endforeach; ?>
+                    </div>
+
+                    <!-- AEO Quick-Action Strip -->
+                    <div class="bg-white border border-primary/10 rounded-2xl p-5 shadow-sm flex flex-wrap items-center justify-between gap-4">
+                        <div class="text-xs text-gray-600">
+                            <strong class="text-primary block text-sm mb-0.5">Not sure if it’s clinical depression?</strong>
+                            Take our 2-minute PHQ-9 check or book a free consult
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="depression-assessment.php" class="px-4 py-2 bg-primary/8 text-primary rounded-full font-bold text-xs hover:bg-primary hover:text-white transition-colors">2-Min PHQ-9 Test</a>
+                            <a href="#contact" data-condition="Depression" class="condition-card px-4 py-2 bg-accent text-white rounded-full font-bold text-xs hover:bg-accent-light transition-colors">Book Free Consult &rarr;</a>
+                        </div>
                     </div>
                 </div>
 
@@ -448,6 +476,20 @@ $hero_cta2_link = '#treatments';
                         </div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+
+                <!-- Related Depression Guides & Care -->
+                <div class="mt-12 bg-white border border-primary/10 rounded-3xl p-7 fade-in-section">
+                    <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Depression Care &amp; Guides</h3>
+                    <div class="flex flex-wrap gap-2.5 mt-3">
+                        <a href="treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression</a>
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                        <a href="postpartum-depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Postpartum Depression</a>
+                        <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How NeuroStar TMS Works</a>
+                        <a href="blog/is-tms-therapy-covered-by-medicare.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare Coverage Guide</a>
+                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                    </div>
                 </div>
             </div>
         </div>

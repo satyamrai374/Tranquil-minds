@@ -4,10 +4,45 @@ $page_description = "Learn about Tranquil Minds Mental Health — a trusted ment
 $hero_title = 'Expert Psychiatrists in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN</span>';
 $hero_subtitle = 'At Tranquil Minds, we unite cutting-edge neuroscience with genuine compassion — so every patient walks away not just treated, but truly transformed.';
 $hero_badge = 'Our Story & Team';
-$hero_cta1_text = 'Meet Our Providers';
-$hero_cta1_link = '#team';
-$hero_cta2_text = 'Our Mission';
-$hero_cta2_link = '#mission';
+$hero_cta1_text = 'Book Free Consultation';
+$hero_cta1_link = '#contact';
+$hero_cta2_text = 'Meet Our Providers';
+$hero_cta2_link = '#team';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "name": "About Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/about.php",
+      "mainEntity": {
+        "@id": "https://tranquilmindsmentalhealth.com/#clinic"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Roxanne DoBrava",
+      "jobTitle": "Founder & Psychiatric Mental Health Nurse Practitioner",
+      "honorificSuffix": "APRN-CNP, PMHNP-BC",
+      "worksFor": {
+        "@id": "https://tranquilmindsmentalhealth.com/#clinic"
+      },
+      "knowsAbout": ["NeuroStar TMS Therapy", "Major Depressive Disorder", "Anxiety Disorders", "OCD", "Medication Management", "Psychotherapy"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://tranquilmindsmentalhealth.com/about.php"}
+      ]
+    }
+  ]
+}
+</script>
+';
 
 // Hidden for now — the figures and timeline dates are placeholders.
 // Flip either to true to bring the section back.
@@ -652,6 +687,24 @@ $show_story        = false;
                 <div class="flex items-center gap-2 text-gray-400 text-sm">
                     <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                     <span>6 Google Reviews</span>
+                </div>
+            </div>
+
+            <!-- AEO Clinic Snapshot & Contextual Links -->
+            <div class="mt-14 bg-[#FAFAFF] border border-primary/10 rounded-[2rem] p-8 md:p-10 fade-in-section">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="text-xs font-bold uppercase tracking-widest text-accent block mb-2">Clinic Summary</span>
+                        <h3 class="text-2xl md:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Why Patients Choose Tranquil Minds in Monticello, MN</h3>
+                        <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                            Led by board-certified Psychiatric Nurse Practitioner <strong>Roxanne DoBrava, APRN-CNP, PMHNP-BC</strong>, Tranquil Minds Mental Health provides <a href="neurostar-tms.php" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a>, <a href="medication-management.php" class="text-accent font-semibold hover:underline">medication management</a>, <a href="psychotherapy.php" class="text-accent font-semibold hover:underline">psychotherapy</a>, and <a href="creyos.php" class="text-accent font-semibold hover:underline">Creyos cognitive testing</a> at 154 East Broadway Street, Suite 2, Monticello, MN 55362 — serving Wright, Sherburne, Stearns, and Hennepin counties with <a href="insurance.php" class="text-accent font-semibold hover:underline">major insurance accepted</a>.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-5 flex flex-wrap gap-3 lg:justify-end">
+                        <a href="conditions.php" class="px-5 py-2.5 bg-white border border-primary/15 text-primary rounded-full text-xs font-bold hover:border-accent hover:text-accent transition-all">Conditions We Treat &rarr;</a>
+                        <a href="locations.php" class="px-5 py-2.5 bg-white border border-primary/15 text-primary rounded-full text-xs font-bold hover:border-accent hover:text-accent transition-all">68+ Areas Served &rarr;</a>
+                        <a href="#contact" class="px-6 py-2.5 bg-accent text-white rounded-full text-xs font-bold hover:bg-accent-light transition-all">Book Free Consultation</a>
+                    </div>
                 </div>
             </div>
         </div>

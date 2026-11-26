@@ -150,6 +150,7 @@ $hero_cta1_text   = 'Teen TMS Safety &amp; Evidence';
 $hero_cta1_link   = '#teen-safety';
 $hero_cta2_text   = 'Book Consultation';
 $hero_cta2_link   = '#contact';
+$default_condition = 'Adolescent Mental Health';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -166,6 +167,26 @@ $hero_cta2_link   = '#contact';
             <span class="text-primary font-semibold">Adolescent TMS</span>
         </div>
     </div>
+
+    <!-- ===== AEO AT-A-GLANCE SNAPSHOT ===== -->
+    <section class="bg-[#FAFAFF] pt-8 pb-2">
+        <div class="container mx-auto px-6">
+            <div class="bg-white border border-primary/10 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                    <div class="max-w-3xl">
+                        <span class="inline-block text-xs font-bold uppercase tracking-widest text-accent mb-2">At a Glance · Adolescent NeuroStar® TMS (Ages 15+) · Maple Grove, MN</span>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                            <strong>Serving Maple Grove, MN from 154 E Broadway St, Suite 2, Monticello, MN 55362:</strong> FDA-cleared as a first-line adjunct treatment for adolescents aged 15–21 with Major Depressive Disorder, delivered in brief 19-minute non-drug outpatient sessions so teens stay in school without systemic medication side effects.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 flex-shrink-0">
+                        <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
+                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ===== ADOLESCENT TMS SCIENCE SECTION ===== -->
     <section id="teen-safety" class="py-16 bg-[#FAFAFF] relative overflow-hidden">
@@ -216,7 +237,7 @@ $hero_cta2_link   = '#contact';
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-accent font-bold">✓</span>
-                                <span><a href="creyos-cognitive-testing.php" class="text-accent hover:underline">Creyos cognitive testing</a> to track memory and attention gains</span>
+                                <span><a href="creyos.php" class="text-accent hover:underline">Creyos cognitive testing</a> to track memory and attention gains</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-accent font-bold">✓</span>
@@ -251,7 +272,7 @@ $hero_cta2_link   = '#contact';
                         <li>• Can cause emotional detachment and apathy</li>
                         <li>• Difficult withdrawal symptoms if stopped</li>
                     </ul>
-                    <a href="psychiatry.php" class="text-accent font-bold text-xs hover:underline">Adolescent Medication Review &rarr;</a>
+                    <a href="medication-management.php" class="text-accent font-bold text-xs hover:underline">Adolescent Medication Review &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">NeuroStar® Teen TMS</h3>
@@ -340,7 +361,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            We utilize computerized <a href="creyos-cognitive-testing.php" class="text-accent hover:underline">Creyos cognitive testing</a> to assess memory, attention, response times, and executive function. This allows parents, teens, and our clinical team to monitor quantifiable improvements in mental sharpness as depressive symptoms lift.
+                            We utilize computerized <a href="creyos.php" class="text-accent hover:underline">Creyos cognitive testing</a> to assess memory, attention, response times, and executive function. This allows parents, teens, and our clinical team to monitor quantifiable improvements in mental sharpness as depressive symptoms lift.
                         </div>
                     </div>
                 </div>
@@ -390,4 +411,30 @@ $hero_cta2_link   = '#contact';
         </div>
     </section>
 
+
+    <!-- ===== RELATED GUIDES & INTERNAL LINKS ===== -->
+    <section class="py-12 bg-white border-t border-primary/10">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="bg-cream rounded-3xl p-8 border border-primary/10">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-accent">Next Steps for Maple Grove, MN Patients</span>
+                        <h3 class="text-2xl text-primary mt-1" style="font-family: 'Bauhaus Soft', cursive;">Explore Clinical Programs, Coverage &amp; Guides</h3>
+                    </div>
+                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="adolescent-mental-health.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adolescent Mental Health Care</a>
+                    <a href="tms-adolescents.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS for Adolescents (15+)</a>
+                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                </div>
+            </div>
+        </div>
+    </section>
 <?php include 'footer.php'; ?>

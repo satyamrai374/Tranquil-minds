@@ -9,6 +9,29 @@ $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Browse Resources';
 $hero_cta2_link   = '#articles';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "name": "Tranquil Minds Mental Health Blog & Clinical Resources",
+      "url": "https://tranquilmindsmentalhealth.com/blog/",
+      "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Clinical Guides", "item": "https://tranquilmindsmentalhealth.com/blog/"}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include __DIR__ . '/../header.php'; ?>
 <?php include __DIR__ . '/../hero-service.php'; ?>
@@ -36,8 +59,14 @@ $hero_cta2_link   = '#articles';
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <?php
                 $posts = [
+                    ['t' => 'TMS Therapy for Treatment-Resistant Depression: Success Rates &amp; What to Expect', 'cat' => 'TMS Therapy', 'read' => '8 min read', 'date' => 'Nov 26, 2026', 'excerpt' => 'Explore NeuroStar TMS therapy for treatment-resistant depression: 83% clinical response, 62% remission rates, 19-minute sessions, and MN insurance coverage.', 'link' => 'tms-therapy-for-treatment-resistant-depression.php', 'img' => '../assets/blog/tms-therapy-for-treatment-resistant-depression.png'],
+                    ['t' => 'TMS Therapy for Teenagers: FDA-Cleared Depression Treatment for Ages 15+', 'cat' => 'Adolescent Care', 'read' => '8 min read', 'date' => 'Nov 24, 2026', 'excerpt' => 'What Minnesota parents need to know about FDA-cleared NeuroStar TMS for teens ages 15–21—non-drug relief without school disruption or sedation.', 'link' => 'tms-therapy-for-teenagers-adolescent-depression.php', 'img' => '../assets/blog/tms-therapy-for-teenagers-adolescent-depression.png'],
+                    ['t' => 'Creyos Cognitive Testing for ADHD: How Objective Brain Testing Clarifies Diagnosis', 'cat' => 'ADHD Care', 'read' => '7 min read', 'date' => 'Nov 20, 2026', 'excerpt' => 'How Creyos digital assessments measure attention, working memory, and impulse control to clarify adult and teen ADHD vs. anxiety or burnout.', 'link' => 'creyos-cognitive-testing-for-adhd-diagnosis.php', 'img' => '../assets/blog/creyos-cognitive-testing-for-adhd-diagnosis.png'],
                     ['t' => 'Can Bipolar Disorder Be Managed Without Medication?', 'cat' => 'Bipolar Disorder', 'read' => '9 min read', 'date' => 'Nov 17, 2026', 'excerpt' => 'An honest, evidence-based guide to managing bipolar disorder: what therapy and lifestyle changes can do, why medication is usually the foundation, and how to make changes safely.', 'link' => 'can-bipolar-disorder-be-managed-without-medication.php', 'img' => '../assets/blog/can-bipolar-disorder-be-managed-without-medication.png'],
+                    ['t' => 'TMS Therapy vs. Antidepressants: Comparing Effectiveness, Side Effects &amp; Remission', 'cat' => 'TMS Therapy', 'read' => '8 min read', 'date' => 'Nov 12, 2026', 'excerpt' => 'Side-by-side comparison of NeuroStar TMS vs. oral antidepressants after multiple medication trials, covering remission odds, side effects, and insurance.', 'link' => 'tms-therapy-vs-antidepressants-comparison.php', 'img' => '../assets/blog/tms-therapy-vs-antidepressants-comparison.png'],
                     ['t' => 'Is Psychotherapy Covered by Insurance? What Patients Should Know', 'cat' => 'Psychotherapy', 'read' => '9 min read', 'date' => 'Nov 9, 2026', 'excerpt' => 'A patient-friendly guide to how private insurance, Medicare, and Medicaid cover psychotherapy, typical copays, session limits, and how to verify your therapy benefits in Minnesota.', 'link' => 'is-psychotherapy-covered-by-insurance.php', 'img' => '../assets/blog/is-psychotherapy-covered-by-insurance.png'],
+                    ['t' => 'What to Expect at Your First Psychiatry Appointment: A Calm, Step-by-Step Guide', 'cat' => 'Patient Guide', 'read' => '7 min read', 'date' => 'Nov 6, 2026', 'excerpt' => 'Everything you need to know before your first psychiatric evaluation in Monticello, MN or via Minnesota Telehealth—what to bring, questions asked, and 5–7 day scheduling.', 'link' => 'how-to-prepare-for-first-psychiatry-appointment.php', 'img' => '../assets/blog/how-to-prepare-for-first-psychiatry-appointment.png'],
+                    ['t' => 'Postpartum Depression Treatment Options: Therapy, Medication &amp; Non-Drug TMS Care', 'cat' => 'Perinatal Care', 'read' => '8 min read', 'date' => 'Nov 3, 2026', 'excerpt' => 'Compassionate pathways to maternal recovery including Telehealth therapy, careful medication review, and breastfeeding-compatible NeuroStar TMS.', 'link' => 'postpartum-depression-treatment-options-tms.php', 'img' => '../assets/blog/postpartum-depression-treatment-options-tms.png'],
                     ['t' => 'How Does NeuroStar TMS Work? Benefits &amp; Treatment Explained', 'cat' => 'TMS Therapy', 'read' => '9 min read', 'date' => 'Oct 19, 2026', 'excerpt' => 'A clinical guide to how NeuroStar® TMS uses targeted magnetic pulses to stimulate underactive brain pathways to relieve depression without medication, systemic side effects, or downtime.', 'link' => 'how-does-neurostar-tms-work.php', 'img' => '../assets/blog/how-does-neurostar-tms-work.png'],
                     ['t' => 'Is OCD a Disability? Legal Rights, ADA &amp; Benefits Guide', 'cat' => 'OCD Care', 'read' => '8 min read', 'date' => 'Oct 13, 2026', 'excerpt' => 'A clinical and legal guide on obsessive-compulsive disorder as a recognized disability, ADA workplace protections, Social Security benefits, and care in Monticello, MN.', 'link' => 'is-ocd-a-disability.php', 'img' => '../assets/blog/is-ocd-a-disability.png'],
                     ['t' => 'Is NeuroStar® TMS Therapy Safe? What to Know', 'cat' => 'TMS Therapy', 'read' => '9 min read', 'date' => 'Sep 25, 2026', 'excerpt' => 'An evidence-based clinical guide to NeuroStar TMS safety, FDA clearances, non-systemic benefits, side effects vs antidepressants, and patient care in Monticello, MN.', 'link' => 'is-neurostar-tms-therapy-safe.php', 'img' => '../assets/blog/is-neurostar-tms-therapy-safe.png'],
@@ -98,9 +127,13 @@ $hero_cta2_link   = '#articles';
                 $topics = [
                     ['t' => 'Conditions We Treat', 'link' => '../conditions.php'],
                     ['t' => 'Neurostar® TMS', 'link' => '../neurostar-tms.php'],
+                    ['t' => 'What Is TMS?', 'link' => '../what-is-tms-therapy.php'],
                     ['t' => 'Medication Management', 'link' => '../medication-management.php'],
                     ['t' => 'Psychotherapy', 'link' => '../psychotherapy.php'],
                     ['t' => 'Cognitive Testing', 'link' => '../creyos.php'],
+                    ['t' => '2-Min PHQ-9 Self-Test', 'link' => '../depression-assessment.php'],
+                    ['t' => 'Insurance & Coverage', 'link' => '../insurance.php'],
+                    ['t' => '68+ Areas Served', 'link' => '../locations.php'],
                     ['t' => 'FAQ', 'link' => '../faq.php'],
                 ];
                 foreach ($topics as $t): ?>

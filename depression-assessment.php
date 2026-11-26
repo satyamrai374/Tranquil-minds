@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "Free Depression Self-Assessment (PHQ-9) | Tranquil Minds Mental Health";
 $page_description = "Take a free, confidential PHQ-9 depression self-assessment. This validated 9-question screening tool helps you understand your symptoms — and Tranquil Minds in Monticello, MN is here to help with the next step.";
 $hero_title       = 'Depression<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Self-Assessment.</span>';
@@ -12,6 +13,39 @@ $hero_cta1_link   = $phq_url;
 $hero_cta1_newtab = true;
 $hero_cta2_text   = 'Talk to Us';
 $hero_cta2_link   = '#contact';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "name": "Free Depression Self-Assessment (PHQ-9)",
+      "url": "https://tranquilmindsmentalhealth.com/depression-assessment.php",
+      "about": {"@type": "MedicalCondition", "name": "Major Depressive Disorder"},
+      "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Depression Treatment", "item": "https://tranquilmindsmentalhealth.com/depression.php"},
+        {"@type": "ListItem", "position": 3, "name": "PHQ-9 Depression Self-Assessment", "item": "https://tranquilmindsmentalhealth.com/depression-assessment.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What is a PHQ-9 depression self-assessment?", "acceptedAnswer": {"@type": "Answer", "text": "The PHQ-9 (Patient Health Questionnaire-9) is a clinically validated 9-question screening tool that measures the severity of depression symptoms over the past two weeks on a scale from 0 to 27."}},
+        {"@type": "Question", "name": "What PHQ-9 score suggests I should talk to a psychiatric provider?", "acceptedAnswer": {"@type": "Answer", "text": "A score of 10 or higher indicates moderate to severe depressive symptoms and is a strong signal to schedule a professional evaluation. Even lower scores (5 to 9) are worth discussing if symptoms linger."}},
+        {"@type": "Question", "name": "Is a PHQ-9 score an official medical diagnosis?", "acceptedAnswer": {"@type": "Answer", "text": "No. The PHQ-9 is a screening tool, not a clinical diagnosis. Only a qualified psychiatric provider can evaluate your full history and recommend treatments like therapy, medication, or NeuroStar TMS."}}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -214,11 +248,11 @@ $hero_cta2_link   = '#contact';
                 <?php endforeach; ?>
             </div>
 
-            <div class="text-center mt-10 fade-in-section">
-                <a href="depression.php" class="inline-flex items-center gap-2 text-accent font-bold text-base hover:text-primary transition-colors">
-                    Learn more about our depression care
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                </a>
+            <div class="text-center mt-10 fade-in-section flex flex-wrap justify-center gap-3">
+                <a href="depression.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression Treatment &rarr;</a>
+                <a href="treatment-resistant-depression.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression &rarr;</a>
+                <a href="neurostar-tms.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy &rarr;</a>
+                <a href="insurance.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance &rarr;</a>
             </div>
         </div>
     </section>

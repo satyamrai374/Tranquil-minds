@@ -447,6 +447,18 @@ $hero_cta2_link   = '#content';
                         Explore our clinical services on our <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">Psychotherapy clinic page</a>, read about our <a href="../psychiatry/index.php" class="text-accent underline hover:text-accent-light">Monticello Psychiatric Services</a>, or contact us today to schedule your consultation.
                     </p>
 
+                    <!-- Related Care & Guides -->
+                    <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Insurance &amp; Therapy Resources</h3>
+                        <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
+                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy Services</a>
+                            <a href="is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is Psychotherapy Covered by Insurance?</a>
+                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
+                            <a href="../medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Verify Benefits &amp; Book Free Consult &rarr;</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -557,6 +569,18 @@ $hero_cta2_link   = '#content';
             "text": "Bring your current Medicaid or Medical Assistance card, a photo ID, an up-to-date list of current medications and dosages, and any prior behavioral health treatment records."
           }
         }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Does Medicaid Cover Psychotherapy?", "item": "https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy.php"}
       ]
     }
     </script>

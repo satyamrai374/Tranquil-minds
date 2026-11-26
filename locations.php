@@ -128,6 +128,7 @@ $page_schema = '
 }
 </script>
 ';
+$default_condition = 'Depression';
 $page_title       = "Service Areas & Clinic Locations | Tranquil Minds Mental Health MN";
 $page_description = "Explore our local service areas in Central Minnesota. Providing certified NeuroStar® TMS therapy, medication management, and psychiatry to Monticello, Buffalo, Elk River, Big Lake, STMA, Maple Grove, and beyond.";
 $hero_title       = 'Our Locations &amp;<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Service Areas.</span>';
@@ -149,6 +150,26 @@ $hero_cta2_link   = '#contact';
             <span class="text-primary font-semibold">Service Areas &amp; Locations</span>
         </div>
     </div>
+
+    <!-- ===== AEO AT-A-GLANCE SNAPSHOT ===== -->
+    <section class="bg-[#FAFAFF] pt-8 pb-2">
+        <div class="container mx-auto px-6">
+            <div class="bg-white border border-primary/10 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                    <div class="max-w-3xl">
+                        <span class="inline-block text-xs font-bold uppercase tracking-widest text-accent mb-2">At a Glance · Central Minnesota Clinic</span>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                            <strong>Where is Tranquil Minds Mental Health located?</strong> Our outpatient clinic is at <strong>154 E Broadway St, Suite 2, Monticello, MN 55362</strong>—serving patients across Wright, Sherburne, Anoka, and Hennepin counties (within 10–35 minutes of Big Lake, Buffalo, Elk River, Otsego, St. Michael, Albertville, Maple Grove, Rogers, and St. Cloud) plus <strong>statewide Minnesota Telehealth</strong>. New psychiatric evaluations typically book within <strong>5–7 days</strong>, with most major MN insurance plans accepted.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 flex-shrink-0">
+                        <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free Consult</a>
+                        <a href="tel:+16124298280" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Call (612) 429-8280</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ===== CLINIC HEADQUARTERS HIGHLIGHT ===== -->
     <section class="py-16 bg-[#FAFAFF] relative overflow-hidden">
@@ -597,9 +618,31 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Unlike university health networks with multi-month waiting lists, Tranquil Minds typically schedules initial psychiatric consultations within 5 to 7 days, and begins therapy promptly once insurance authorization is verified. <a href="contact.php" class="text-accent font-semibold hover:underline">Book a free consultation today</a> to get started.
+                            Unlike university health networks with multi-month waiting lists, Tranquil Minds typically schedules initial psychiatric consultations within 5 to 7 days, and begins therapy promptly once insurance authorization is verified. <a href="#contact" class="text-accent font-semibold hover:underline">Book a free consultation today</a> to get started.
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RELATED CLINICAL PROGRAMS & GUIDES ===== -->
+    <section class="py-12 bg-white border-t border-primary/10">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="bg-cream rounded-3xl p-8 border border-primary/10">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">Explore Clinical Programs &amp; Guides</span>
+                <h3 class="text-2xl text-primary mt-1 mb-4" style="font-family: 'Bauhaus Soft', cursive;">Start Your Care Journey Across Central Minnesota</h3>
+                <p class="text-gray-600 text-sm mb-6">Compare treatment modalities, verify Minnesota insurance coverage, or take a confidential 2-minute depression screening before your consultation.</p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="medication-management.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Medication Management</a>
+                    <a href="psychotherapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Individual Psychotherapy</a>
+                    <a href="creyos.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Creyos ADHD &amp; Cognitive Testing</a>
+                    <a href="best-tms-clinic-minnesota.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Best TMS Clinic in Minnesota</a>
+                    <a href="tms-therapy-near-me.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Therapy Near Me</a>
+                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance-Covered TMS</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Free PHQ-9 Depression Self-Test</a>
+                    <a href="blog/index.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Mental Health Resource Blog</a>
                 </div>
             </div>
         </div>

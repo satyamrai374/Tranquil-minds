@@ -1,6 +1,64 @@
 <?php
 $page_title = "Mental Health Clinic Monticello MN | Psychiatry & TMS Therapy";
 $page_description = "Tranquil Minds is a top mental health clinic in Monticello MN offering psychiatry services, Neurostar® TMS, medication management, and personalized care.";
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://tranquilmindsmentalhealth.com/#clinic",
+      "name": "Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.2",
+        "bestRating": "5",
+        "ratingCount": "6"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Neurostar® TMS therapy painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients report a mild tapping sensation on the scalp resembling a woodpecker tapping. It is generally not painful, requires no anesthesia, and you can drive yourself home immediately after each session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does insurance cover Neurostar® TMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, most major insurance providers (including Medicare, Blue Cross, United, and Aetna) cover TMS for Treatment-Resistant Depression. Our care coordinators handle the entire pre-authorization process for you to ensure seamless coverage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a course take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard course typically involves daily sessions (Mon-Fri) for about 6 weeks, followed by a 3-week tapering phase. Each session lasts between 19 to 37 minutes, integrating perfectly into your daily routine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there any side effects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neurostar® TMS is extremely well-tolerated. The most common side effect is mild scalp discomfort during the first few sessions, which typically resolves quickly. Unlike medications, there are no systemic side effects like weight gain, drowsiness, or sexual dysfunction."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 
@@ -49,9 +107,9 @@ $page_description = "Tranquil Minds is a top mental health clinic in Monticello 
 
             <!-- CTA Buttons -->
             <div class="flex flex-col sm:flex-row gap-4">
-                <a href="#welcome"
-                    class="px-6 md:px-8 py-3.5 md:py-4 bg-accent text-white rounded-full font-bold text-base md:text-lg hover:bg-accent-light hover:shadow-[0_0_30px_rgba(197,94,42,0.7)] hover:-translate-y-1 transition-all text-center">
-                    Begin Your Journey
+                <a href="#contact"
+                    class="px-6 md:px-8 py-3.5 md:py-4 bg-accent text-white rounded-full font-bold text-base md:text-lg hover:bg-accent-light hover:shadow-[0_0_30px_rgba(140,120,190,0.7)] hover:-translate-y-1 transition-all text-center">
+                    Book Free 15-Min Consultation
                 </a>
                 <a href="#tms"
                     class="px-6 md:px-8 py-3.5 md:py-4 bg-white/5 backdrop-blur-sm border border-white/20 text-white rounded-full font-bold text-base md:text-lg hover:bg-white/20 hover:border-white/40 transition-all text-center flex items-center justify-center gap-2 group">
@@ -1512,7 +1570,7 @@ $page_description = "Tranquil Minds is a top mental health clinic in Monticello 
         </div>
 
         <!-- Call to Action -->
-        <div class="text-center mt-12 fade-in-section">
+        <div class="text-center mt-12 fade-in-section flex flex-wrap justify-center gap-4">
             <a href="#contact"
                 class="inline-flex items-center gap-2 px-8 py-3 bg-primary hover:bg-opacity-95 text-white rounded-full font-bold text-sm shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all">
                 Verify Your Insurance
@@ -1520,6 +1578,50 @@ $page_description = "Tranquil Minds is a top mental health clinic in Monticello 
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
             </a>
+            <a href="insurance.php"
+                class="inline-flex items-center gap-2 px-8 py-3 bg-white border border-primary/20 text-primary rounded-full font-bold text-sm hover:border-accent hover:text-accent transition-all">
+                View Insurance &amp; Coverage Guide
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- AEO Clinic Snapshot & Care Pathways Hub -->
+<section class="py-14 bg-[#FAFAFF] border-t border-primary/5">
+    <div class="container mx-auto px-6">
+        <div class="max-w-6xl mx-auto bg-white rounded-[2rem] p-8 md:p-10 border border-primary/10 shadow-sm fade-in-section">
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7">
+                    <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent mb-2">
+                        <span class="w-2 h-2 rounded-full bg-accent"></span>
+                        Tranquil Minds at a Glance
+                    </div>
+                    <h2 class="text-2xl md:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">
+                        Psychiatric Care &amp; NeuroStar® TMS in Monticello, MN
+                    </h2>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        <strong>Tranquil Minds Mental Health</strong> is an outpatient psychiatric clinic at 154 East Broadway Street, Suite 2, Monticello, MN 55362, led by board-certified Psychiatric Nurse Practitioner <strong>Roxanne DoBrava, APRN-CNP, PMHNP-BC</strong>. We specialize in FDA-cleared <a href="neurostar-tms.php" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a> (83% response rate, 62% remission rate), personalized <a href="medication-management.php" class="text-accent font-semibold hover:underline">medication management</a>, <a href="psychotherapy.php" class="text-accent font-semibold hover:underline">psychotherapy</a>, and objective <a href="creyos.php" class="text-accent font-semibold hover:underline">Creyos cognitive testing</a> for adults and adolescents (ages 15+).
+                    </p>
+                    <div class="grid sm:grid-cols-3 gap-3 text-xs text-gray-600 pt-3 border-t border-primary/10">
+                        <div><strong class="text-primary block">Hours &amp; Parking:</strong> Mon–Fri 9 AM–6 PM · Free door-side parking</div>
+                        <div><strong class="text-primary block">Insurance:</strong> BCBS MN, HealthPartners, Medica, UHC, Medicare, Medicaid</div>
+                        <div><strong class="text-primary block">Service Area:</strong> Monticello, Buffalo, Elk River, STMA, Maple Grove, St. Cloud</div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 bg-[#FAFAFF] rounded-2xl p-6 border border-primary/8">
+                    <div class="text-xs font-bold uppercase tracking-widest text-primary/60 mb-3">Quick Pathways &amp; Resources</div>
+                    <div class="grid grid-cols-2 gap-2.5 text-xs font-bold">
+                        <a href="neurostar-tms.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS &rarr;</a>
+                        <a href="what-is-tms-therapy.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">What Is TMS? &rarr;</a>
+                        <a href="medication-management.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Medication Mgmt &rarr;</a>
+                        <a href="psychotherapy.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy &rarr;</a>
+                        <a href="conditions.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">All Conditions &rarr;</a>
+                        <a href="locations.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">68+ Areas Served &rarr;</a>
+                        <a href="depression-assessment.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test &rarr;</a>
+                        <a href="blog/index.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Clinical Blog &rarr;</a>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </section>

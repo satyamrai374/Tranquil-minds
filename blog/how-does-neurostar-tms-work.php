@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $base_path        = '../';
 $hide_contact     = false;
 $page_title       = "How Does NeuroStar TMS Work? Benefits & Treatment Explained";
@@ -520,6 +521,16 @@ $hero_cta2_link   = '#content';
                             612-429-8280
                         </a>
                     </div>
+                </div>
+            </div>
+            <div class="max-w-7xl mx-auto mt-8 bg-white border border-primary/10 rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-primary/60">Related Guides &amp; Care:</span>
+                <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+                    <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
+                    <a href="is-neurostar-tms-therapy-safe.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Safety Profile</a>
+                    <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                    <a href="tms-cost-insurance.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
+                    <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
                 </div>
             </div>
         </div>

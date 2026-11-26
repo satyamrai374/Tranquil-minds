@@ -149,6 +149,7 @@ $hero_cta1_text   = 'How TMS Treats OCD';
 $hero_cta1_link   = '#ocd-science';
 $hero_cta2_text   = 'Book Consultation';
 $hero_cta2_link   = '#contact';
+$default_condition = 'OCD';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -165,6 +166,26 @@ $hero_cta2_link   = '#contact';
             <span class="text-primary font-semibold">OCD Treatment</span>
         </div>
     </div>
+
+    <!-- ===== AEO AT-A-GLANCE SNAPSHOT ===== -->
+    <section class="bg-[#FAFAFF] pt-8 pb-2">
+        <div class="container mx-auto px-6">
+            <div class="bg-white border border-primary/10 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                    <div class="max-w-3xl">
+                        <span class="inline-block text-xs font-bold uppercase tracking-widest text-accent mb-2">At a Glance · OCD Treatment &amp; Adjunctive TMS Care · Elk River, MN</span>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+                            <strong>Serving Elk River, MN from 154 E Broadway St, Suite 2, Monticello, MN 55362:</strong> Personalized psychiatric evaluation, targeted pharmacotherapy, ERP-informed therapy, and FDA-cleared NeuroStar® TMS as an adjunct treatment for Obsessive-Compulsive Disorder—with 5–7 day intake scheduling and no multi-month hospital waitlists.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 flex-shrink-0">
+                        <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
+                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ===== OCD SCIENCE OVERVIEW ===== -->
     <section id="ocd-science" class="py-16 bg-[#FAFAFF] relative overflow-hidden">
@@ -241,7 +262,7 @@ $hero_cta2_link   = '#contact';
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Medication Management</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">While high-dose SSRIs are standard first-line therapies, many patients experience plateaued results or heavy sedation. TMS can be safely combined with medication to break through treatment resistance.</p>
-                    <a href="psychiatry.php" class="text-accent font-bold text-xs hover:underline">Psychiatric Medication Review &rarr;</a>
+                    <a href="medication-management.php" class="text-accent font-bold text-xs hover:underline">Psychiatric Medication Review &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Cognitive &amp; Brain Circuit Health</h3>
@@ -375,4 +396,30 @@ $hero_cta2_link   = '#contact';
         </div>
     </section>
 
+
+    <!-- ===== RELATED GUIDES & INTERNAL LINKS ===== -->
+    <section class="py-12 bg-white border-t border-primary/10">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="bg-cream rounded-3xl p-8 border border-primary/10">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-accent">Next Steps for Elk River, MN Patients</span>
+                        <h3 class="text-2xl text-primary mt-1" style="font-family: 'Bauhaus Soft', cursive;">Explore Clinical Programs, Coverage &amp; Guides</h3>
+                    </div>
+                    <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="ocd.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">OCD Treatment Guide</a>
+                    <a href="medication-management.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Medication Management</a>
+                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                </div>
+            </div>
+        </div>
+    </section>
 <?php include 'footer.php'; ?>

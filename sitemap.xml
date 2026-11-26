@@ -195,8 +195,26 @@
     <!-- ==================== BLOG & GUIDES ==================== -->
     <url>
         <loc>https://tranquilmindsmentalhealth.com/blog/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-11-26</lastmod>
         <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.html</loc>
+        <lastmod>2026-11-26</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.html</loc>
+        <lastmod>2026-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.html</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
@@ -206,8 +224,26 @@
         <priority>0.85</priority>
     </url>
     <url>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.html</loc>
+        <lastmod>2026-11-12</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
         <loc>https://tranquilmindsmentalhealth.com/blog/is-psychotherapy-covered-by-insurance</loc>
         <lastmod>2026-11-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.html</loc>
+        <lastmod>2026-11-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.html</loc>
+        <lastmod>2026-11-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -700,5 +736,11 @@
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://tranquilmindsmentalhealth.com/accessibility-statement.html</loc>
+        <lastmod>2026-11-26</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
     </url>
 </urlset>

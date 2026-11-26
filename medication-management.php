@@ -3,9 +3,52 @@ $page_schema = '
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalTherapy",
-  "name": "Medication Management",
-  "url": "https://tranquilmindsmentalhealth.com/medication-management.php"
+  "@graph": [
+    {
+      "@type": "MedicalTherapy",
+      "name": "Psychiatric Medication Management",
+      "url": "https://tranquilmindsmentalhealth.com/medication-management.php",
+      "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
+      "provider": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Medication Management", "item": "https://tranquilmindsmentalhealth.com/medication-management.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What exactly is medication management?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It is the ongoing process of prescribing and overseeing your psychiatric medication — selecting the right one, finding the right dose, monitoring how you respond, and adjusting over time. It is a partnership, not a one-time prescription."}
+        },
+        {
+          "@type": "Question",
+          "name": "Will I have to be on medication forever?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Some people benefit from short-term support, others from longer-term treatment. We will discuss your goals openly and revisit the plan regularly — medication is always a shared decision."}
+        },
+        {
+          "@type": "Question",
+          "name": "What if I’ve had bad side effects in the past?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Please tell us — that history is valuable. It helps us avoid what did not work and choose options more likely to suit you. We start carefully and monitor closely to keep you comfortable."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can medication be combined with therapy or TMS?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Absolutely, and it often works best that way. We take a whole-person approach and coordinate medication with therapy and, when helpful, Neurostar® TMS."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do you accept insurance?",
+          "acceptedAnswer": {"@type": "Answer", "text": "We accept most major insurance plans. During your consultation, we will help you verify your specific benefits."}
+        }
+      ]
+    }
+  ]
 }
 </script>
 ';
@@ -313,6 +356,20 @@ $hero_cta2_link   = '#approach';
                         </div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+
+                <!-- Related Services & Guides -->
+                <div class="mt-12 bg-white border border-primary/10 rounded-3xl p-7 fade-in-section">
+                    <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Complementary Care &amp; Resources</h3>
+                    <p class="text-sm text-gray-500 mb-4">Medication management works best when coordinated with therapy, objective testing, or non-drug TMS when medications aren’t enough:</p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="psychotherapy.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy</a>
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS (Non-Drug)</a>
+                        <a href="creyos.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD Testing</a>
+                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                        <a href="blog/can-bipolar-disorder-be-managed-without-medication.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Bipolar Medication Guide</a>
+                        <a href="treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">When Antidepressants Fail</a>
+                    </div>
                 </div>
             </div>
         </div>

@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "How Much Does TMS Cost With Insurance? | TMS Therapy in Monticello MN";
 $page_description = "Wondering how much TMS therapy in Monticello, MN costs with insurance? Learn about NeuroStar TMS coverage from a trusted psychiatrist in Monticello, MN.";
 $hero_title       = 'TMS Cost & Insurance in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
@@ -17,6 +18,23 @@ $hero_cta2_link   = '#content';
             <img src="../assets/blog/tms-cost.png" alt="How Much Does TMS Cost With Insurance?" class="w-full max-w-5xl mx-auto h-auto mb-10 rounded-3xl shadow-md">
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
+                        <!-- Quick Answer / AEO Snapshot -->
+                        <div class="not-prose my-8 p-6 sm:p-8 bg-[#FAFAFF] border-2 border-primary/20 rounded-3xl shadow-sm">
+                            <div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest mb-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-accent animate-pulse"></span>
+                                Quick Answer for Patients &amp; Families
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">How Much Does TMS Cost With Insurance?</h2>
+                            <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                                <strong>Most insured patients pay only their standard specialist copay or remaining deductible/coinsurance for NeuroStar® TMS therapy.</strong> Major commercial plans (BCBS MN, HealthPartners, Medica, UnitedHealthcare, Aetna, Cigna) and Medicare cover TMS for qualifying Major Depressive Disorder, and Tranquil Minds verifies your exact out-of-pocket cost before treatment begins.
+                            </p>
+                            <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
+                                <a href="../insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance-Covered TMS Guide &rarr;</a>
+                                <a href="is-tms-therapy-covered-by-medicare.php" class="text-accent hover:underline">Medicare Coverage &rarr;</a>
+                                <a href="#contact" class="text-accent hover:underline">Verify Benefits Free &rarr;</a>
+                            </div>
+                        </div>
+
                         <p class="lead text-xl text-primary font-medium mb-6">If you've been struggling with depression and medications haven't provided the relief you hoped for, your provider may have recommended Transcranial Magnetic Stimulation (TMS) as the next step. One of the first questions many people ask is, "How much does TMS cost with insurance?"</p>
                         
                         <p>The good news is that many insurance plans now cover TMS therapy for eligible patients with major depressive disorder. As TMS has become a well-established, FDA-cleared treatment backed by years of clinical research, insurance companies increasingly recognize its value for people who have not responded to traditional antidepressants.</p>
@@ -190,8 +208,18 @@ $hero_cta2_link   = '#content';
                             <h2 class="text-2xl text-primary mb-4" style="font-family: 'Bauhaus Soft', cursive;">Start Your Journey Toward Depression Relief</h2>
                             <p class="mb-6">Cost should never be the only factor preventing you from exploring effective treatment for depression. If medications haven't provided the improvement you need, NeuroStar TMS therapy may be a covered treatment under your insurance plan.</p>
                             <p class="mb-6">At Tranquil Minds Mental Health in Monticello, MN, our team is here to help you understand your benefits, navigate the insurance process, and determine whether TMS is the right option for your needs.</p>
-                            <p class="mb-8">Contact Tranquil Minds Mental Health today to schedule a consultation and request an insurance benefits verification for NeuroStar TMS therapy.</p>
-                            <a href="#contact" class="inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light transition-all duration-300">Contact Us Today</a>
+                            <p class="mb-6">Contact Tranquil Minds Mental Health today to schedule a consultation and request an insurance benefits verification for NeuroStar TMS therapy.</p>
+                            <div class="flex flex-wrap gap-3 mb-6">
+                                <a href="#contact" class="inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light transition-all duration-300">Verify Insurance &amp; Book Free Consult</a>
+                                <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
+                            </div>
+                            <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
+                                <a href="../insurance.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                                <a href="../insurance-covered-tms-therapy.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Insurance-Covered TMS</a>
+                                <a href="is-tms-therapy-covered-by-medicare.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medicare Coverage</a>
+                                <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                                <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">PHQ-9 Self-Test</a>
+                            </div>
                         </div>
                 </div>
             </div>
@@ -204,7 +232,7 @@ $hero_cta2_link   = '#content';
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/tms-cost-insurance.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance.php"
       },
       "headline": "How Much Does TMS Cost With Insurance?",
       "description": "Wondering how much TMS therapy costs with insurance? Learn about NeuroStar TMS coverage, Medicare, out-of-pocket costs, and what to expect at Tranquil Minds Mental Health in Monticello, MN.",
@@ -265,6 +293,18 @@ $hero_cta2_link   = '#content';
           "text": "The comparison depends on your insurance coverage, medication costs, and treatment needs. Your provider can discuss the most appropriate treatment options based on your clinical situation."
         }
       }]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "How Much Does TMS Cost With Insurance?", "item": "https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance.php"}
+      ]
     }
     </script>
 

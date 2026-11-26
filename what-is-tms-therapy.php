@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "What Is TMS Therapy? | TMS Clinic Monticello MN";
 $page_description = "A complete guide to TMS therapy — what it is, how it works, TMS vs. medication, safety and side effects. Learn more about our TMS clinic in Monticello MN.";
 $hero_title       = 'What Is TMS Therapy in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN?</span>';
@@ -8,6 +9,46 @@ $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'How It Works';
 $hero_cta2_link   = '#how';
+
+$what_tms_faqs = [
+    ['q' => 'What is TMS therapy in simple terms?', 'a' => 'TMS (Transcranial Magnetic Stimulation) is a non-invasive, drug-free medical treatment that uses focused MRI-strength magnetic pulses to stimulate underactive nerve cells in the mood-regulating areas of the brain.'],
+    ['q' => 'How effective is TMS therapy for depression?', 'a' => 'Clinical data from NeuroStar® shows that 83% of patients completing a full course experience measurable depression relief, and 62% achieve full remission of symptoms.'],
+    ['q' => 'Is TMS therapy painful or invasive?', 'a' => 'No. TMS requires no surgery, anesthesia, or sedation. Most patients feel only a gentle tapping sensation on the scalp during each 19-minute session and can drive themselves home immediately.'],
+    ['q' => 'Who is a good candidate for TMS therapy?', 'a' => 'TMS is FDA-cleared for adults with Major Depressive Disorder, anxious depression, or OCD, as well as adolescents ages 15–21 with depression — especially when antidepressant medications have not brought sufficient relief or caused unwanted side effects.'],
+    ['q' => 'Does insurance cover TMS therapy in Minnesota?', 'a' => 'Yes. Most major commercial insurance plans and Medicare cover TMS therapy for qualifying patients with treatment-resistant depression. Our team handles benefits verification and prior authorization for free.'],
+];
+$what_tms_faq_entities = [];
+foreach ($what_tms_faqs as $wf) {
+    $what_tms_faq_entities[] = [
+        '@type' => 'Question',
+        'name' => $wf['q'],
+        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $wf['a']],
+    ];
+}
+$page_schema = '<script type="application/ld+json">' . json_encode([
+    '@context' => 'https://schema.org',
+    '@graph' => [
+        [
+            '@type' => 'MedicalTherapy',
+            'name' => 'Transcranial Magnetic Stimulation (TMS Therapy)',
+            'url' => 'https://tranquilmindsmentalhealth.com/what-is-tms-therapy.php',
+            'relevantSpecialty' => ['@type' => 'MedicalSpecialty', 'name' => 'Psychiatric'],
+            'provider' => ['@id' => 'https://tranquilmindsmentalhealth.com/#clinic'],
+        ],
+        [
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => [
+                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://tranquilmindsmentalhealth.com/'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'NeuroStar® TMS', 'item' => 'https://tranquilmindsmentalhealth.com/neurostar-tms.php'],
+                ['@type' => 'ListItem', 'position' => 3, 'name' => 'What Is TMS Therapy?', 'item' => 'https://tranquilmindsmentalhealth.com/what-is-tms-therapy.php'],
+            ],
+        ],
+        [
+            '@type' => 'FAQPage',
+            'mainEntity' => $what_tms_faq_entities,
+        ],
+    ],
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . '</script>';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -337,6 +378,49 @@ $hero_cta2_link   = '#how';
                                 <div class="text-white font-semibold text-sm">~19 minutes · fully awake · drive yourself home</div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="py-16 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-12 fade-in-section">
+                    <div class="flex items-center justify-center gap-3 mb-6">
+                        <span class="h-px w-12 bg-primary/40"></span>
+                        <span class="text-primary/60 font-bold tracking-widest uppercase text-xs">Quick Answers</span>
+                        <span class="h-px w-12 bg-primary/40"></span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl text-primary leading-tight" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-4 fade-in-section">
+                    <?php foreach ($what_tms_faqs as $f): ?>
+                    <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
+                        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
+                            <span class="text-primary font-bold text-base md:text-lg"><?php echo $f['q']; ?></span>
+                            <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                            </span>
+                        </summary>
+                        <div class="px-6 pb-6 -mt-1"><p class="text-gray-500 text-base leading-relaxed"><?php echo $f['a']; ?></p></div>
+                    </details>
+                    <?php endforeach; ?>
+                </div>
+
+                <!-- Related Resources -->
+                <div class="mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7 fade-in-section">
+                    <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore TMS Programs &amp; Guides</h3>
+                    <div class="flex flex-wrap gap-2.5 mt-3">
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Overview</a>
+                        <a href="tms-adults.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS for Adults</a>
+                        <a href="tms-adolescents.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS for Teens (15+)</a>
+                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage Guide</a>
+                        <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How NeuroStar TMS Works</a>
+                        <a href="blog/is-neurostar-tms-therapy-safe.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS Safety Profile</a>
+                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>

@@ -1,11 +1,37 @@
 <?php
+$default_condition = 'Depression';
 $page_schema = '
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalTherapy",
-  "name": "TMS for Adults",
-  "url": "https://tranquilmindsmentalhealth.com/tms-adults.php"
+  "@graph": [
+    {
+      "@type": "MedicalTherapy",
+      "name": "NeuroStar® TMS Therapy for Adults",
+      "url": "https://tranquilmindsmentalhealth.com/tms-adults.php",
+      "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
+      "indication": ["Major Depressive Disorder", "Anxious Depression", "Obsessive-Compulsive Disorder"],
+      "provider": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"},
+        {"@type": "ListItem", "position": 3, "name": "TMS for Adults", "item": "https://tranquilmindsmentalhealth.com/tms-adults.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Is TMS right for me?", "acceptedAnswer": {"@type": "Answer", "text": "TMS is often a great fit for adults with depression — especially if antidepressants have not worked well or caused difficult side effects. A free consultation is the best way to find out."}},
+        {"@type": "Question", "name": "Does it hurt or require sedation?", "acceptedAnswer": {"@type": "Answer", "text": "No. You feel a light tapping on the scalp, stay fully awake, and need no sedation. Most mild discomfort fades after the first week."}},
+        {"@type": "Question", "name": "How long is a course of treatment?", "acceptedAnswer": {"@type": "Answer", "text": "Typically about 36 sessions over six weeks, with each session lasting around 19 minutes."}},
+        {"@type": "Question", "name": "Can I keep taking my medication during TMS?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Many adults continue medication during TMS — we coordinate your full plan so everything works together safely."}},
+        {"@type": "Question", "name": "Is it covered by insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes — most major insurers cover TMS for treatment-resistant depression. Our team helps handle the pre-authorization for you."}}
+      ]
+    }
+  ]
 }
 </script>
 ';
@@ -270,6 +296,16 @@ $hero_cta2_link   = '#how';
                         <div class="px-6 pb-6 -mt-1"><p class="text-gray-500 text-base leading-relaxed"><?php echo $f['a']; ?></p></div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+                <div class="mt-10 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-6 fade-in-section">
+                    <div class="text-xs font-bold uppercase tracking-widest text-primary/60 mb-3">Related Adult TMS Resources</div>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS</a>
+                        <a href="treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression</a>
+                        <a href="ocd.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">OCD Care</a>
+                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage</a>
+                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test</a>
+                    </div>
                 </div>
             </div>
         </div>

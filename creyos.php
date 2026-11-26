@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'ADHD / ADD';
 $page_title       = "Creyos Cognitive Testing | Tranquil Minds Mental Health";
 $page_description = "Objective cognitive and ADHD testing in Monticello, MN using Creyos — a scientifically validated digital assessment platform built on 30+ years of neuroscience and 400+ peer-reviewed studies.";
 $hero_title       = 'Cognitive Testing,<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Backed by Science.</span>';
@@ -8,6 +9,65 @@ $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'How It Works';
 $hero_cta2_link   = '#how';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalTest",
+      "name": "Creyos Objective Cognitive & ADHD Assessment",
+      "url": "https://tranquilmindsmentalhealth.com/creyos.php",
+      "usesDevice": {"@type": "MedicalDevice", "name": "Creyos Digital Cognitive Assessment Platform"},
+      "usedToDiagnose": ["Attention-Deficit/Hyperactivity Disorder (ADHD)", "Cognitive Impairment", "Executive Dysfunction"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Creyos Cognitive Testing", "item": "https://tranquilmindsmentalhealth.com/creyos.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Creyos?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Creyos (formerly Cambridge Brain Sciences) is a scientifically validated digital platform for cognitive assessment. It uses short, engaging tasks to objectively measure areas like attention, memory, and reasoning — giving us real data to guide diagnosis and care."}
+        },
+        {
+          "@type": "Question",
+          "name": "What does the test actually involve?",
+          "acceptedAnswer": {"@type": "Answer", "text": "You complete a series of short, game-like tasks on a screen — think puzzles rather than a stressful exam. It is self-administered, so you can do it comfortably at your own pace."}
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It is a handful of brief tasks that most people finish comfortably in a single sitting. We will let you know what to expect for your specific assessment."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is Creyos only for ADHD?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. While it is a powerful tool for ADHD evaluation, Creyos also helps establish a cognitive baseline, track brain health over time, and understand how thinking connects with mood and mental health."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is my information private?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Creyos is a HIPAA-compliant platform, so your health information is kept secure and protected throughout the process."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do you accept insurance?",
+          "acceptedAnswer": {"@type": "Answer", "text": "We accept most major insurance plans. During your consultation, we will help you verify your specific benefits for evaluation and testing."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -385,6 +445,19 @@ $hero_cta2_link   = '#how';
                         </div>
                     </details>
                     <?php endforeach; ?>
+                </div>
+
+                <!-- Related Care Links -->
+                <div class="mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7 fade-in-section">
+                    <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore Related Care</h3>
+                    <p class="text-sm text-gray-500 mb-4">See how Creyos cognitive data informs ADHD evaluations, medication plans, and depression care:</p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="adhd.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">ADHD / ADD Treatment</a>
+                        <a href="medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medication Management</a>
+                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                    </div>
                 </div>
             </div>
         </div>

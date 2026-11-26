@@ -69,10 +69,48 @@ $hero_cta2_link   = '#content';
                     
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Conclusion</h3>
                     <p>For a TMS clinic looking to establish a dominant local presence and build a sustainable lead generation engine, SEO is indispensable. By focusing on topical authority, local optimization, and technical soundness, you can turn organic search into your most valuable patient acquisition channel.</p>
-                    
+
+                    <!-- Related Practice & Clinical Links -->
+                    <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore More Clinical &amp; Growth Resources</h3>
+                        <div class="flex flex-wrap gap-2.5 text-xs font-bold mb-5 mt-3">
+                            <a href="how-to-get-more-patients.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">10 Patient Growth Strategies</a>
+                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="../tms-therapy-near-me.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Therapy Near Me</a>
+                            <a href="index.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All Blog Articles</a>
+                        </div>
+                        <a href="#contact" class="inline-block px-7 py-3 bg-accent text-white rounded-full font-bold text-sm hover:bg-accent-light transition-colors">Schedule a Free Consultation &rarr;</a>
+                    </div>
+
                 </div>
             </div>
         </div>
     </section>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo.php"},
+          "headline": "TMS Clinic SEO: Why Organic Search is Your Most Valuable Patient Channel",
+          "description": "Learn why SEO and organic search are the most valuable patient acquisition channels for your TMS clinic. Maximize your reach and build topical authority.",
+          "image": "https://tranquilmindsmentalhealth.com/assets/blog/tms_clinic_seo.png",
+          "datePublished": "2026-08-07",
+          "author": {"@type": "Organization", "name": "Tranquil Minds Mental Health"},
+          "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+            {"@type": "ListItem", "position": 3, "name": "TMS Clinic SEO", "item": "https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo.php"}
+          ]
+        }
+      ]
+    }
+    </script>
 
 <?php include __DIR__ . '/../footer.php'; ?>

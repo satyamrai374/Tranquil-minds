@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Bipolar Disorder';
 $base_path        = '../';
 $hide_contact     = false;
 $page_title       = "Can Bipolar Disorder Be Managed Without Medication?";
@@ -457,6 +458,19 @@ HTML;
                         This article is for general educational purposes and is not medical advice. Do not start, stop, or change any medication without talking to your healthcare provider.
                     </p>
 
+                    <!-- Related Care & Guides -->
+                    <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Bipolar Care &amp; Resources</h3>
+                        <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
+                            <a href="../bipolar.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Bipolar Disorder Treatment</a>
+                            <a href="../medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy</a>
+                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                            <a href="is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Therapy Insurance Coverage</a>
+                            <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Book Free Consult &rarr;</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -562,6 +576,18 @@ HTML;
           "name": "Where can I get bipolar disorder treatment near Monticello, MN?",
           "acceptedAnswer": { "@type": "Answer", "text": "Tranquil Minds Mental Health in Monticello, MN provides diagnosis, medication management, and psychotherapy for bipolar disorder. We serve Monticello, Buffalo, Big Lake, Albertville, St. Michael, and Wright County, with telehealth across Minnesota. Call 612-429-8280 to book a free consultation." }
         }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Can Bipolar Disorder Be Managed Without Medication?", "item": "https://tranquilmindsmentalhealth.com/blog/can-bipolar-disorder-be-managed-without-medication.php"}
       ]
     }
     </script>

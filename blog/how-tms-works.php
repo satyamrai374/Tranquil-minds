@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "How Does TMS Therapy Work? | TMS Therapy in Monticello MN";
 $page_description = "Learn how TMS therapy in Monticello, MN works for depression. See why NeuroStar TMS is an effective medication-free option from a psychiatrist in Monticello, MN.";
 $hero_title       = 'How Does TMS Therapy Work<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">in Monticello, MN?</span>';
@@ -17,6 +18,23 @@ $hero_cta2_link   = '#content';
             <img src="../assets/blog/tms-works.png" alt="How Does TMS Therapy Work for Depression?" class="w-full max-w-5xl mx-auto h-auto mb-10 rounded-3xl shadow-md">
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
+                        <!-- Quick Answer / AEO Snapshot -->
+                        <div class="not-prose my-8 p-6 sm:p-8 bg-[#FAFAFF] border-2 border-primary/20 rounded-3xl shadow-sm">
+                            <div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest mb-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-accent animate-pulse"></span>
+                                Quick Answer for Patients &amp; Families
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">How Does TMS Therapy Work?</h2>
+                            <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                                <strong>TMS therapy delivers focused, MRI-strength magnetic pulses to the left dorsolateral prefrontal cortex (DLPFC) to reawaken underactive mood circuits in the brain.</strong> Sessions take about 19–20 minutes while you sit awake in a chair, require zero sedation or medication, and let you drive home immediately.
+                            </p>
+                            <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
+                                <a href="../neurostar-tms.php" class="text-accent hover:underline">Explore NeuroStar® TMS &rarr;</a>
+                                <a href="../depression.php" class="text-accent hover:underline">Depression Care &rarr;</a>
+                                <a href="../insurance.php" class="text-accent hover:underline">Check Insurance Coverage &rarr;</a>
+                            </div>
+                        </div>
+
                         <p class="lead text-xl text-primary font-medium mb-6">Depression affects millions of people every year, making even the simplest daily tasks feel overwhelming. While antidepressant medications and therapy help many individuals, they don't work for everyone. If you've tried multiple medications without lasting relief—or experienced difficult side effects—you may be wondering if another treatment option exists.</p>
                         
                         <p>Transcranial Magnetic Stimulation (TMS) therapy has become one of the most promising non-medication treatments for depression, especially for people with treatment-resistant depression. At Tranquil Minds Mental Health in Monticello, Minnesota, patients have access to NeuroStar® Advanced Therapy, an FDA-cleared, non-invasive treatment designed to help improve symptoms of depression by stimulating specific areas of the brain.</p>
@@ -219,8 +237,19 @@ $hero_cta2_link   = '#content';
                             <h2 class="text-2xl text-primary mb-4" style="font-family: 'Bauhaus Soft', cursive;">Take the Next Step Toward Relief</h2>
                             <p class="mb-6">Living with depression can feel isolating, but effective treatment options are available. If medications haven't provided the relief you hoped for, NeuroStar TMS may offer a different path forward.</p>
                             <p class="mb-6">At Tranquil Minds Mental Health in Monticello, MN, our experienced team is committed to helping you explore evidence-based treatments tailored to your needs. Through personalized evaluations and advanced NeuroStar TMS therapy, we strive to help patients move toward lasting symptom improvement and a better quality of life.</p>
-                            <p class="mb-8">Schedule a consultation today to learn whether NeuroStar TMS therapy is the right option for your depression.</p>
-                            <a href="#contact" class="inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light transition-all duration-300">Schedule a Consultation</a>
+                            <p class="mb-6">Schedule a consultation today to learn whether NeuroStar TMS therapy is the right option for your depression.</p>
+                            <div class="flex flex-wrap gap-3 mb-6">
+                                <a href="#contact" class="inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light transition-all duration-300">Book Free 15-Min Consult</a>
+                                <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
+                            </div>
+                            <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
+                                <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                                <a href="../what-is-tms-therapy.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">What Is TMS?</a>
+                                <a href="../treatment-resistant-depression.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Treatment-Resistant Depression</a>
+                                <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                                <a href="tms-cost-insurance.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
+                                <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
+                            </div>
                         </div>
                 </div>
             </div>
@@ -233,7 +262,7 @@ $hero_cta2_link   = '#content';
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/how-tms-works.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/how-tms-works.php"
       },
       "headline": "How Does TMS Therapy Work for Depression?",
       "description": "Learn how TMS therapy works for depression, who it's for, what to expect during treatment, and why NeuroStar TMS is an effective medication-free option at Tranquil Minds Mental Health in Monticello, MN.",
@@ -294,6 +323,18 @@ $hero_cta2_link   = '#content';
           "text": "TMS is commonly recommended for adults with major depressive disorder who have not achieved adequate improvement from antidepressant medications, though eligibility depends on an individual evaluation."
         }
       }]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "How Does TMS Therapy Work?", "item": "https://tranquilmindsmentalhealth.com/blog/how-tms-works.php"}
+      ]
     }
     </script>
 

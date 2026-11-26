@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "Is NeuroStar® TMS Therapy Safe? What to Know";
 $page_description = "Learn about NeuroStar® TMS safety, side effects, risks, and FDA clearance at Tranquil Minds Mental Health in Monticello, MN.";
 $hero_title       = 'Is NeuroStar® TMS Therapy Safe? What to Know';
@@ -482,12 +483,22 @@ $hero_cta2_link   = '#content';
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4 flex-shrink-0">
-                        <a href="../contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300 text-center whitespace-nowrap">Book Free Consultation</a>
+                        <a href="#contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300 text-center whitespace-nowrap">Book Free Consultation</a>
                         <a href="tel:+16124298280" class="px-8 py-4 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2 whitespace-nowrap">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                             612-429-8280
                         </a>
                     </div>
+                </div>
+            </div>
+            <div class="max-w-7xl mx-auto mt-8 bg-white border border-primary/10 rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-primary/60">Related Guides &amp; Care:</span>
+                <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+                    <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
+                    <a href="how-does-neurostar-tms-work.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">How NeuroStar Works</a>
+                    <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                    <a href="../tms-adolescents.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS for Teens (15+)</a>
+                    <a href="../insurance.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
                 </div>
             </div>
         </div>

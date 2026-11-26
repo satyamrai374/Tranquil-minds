@@ -3,6 +3,26 @@
 $base_path = $base_path ?? (file_exists('header.php') ? '' : '../');
 $page_title = $page_title ?? "Tranquil Minds Mental Health - Mental Wellness Clinic";
 $page_description = $page_description ?? "Tranquil Minds Mental Health: A sanctuary for mental wellness offering Neurostar® TMS, medication management, and personalized care.";
+
+// Compute canonical URL dynamically when not explicitly provided
+if (!empty($canonical_url)) {
+    $tm_canonical_url = $canonical_url;
+} elseif (!empty($current_page_url)) {
+    $tm_canonical_url = $current_page_url;
+} else {
+    $script_rel = ltrim(str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? ''), '/');
+    if ($script_rel === '' || $script_rel === 'index.php') {
+        $tm_canonical_url = 'https://tranquilmindsmentalhealth.com/';
+    } else {
+        $tm_canonical_url = 'https://tranquilmindsmentalhealth.com/' . preg_replace('/index\.php$/', '', $script_rel);
+    }
+}
+$tm_extra_head = $extra_head ?? '';
+$tm_has_canonical = (stripos($tm_extra_head, 'rel="canonical"') !== false || stripos($tm_extra_head, "rel='canonical'") !== false);
+$tm_has_robots    = (stripos($tm_extra_head, 'name="robots"') !== false || stripos($tm_extra_head, "name='robots'") !== false);
+$tm_has_og        = (stripos($tm_extra_head, 'property="og:title"') !== false || stripos($tm_extra_head, "property='og:title'") !== false);
+$tm_og_type       = $og_type ?? 'website';
+$tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/home/tranquil-main-image-home.webp';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -24,7 +44,26 @@ $page_description = $page_description ?? "Tranquil Minds Mental Health: A sanctu
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $page_title; ?></title>
     <meta name="description"
-        content="<?php echo $page_description; ?>">
+        content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
+    <?php if (!$tm_has_canonical): ?>
+    <link rel="canonical" href="<?php echo htmlspecialchars($tm_canonical_url, ENT_QUOTES, 'UTF-8'); ?>">
+    <?php endif; ?>
+    <?php if (!$tm_has_robots): ?>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <?php endif; ?>
+    <?php if (!$tm_has_og): ?>
+    <meta property="og:type" content="<?php echo htmlspecialchars($tm_og_type, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Tranquil Minds Mental Health">
+    <meta property="og:title" content="<?php echo htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:url" content="<?php echo htmlspecialchars($tm_canonical_url, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:image" content="<?php echo htmlspecialchars($tm_og_image, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?php echo htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta name="twitter:description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta name="twitter:image" content="<?php echo htmlspecialchars($tm_og_image, ENT_QUOTES, 'UTF-8'); ?>">
+    <?php endif; ?>
     <meta name="google-site-verification" content="xmtc9tkO4wtH1nvje2-CJIyEDJ28tIqLl6nFx78qy0w" />
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="<?php echo $base_path; ?>assets/logo/Tranquil-logo.png">
@@ -445,32 +484,100 @@ $page_description = $page_description ?? "Tranquil Minds Mental Health: A sanctu
     <!-- Google reCAPTCHA -->
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
-    <!-- Global JSON-LD Schema for Medical Clinic -->
+    <!-- Global JSON-LD Schema for Medical Clinic & WebSite -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": ["MedicalClinic", "LocalBusiness"],
-      "name": "Tranquil Minds Mental Health",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "154 East Broadway Street, Suite 2",
-        "addressLocality": "Monticello",
-        "addressRegion": "MN",
-        "postalCode": "55362",
-        "addressCountry": "US"
-      },
-      "telephone": "+16124298280",
-      "email": "roxannedpmhnp@gmail.com",
-      "url": "https://tranquilmindsmentalhealth.com",
-      "logo": "https://tranquilmindsmentalhealth.com/assets/logo/Tranquil-logo.png",
-      "description": "A trusted mental health provider in Monticello, MN offering advanced, science-backed psychiatry.",
-      "medicalSpecialty": ["Psychiatric", "MentalHealth"],
-      "founder": {
-        "@type": "Person",
-        "name": "Roxanne DoBrava",
-        "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
-        "honorificSuffix": "PMHNP-BC"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://tranquilmindsmentalhealth.com/#website",
+          "url": "https://tranquilmindsmentalhealth.com/",
+          "name": "Tranquil Minds Mental Health",
+          "publisher": {
+            "@id": "https://tranquilmindsmentalhealth.com/#clinic"
+          }
+        },
+        {
+          "@type": ["MedicalClinic", "LocalBusiness"],
+          "@id": "https://tranquilmindsmentalhealth.com/#clinic",
+          "name": "Tranquil Minds Mental Health",
+          "url": "https://tranquilmindsmentalhealth.com/",
+          "logo": "https://tranquilmindsmentalhealth.com/assets/logo/Tranquil-logo.png",
+          "image": "https://tranquilmindsmentalhealth.com/assets/home/tranquil-main-image-home.webp",
+          "telephone": "+16124298280",
+          "email": "roxannedpmhnp@gmail.com",
+          "priceRange": "$$",
+          "description": "Board-certified psychiatric care, FDA-cleared NeuroStar® TMS therapy, medication management, psychotherapy, and Creyos cognitive testing in Monticello, MN.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "154 East Broadway Street, Suite 2",
+            "addressLocality": "Monticello",
+            "addressRegion": "MN",
+            "postalCode": "55362",
+            "addressCountry": "US"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 45.3058,
+            "longitude": -93.7964
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          ],
+          "medicalSpecialty": ["Psychiatric", "MentalHealth"],
+          "availableService": [
+            {
+              "@type": "MedicalTherapy",
+              "name": "NeuroStar® Transcranial Magnetic Stimulation (TMS)",
+              "url": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "Psychiatric Medication Management",
+              "url": "https://tranquilmindsmentalhealth.com/medication-management.php"
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "Psychotherapy",
+              "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php"
+            },
+            {
+              "@type": "MedicalTest",
+              "name": "Creyos Cognitive & ADHD Assessment",
+              "url": "https://tranquilmindsmentalhealth.com/creyos.php"
+            }
+          ],
+          "areaServed": [
+            {"@type": "City", "name": "Monticello"},
+            {"@type": "City", "name": "Buffalo"},
+            {"@type": "City", "name": "Elk River"},
+            {"@type": "City", "name": "Big Lake"},
+            {"@type": "City", "name": "St. Michael"},
+            {"@type": "City", "name": "Albertville"},
+            {"@type": "City", "name": "Maple Grove"},
+            {"@type": "City", "name": "St. Cloud"},
+            {"@type": "AdministrativeArea", "name": "Wright County, MN"},
+            {"@type": "AdministrativeArea", "name": "Central Minnesota"}
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Roxanne DoBrava",
+            "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
+            "honorificSuffix": "APRN-CNP, PMHNP-BC"
+          },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61578578013711",
+            "https://www.linkedin.com/company/108127235/",
+            "https://www.alignable.com/monticello-mn/tranquil-minds-mental-health"
+          ]
+        }
+      ]
     }
     </script>
     
@@ -962,9 +1069,9 @@ $page_description = $page_description ?? "Tranquil Minds Mental Health: A sanctu
             </ul>
 
             <!-- Book Now Button -->
-            <a href="<?php echo $base_path; ?>contact.php" id="nav-cta"
-                class="px-6 py-2.5 bg-primary text-white rounded-full font-bold hover:bg-accent transition-all text-sm duration-300 shadow-md flex items-center gap-2 ml-2 hover:scale-105 active:scale-95">
-                <span>Consult</span>
+            <a href="<?php echo empty($hide_contact) ? '#contact' : $base_path . 'contact.php'; ?>" id="nav-cta"
+                class="px-5 py-2.5 bg-primary text-white rounded-full font-bold hover:bg-accent transition-all text-sm duration-300 shadow-md flex items-center gap-2 ml-2 hover:scale-105 active:scale-95 whitespace-nowrap">
+                <span>Free Consult</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3">
                     </path>

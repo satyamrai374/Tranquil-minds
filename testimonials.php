@@ -8,6 +8,67 @@ $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read on Google';
 $hero_cta2_link   = 'https://www.google.com/search?q=Tranquil+Minds+Mental+Health+Monticello+MN+reviews';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://tranquilmindsmentalhealth.com/#clinic",
+      "name": "Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/testimonials.php",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.2",
+        "bestRating": "5",
+        "ratingCount": "6"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {"@type": "Person", "name": "Kaitlyn Charlson"},
+          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+          "reviewBody": "I had an amazing experience with the team at Tranquil Minds Mental Health. While going through TMS treatment both Roxanne and Tiana were very invested in my experience and accommodating for my needs."
+        },
+        {
+          "@type": "Review",
+          "author": {"@type": "Person", "name": "Linnae Efraimson"},
+          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+          "reviewBody": "These ladies are the best in the business hands down! Fully trust Roxanne. She is so knowledgeable and has your best interests at heart."
+        },
+        {
+          "@type": "Review",
+          "author": {"@type": "Person", "name": "David DoBrava"},
+          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+          "reviewBody": "I completed TMS treatment at Tranquil Minds Mental Health. As a retired USAF veteran TMS has helped me with PTSD, anxiety and depression."
+        },
+        {
+          "@type": "Review",
+          "author": {"@type": "Person", "name": "Linda Wipper Anderson"},
+          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+          "reviewBody": "Roxanne knows her stuff and is very easy to talk to."
+        },
+        {
+          "@type": "Review",
+          "author": {"@type": "Person", "name": "Lynnette Redinger"},
+          "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+          "reviewBody": "I am so glad I found Tranquil Minds and I was able to complete TMS therapy with them. It is a life changer for sure."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Patient Testimonials", "item": "https://tranquilmindsmentalhealth.com/testimonials.php"}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -93,12 +154,18 @@ $hero_cta2_link   = 'https://www.google.com/search?q=Tranquil+Minds+Mental+Healt
                 <?php endforeach; ?>
             </div>
 
-            <!-- Google reviews CTA -->
-            <div class="text-center mt-12 fade-in-section">
+            <!-- Google reviews CTA & Explore links -->
+            <div class="text-center mt-12 fade-in-section space-y-6">
                 <a href="https://www.google.com/search?q=Tranquil+Minds+Mental+Health+Monticello+MN+reviews" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-8 py-4 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 hover:shadow-lg transition-all duration-300">
                     <svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#4285F4" d="M12.24 10.285V13.4h6.887c-.279 1.56-1.602 4.58-6.887 4.58-4.59 0-8.332-3.799-8.332-8.486S7.65 1.009 12.24 1.009c2.61 0 4.35 1.127 5.35 2.083l2.45-2.355C18.47 1.832 15.62 0 12.24 0 5.58 0 0 5.372 0 12s5.58 12 12.24 12c6.96 0 11.57-4.887 11.57-11.787 0-.796-.08-1.402-.19-1.928H12.24z"/></svg>
                     Read &amp; Leave a Review on Google
                 </a>
+                <div class="flex flex-wrap justify-center gap-3 pt-2">
+                    <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Explore NeuroStar® TMS</a>
+                    <a href="depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression Treatment</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                    <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                </div>
             </div>
         </div>
     </section>

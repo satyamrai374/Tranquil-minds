@@ -71,6 +71,44 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
     </style>
     <!-- Google reCAPTCHA -->
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <link rel="canonical" href="https://tranquilmindsmentalhealth.com/landing/">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tranquil Minds Mental Health">
+    <meta property="og:title" content="Free Consultation - NeuroStar® TMS Therapy | Tranquil Minds Mental Health">
+    <meta property="og:description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>">
+    <meta property="og:url" content="https://tranquilmindsmentalhealth.com/landing/">
+    <meta property="og:image" content="https://tranquilmindsmentalhealth.com/assets/tranquilminds-hero-banner.webp">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MedicalClinic",
+          "name": "Tranquil Minds Mental Health",
+          "url": "https://tranquilmindsmentalhealth.com/landing/",
+          "telephone": "+16124298280",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "154 East Broadway Street, Suite 2",
+            "addressLocality": "Monticello",
+            "addressRegion": "MN",
+            "postalCode": "55362",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {"@type": "Question", "name": "Is Neurostar® TMS therapy painful?", "acceptedAnswer": {"@type": "Answer", "text": "Most patients report a mild tapping sensation on the scalp resembling a woodpecker tapping. It is generally not painful, requires no anesthesia, and you can drive yourself home immediately after each session."}},
+            {"@type": "Question", "name": "Does insurance cover Neurostar® TMS?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, most major insurance providers (including Medicare, Blue Cross Blue Shield, United Healthcare, and Aetna) cover TMS for Treatment-Resistant Depression. Our care coordinators handle the entire pre-authorization process for you to ensure seamless coverage."}},
+            {"@type": "Question", "name": "How long does a course take?", "acceptedAnswer": {"@type": "Answer", "text": "A standard course typically involves daily sessions (Monday-Friday) for about 6 weeks, followed by a 3-week tapering phase. Each session lasts between 19 to 37 minutes, integrating perfectly into your daily routine."}},
+            {"@type": "Question", "name": "Are there any side effects?", "acceptedAnswer": {"@type": "Answer", "text": "Neurostar® TMS is extremely well-tolerated. The most common side effect is mild scalp discomfort during the first few sessions, which typically resolves quickly. Unlike medications, there are no systemic side effects like weight gain, drowsiness, or sexual dysfunction."}}
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body class="bg-cream font-sans text-primary min-h-screen flex flex-col selection:bg-primary/20 selection:text-primary">

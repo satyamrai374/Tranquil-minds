@@ -8,6 +8,58 @@ $hero_cta1_text   = 'Send a Message';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Call 612-429-8280';
 $hero_cta2_link   = 'tel:+16124298280';
+
+$page_schema = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "name": "Contact Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/contact.php",
+      "mainEntity": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://tranquilmindsmentalhealth.com/contact.php"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a physician referral to book a consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No referral is required. You can schedule a free 15-minute consultation directly online or by calling 612-429-8280."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Tranquil Minds located and is parking available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our clinic is at 154 East Broadway Street, Suite 2, Monticello, MN 55362, with free ground-level patient parking directly in front of the clinic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly will your team respond to my inquiry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A clinical coordinator replies within one business day (Monday through Friday, 9 AM to 6 PM) to answer questions and verify your insurance benefits."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 <?php include 'hero-service.php'; ?>
@@ -117,13 +169,20 @@ $hero_cta2_link   = 'tel:+16124298280';
                 </div>
             </div>
 
-            <!-- Pointer to form -->
-            <div class="text-center mt-12 fade-in-section">
+            <!-- Pointer to form & helpful resources -->
+            <div class="text-center mt-12 fade-in-section space-y-5">
                 <p class="text-gray-500 text-base">
                     Prefer to write?
                     <a href="#contact" class="text-accent font-bold hover:text-primary transition-colors underline underline-offset-4 decoration-accent/40">Fill out the form below</a>
-                    and we’ll be in touch.
+                    and we’ll be in touch within one business day.
                 </p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance Plans</a>
+                    <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                    <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                    <a href="locations.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Directions &amp; Service Areas</a>
+                    <a href="faq.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Common Questions</a>
+                </div>
             </div>
         </div>
     </section>

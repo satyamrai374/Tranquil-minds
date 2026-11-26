@@ -53,10 +53,49 @@ $hero_cta2_link   = '#content';
                     
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Conclusion</h3>
                     <p>Growing your mental health practice requires a consistent, strategic approach. By combining digital marketing tactics with traditional networking and a focus on the patient experience, you can build a thriving, sustainable practice.</p>
-                    
+
+                    <!-- Related Practice & Clinical Links -->
+                    <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore More From Tranquil Minds</h3>
+                        <p class="text-sm text-gray-500 mb-4">See how our Monticello, MN clinic applies patient-centered access, local care hubs, and evidence-based treatments:</p>
+                        <div class="flex flex-wrap gap-2.5 text-xs font-bold mb-5">
+                            <a href="tms-clinic-seo.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Clinic SEO Guide</a>
+                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="../locations.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">68+ Areas Served</a>
+                            <a href="index.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All Blog Articles</a>
+                        </div>
+                        <a href="#contact" class="inline-block px-7 py-3 bg-accent text-white rounded-full font-bold text-sm hover:bg-accent-light transition-colors">Schedule a Free Consultation &rarr;</a>
+                    </div>
+
                 </div>
             </div>
         </div>
     </section>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients.php"},
+          "headline": "How to Get More Patients for Your Mental Health Practice (10 Proven Strategies)",
+          "description": "Discover 10 proven strategies to get more patients for your mental health practice. Learn how to optimize your website, utilize SEO, and build referral networks.",
+          "image": "https://tranquilmindsmentalhealth.com/assets/blog/mental_health_patients.png",
+          "datePublished": "2026-08-19",
+          "author": {"@type": "Organization", "name": "Tranquil Minds Mental Health"},
+          "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+            {"@type": "ListItem", "position": 3, "name": "How to Get More Patients", "item": "https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients.php"}
+          ]
+        }
+      ]
+    }
+    </script>
 
 <?php include __DIR__ . '/../footer.php'; ?>

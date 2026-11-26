@@ -1,4 +1,5 @@
 <?php
+$default_condition = 'Depression';
 $page_title       = "What Are Common Side Effects of TMS Therapy? | Tranquil Minds Mental Health";
 $page_description = "Learn about the common, mild side effects of TMS therapy, how long they last, and what you can do to ensure a comfortable treatment experience.";
 $hero_title       = 'TMS Therapy Side Effects in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
@@ -18,6 +19,23 @@ $hero_cta2_link   = '#content';
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
                     
+                    <!-- Quick Answer / AEO Snapshot -->
+                    <div class="not-prose my-8 p-6 sm:p-8 bg-[#FAFAFF] border-2 border-primary/20 rounded-3xl shadow-sm">
+                        <div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest mb-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-accent animate-pulse"></span>
+                            Quick Answer for Patients &amp; Families
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">What Are the Common Side Effects of TMS Therapy?</h2>
+                        <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                            <strong>The most common side effects of TMS therapy are mild, temporary scalp discomfort and light tension headaches during the first week of treatment.</strong> Because TMS is localized and drug-free, it causes zero systemic medication side effects such as weight gain, sexual dysfunction, drowsiness, or memory loss.
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
+                            <a href="is-neurostar-tms-therapy-safe.php" class="text-accent hover:underline">NeuroStar Safety Guide &rarr;</a>
+                            <a href="../neurostar-tms.php" class="text-accent hover:underline">Explore NeuroStar® TMS &rarr;</a>
+                            <a href="#contact" class="text-accent hover:underline">Book Free Consultation &rarr;</a>
+                        </div>
+                    </div>
+
                     <!-- Introduction section -->
                     <p class="lead text-xl text-primary font-medium mb-6">Transcranial Magnetic Stimulation (TMS) therapy is widely recognized as a highly effective, remarkably safe, and exceptionally well-tolerated treatment for severe depression and various other mental health conditions.</p>
                     <p>Unlike systemic treatments such as traditional oral antidepressant medications, which circulate throughout the entire body and can cause a wide array of widespread side effects, TMS is a targeted, localized treatment.</p>
@@ -194,6 +212,19 @@ $hero_cta2_link   = '#content';
                         </details>
                     </div>
 
+                    <!-- Related Care & Guides -->
+                    <div class="not-prose mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7">
+                        <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related TMS Guides &amp; Care</h3>
+                        <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
+                            <a href="is-neurostar-tms-therapy-safe.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is NeuroStar TMS Safe?</a>
+                            <a href="how-does-neurostar-tms-work.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">How NeuroStar TMS Works</a>
+                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
+                            <a href="../tms-adults.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Adults</a>
+                            <a href="../tms-adolescents.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Teens (15+)</a>
+                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -268,6 +299,19 @@ $hero_cta2_link   = '#content';
             "text": "While TMS offers long-lasting relief for many, it is not considered a permanent cure. Many patients enjoy remission for a year or longer, and maintenance booster sessions can restore mood if needed."
           }
         }
+      ]
+    }
+    </script>
+
+    <!-- 3. BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy Side Effects", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects.php"}
       ]
     }
     </script>

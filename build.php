@@ -36,8 +36,14 @@ $pages = [
     'contact.php' => 'contact.html',
     'blog.php' => 'blog.html',
     'blog/index.php' => 'blog/index.html',
+    'blog/tms-therapy-for-treatment-resistant-depression.php' => 'blog/tms-therapy-for-treatment-resistant-depression.html',
+    'blog/tms-therapy-for-teenagers-adolescent-depression.php' => 'blog/tms-therapy-for-teenagers-adolescent-depression.html',
+    'blog/creyos-cognitive-testing-for-adhd-diagnosis.php' => 'blog/creyos-cognitive-testing-for-adhd-diagnosis.html',
     'blog/can-bipolar-disorder-be-managed-without-medication.php' => 'blog/can-bipolar-disorder-be-managed-without-medication.html',
+    'blog/tms-therapy-vs-antidepressants-comparison.php' => 'blog/tms-therapy-vs-antidepressants-comparison.html',
     'blog/is-psychotherapy-covered-by-insurance.php' => 'blog/is-psychotherapy-covered-by-insurance.html',
+    'blog/how-to-prepare-for-first-psychiatry-appointment.php' => 'blog/how-to-prepare-for-first-psychiatry-appointment.html',
+    'blog/postpartum-depression-treatment-options-tms.php' => 'blog/postpartum-depression-treatment-options-tms.html',
     'blog/how-does-neurostar-tms-work.php' => 'blog/how-does-neurostar-tms-work.html',
     'blog/is-ocd-a-disability.php' => 'blog/is-ocd-a-disability.html',
     'blog/is-neurostar-tms-therapy-safe.php' => 'blog/is-neurostar-tms-therapy-safe.html',
@@ -139,8 +145,16 @@ if (!is_dir('dist')) {
 foreach ($pages as $srcFile => $outFile) {
     unset($hide_contact, $hide_nav, $base_path, $page_schema, $extra_head, $head_start, $form_action);
     unset($page_title, $page_description, $hero_title, $hero_subtitle, $hero_badge, $hero_cta1_text, $hero_cta1_link, $hero_cta2_text, $hero_cta2_link);
+    unset($default_condition, $current_page_url, $canonical_url, $og_image, $og_type);
     $hide_contact = false;
     $base_path = (strpos($outFile, '/') !== false) ? '../' : '';
+    if ($outFile === 'index.html') {
+        $current_page_url = 'https://tranquilmindsmentalhealth.com/';
+    } elseif (preg_match('#^(blog|landing|psychiatry)/index\.html$#', $outFile, $m_dir)) {
+        $current_page_url = 'https://tranquilmindsmentalhealth.com/' . $m_dir[1] . '/';
+    } else {
+        $current_page_url = 'https://tranquilmindsmentalhealth.com/' . $outFile;
+    }
 
     if (!file_exists($srcFile)) {
         echo "Warning: $srcFile not found, skipping.\n";

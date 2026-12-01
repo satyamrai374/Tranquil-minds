@@ -6,6 +6,7 @@ $page_schema = '
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Locations & Service Areas",
       "url": "https://tranquilmindsmentalhealth.com/locations.php",
       "logo": "https://tranquilmindsmentalhealth.com/assets/logo/Tranquil-logo.png",

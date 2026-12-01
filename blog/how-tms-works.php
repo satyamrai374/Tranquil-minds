@@ -269,8 +269,9 @@ $hero_cta2_link   = '#content';
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/tms-works.png",  
       "author": {
         "@type": "Organization",
-        "name": "Tranquil Minds Mental Health"
-      },  
+        "name": "Tranquil Minds Mental Health",
+        "url": "https://tranquilmindsmentalhealth.com/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "Tranquil Minds Mental Health",
@@ -279,7 +280,8 @@ $hero_cta2_link   = '#content';
           "url": "https://tranquilmindsmentalhealth.com/assets/logo/Tranquil-logo.png"
         }
       },
-      "datePublished": "2024-07-26"
+      "datePublished": "2024-07-26",
+      "dateModified": "2026-11-26"
     }
     </script>
 

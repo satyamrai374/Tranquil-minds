@@ -6,6 +6,7 @@ $page_schema = '
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Best TMS Clinic in Minnesota",
       "url": "https://tranquilmindsmentalhealth.com/best-tms-clinic-minnesota.php",
       "telephone": "+16124298280",

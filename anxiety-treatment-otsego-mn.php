@@ -6,6 +6,7 @@ $page_schema = '
     "@graph": [
         {
             "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
             "name": "Tranquil Minds Mental Health - Generalized Anxiety & Panic Disorder Care for Otsego, MN",
             "url": "https://tranquilmindsmentalhealth.com/anxiety-treatment-otsego-mn.php",
             "telephone": "+16124298280",

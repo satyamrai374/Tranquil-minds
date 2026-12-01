@@ -83,7 +83,8 @@ $hero_cta2_link   = '#content';
           "description": "Discover 10 proven strategies to get more patients for your mental health practice. Learn how to optimize your website, utilize SEO, and build referral networks.",
           "image": "https://tranquilmindsmentalhealth.com/assets/blog/mental_health_patients.png",
           "datePublished": "2026-08-19",
-          "author": {"@type": "Organization", "name": "Tranquil Minds Mental Health"},
+          "dateModified": "2026-11-26",
+          "author": {"@type": "Organization", "name": "Tranquil Minds Mental Health", "url": "https://tranquilmindsmentalhealth.com/"},
           "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
         },
         {

@@ -6,6 +6,7 @@ $page_schema = '
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - TMS Therapy for Maple Grove, MN",
       "url": "https://tranquilmindsmentalhealth.com/tms-therapy-maple-grove-mn.php",
       "telephone": "+16124298280",

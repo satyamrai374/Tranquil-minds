@@ -1,6 +1,28 @@
 <?php
 $page_title       = "Accessibility Statement | Tranquil Minds Mental Health";
 $page_description = "Tranquil Minds Mental Health is committed to digital accessibility for all visitors. Read our accessibility statement and how to reach us with feedback.";
+$page_schema      = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Accessibility Statement | Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/accessibility-statement.html",
+      "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Accessibility Statement", "item": "https://tranquilmindsmentalhealth.com/accessibility-statement.html"}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 

@@ -554,6 +554,7 @@ $hero_cta2_link   = '#content';
       "author": {
         "@type": "Person",
         "name": "Roxanne DoBrava, APRN-CNP, PMHNP-BC",
+        "url": "https://tranquilmindsmentalhealth.com/about.html",
         "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
         "worksFor": {
           "@type": "MedicalOrganization",

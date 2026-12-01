@@ -45,7 +45,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
     <meta property="og:title" content="Compassionate Psychiatry &amp; Medication Management | Monticello &amp; MN Telehealth">
     <meta property="og:description" content="Board-certified psychiatric care, collaborative medication management, and non-medication options in Monticello, MN and via Telehealth statewide. Seen within days, not months.">
     <meta property="og:url" content="https://tranquilmindsmentalhealth.com/psychiatry/">
-    <meta property="og:image" content="https://tranquilmindsmentalhealth.com/assets/hero_image.jpg">
+    <meta property="og:image" content="https://tranquilmindsmentalhealth.com/assets/clinic.png">
     <meta property="og:site_name" content="Tranquil Minds Mental Health">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Compassionate Psychiatry &amp; Medication Management | Tranquil Minds MN">
@@ -55,10 +55,18 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://tranquilmindsmentalhealth.com/#website",
+          "url": "https://tranquilmindsmentalhealth.com/",
+          "name": "Tranquil Minds Mental Health",
+          "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+        },
+        {
           "@type": "MedicalClinic",
           "@id": "https://tranquilmindsmentalhealth.com/#clinic",
           "name": "Tranquil Minds Mental Health",
           "url": "https://tranquilmindsmentalhealth.com/",
+          "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
           "telephone": "+1-612-429-8280",
           "priceRange": "$$",
           "address": {

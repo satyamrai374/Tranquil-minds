@@ -18,7 +18,18 @@ $page_schema = '
       "@type": "MedicalClinic",
       "@id": "https://tranquilmindsmentalhealth.com/#clinic",
       "name": "Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/testimonials.php",
+      "url": "https://tranquilmindsmentalhealth.com/",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
+      "telephone": "+1-612-429-8280",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "154 E Broadway St, Suite 2",
+        "addressLocality": "Monticello",
+        "addressRegion": "MN",
+        "postalCode": "55362",
+        "addressCountry": "US"
+      },
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.2",

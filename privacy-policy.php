@@ -1,6 +1,28 @@
 <?php
 $page_title       = "Privacy Policy | Tranquil Minds Mental Health";
 $page_description = "The privacy policy for Tranquil Minds Mental Health in Monticello, MN — how we collect, use, and protect your information.";
+$page_schema      = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Privacy Policy | Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/privacy-policy.html",
+      "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://tranquilmindsmentalhealth.com/privacy-policy.html"}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 

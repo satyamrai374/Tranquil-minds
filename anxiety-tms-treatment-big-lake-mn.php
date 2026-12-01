@@ -6,6 +6,7 @@ $page_schema = '
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Anxiety TMS Treatment for Big Lake MN",
       "url": "https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn.php",
       "telephone": "+16124298280",

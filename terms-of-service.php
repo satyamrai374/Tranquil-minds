@@ -1,6 +1,28 @@
 <?php
 $page_title       = "Terms of Service | Tranquil Minds Mental Health";
 $page_description = "The terms of service governing the use of the Tranquil Minds Mental Health website in Monticello, MN.";
+$page_schema      = '
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Terms of Service | Tranquil Minds Mental Health",
+      "url": "https://tranquilmindsmentalhealth.com/terms-of-service.html",
+      "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Terms of Service", "item": "https://tranquilmindsmentalhealth.com/terms-of-service.html"}
+      ]
+    }
+  ]
+}
+</script>
+';
 ?>
 <?php include 'header.php'; ?>
 

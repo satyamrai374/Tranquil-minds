@@ -6,6 +6,7 @@ $page_schema = '
     "@graph": [
         {
             "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
             "name": "Tranquil Minds Mental Health - TMS Therapy for Montrose, MN",
             "url": "https://tranquilmindsmentalhealth.com/tms-therapy-montrose-mn.php",
             "telephone": "+16124298280",

@@ -6,6 +6,7 @@ $page_schema = '
     "@graph": [
         {
             "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
             "name": "Tranquil Minds Mental Health - Major Depressive Disorder Care for Elk River, MN",
             "url": "https://tranquilmindsmentalhealth.com/depression-tms-therapy-elk-river-mn.php",
             "telephone": "+16124298280",

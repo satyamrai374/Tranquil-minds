@@ -6,6 +6,7 @@ $page_schema = '
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Treatment-Resistant Depression for St. Michael MN",
       "url": "https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn.php",
       "telephone": "+16124298280",

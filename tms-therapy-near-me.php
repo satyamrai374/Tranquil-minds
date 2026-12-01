@@ -6,6 +6,7 @@ $page_schema = '
   "@graph": [
     {
       "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - TMS Therapy Near Me",
       "url": "https://tranquilmindsmentalhealth.com/tms-therapy-near-me.php",
       "telephone": "+16124298280",

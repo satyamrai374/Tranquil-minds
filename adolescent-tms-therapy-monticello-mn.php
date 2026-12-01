@@ -6,6 +6,7 @@ $page_schema = '
     "@graph": [
         {
             "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
             "name": "Tranquil Minds Mental Health - Adolescent Depression (Ages 15-21) Care for Monticello, MN",
             "url": "https://tranquilmindsmentalhealth.com/adolescent-tms-therapy-monticello-mn.php",
             "telephone": "+16124298280",

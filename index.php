@@ -11,12 +11,42 @@ $page_schema = '
       "@id": "https://tranquilmindsmentalhealth.com/#clinic",
       "name": "Tranquil Minds Mental Health",
       "url": "https://tranquilmindsmentalhealth.com/",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
+      "telephone": "+1-612-429-8280",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "154 E Broadway St, Suite 2",
+        "addressLocality": "Monticello",
+        "addressRegion": "MN",
+        "postalCode": "55362",
+        "addressCountry": "US"
+      },
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.2",
         "bestRating": "5",
         "ratingCount": "6"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tranquilmindsmentalhealth.com/#webpage",
+      "url": "https://tranquilmindsmentalhealth.com/",
+      "name": "Mental Health Clinic Monticello MN | Psychiatry & TMS Therapy",
+      "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"},
+      "about": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tranquilmindsmentalhealth.com/"
+        }
+      ]
     },
     {
       "@type": "FAQPage",

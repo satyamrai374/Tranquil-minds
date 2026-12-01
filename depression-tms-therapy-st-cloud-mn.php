@@ -6,6 +6,7 @@ $page_schema = '
     "@graph": [
         {
             "@type": "MedicalClinic",
+      "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
             "name": "Tranquil Minds Mental Health - Major Depressive Disorder Care for St. Cloud, MN",
             "url": "https://tranquilmindsmentalhealth.com/depression-tms-therapy-st-cloud-mn.php",
             "telephone": "+16124298280",

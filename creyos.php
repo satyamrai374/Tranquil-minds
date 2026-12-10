@@ -117,7 +117,7 @@ $page_schema = '
                 <!-- RIGHT: Image -->
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)]">
-                        <img src="landing/assets/creyos/Banner%201%20-%20v1.png" alt="The Creyos cognitive assessment platform" class="w-full h-auto block">
+                        <img src="landing/assets/creyos/Banner%201%20-%20v1.png" alt="The Creyos cognitive assessment platform" class="w-full h-auto block" width="1200" height="1000">
                     </div>
                     <!-- Floating card -->
                     <div class="absolute -bottom-6 -left-4 md:-left-8 bg-white rounded-2xl shadow-2xl border border-primary/5 px-5 py-4 flex items-center gap-4 max-w-[80%]">
@@ -223,7 +223,7 @@ $page_schema = '
                 ];
                 foreach ($banners as $b): ?>
                 <div class="rounded-[1.5rem] overflow-hidden shadow-lg border border-primary/8 bg-white hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <img src="<?php echo $b; ?>" alt="The Creyos cognitive assessment platform" class="w-full h-auto block">
+                    <img src="<?php echo $b; ?>" loading="lazy" alt="The Creyos cognitive assessment platform" class="w-full h-auto block">
                 </div>
                 <?php endforeach; ?>
             </div>
@@ -361,7 +361,7 @@ $page_schema = '
             <div class="max-w-5xl mx-auto bg-white rounded-[2.5rem] overflow-hidden shadow-xl border border-primary/5 flex flex-col lg:flex-row fade-in-section">
 
                 <div class="lg:w-2/5 relative overflow-hidden min-h-[380px]">
-                    <img src="assets/home/rox-image.png" alt="Roxanne DoBrava, Founder & Psychiatric Nurse Practitioner" class="absolute inset-0 w-full h-full object-cover object-top">
+                    <img src="assets/home/rox-image.png" alt="Roxanne DoBrava, Founder & Psychiatric Nurse Practitioner" class="absolute inset-0 w-full h-full object-cover object-top" width="340" height="353" loading="lazy">
                     <div class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-white/30 pointer-events-none"></div>
                     <div class="absolute bottom-6 left-6 lg:hidden">
                         <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold">

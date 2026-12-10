@@ -4,6 +4,7 @@ $page_description = "Learn why SEO and organic search are the most valuable pati
 $hero_title = 'TMS Clinic<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">SEO</span>';
 $hero_subtitle = 'Why Organic Search is Your Most Valuable Patient Channel.';
 $hero_badge = 'August 7, 2026 &middot; Practice Growth';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Updated Nov 26, 2026';
 $hero_cta1_text = 'Book a Free Consultation';
 $hero_cta1_link = '#contact';
 $hero_cta2_text = 'Read Guide';
@@ -16,7 +17,7 @@ $hero_cta2_link = '#content';
     <div class="w-full relative z-10 text-center">
         <img src="../assets/blog/tms_clinic_seo.png"
             alt="TMS Clinic SEO: Why Organic Search is Your Most Valuable Patient Channel"
-            class="w-full max-w-5xl mx-auto h-[400px] object-cover mb-10 rounded-3xl shadow-md">
+            class="w-full max-w-5xl mx-auto h-[400px] object-cover mb-10 rounded-3xl shadow-md" width="1024" height="1024">
         <div class="w-full px-4 md:px-12 lg:px-20 text-left">
             <div class="prose prose-lg max-w-none text-gray-600">
 

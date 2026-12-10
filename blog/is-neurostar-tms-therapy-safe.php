@@ -5,6 +5,7 @@ $page_description = "Learn about NeuroStar® TMS safety, side effects, risks, an
 $hero_title       = 'Is NeuroStar® TMS Therapy Safe? What to Know';
 $hero_subtitle    = 'An evidence-based guide to NeuroStar TMS safety, FDA clearances, non-systemic benefits, side effects, and patient care in Monticello, MN.';
 $hero_badge       = 'September 25, 2026 · 9 min read · TMS Therapy';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '../contact.php';
 $hero_cta2_text   = 'Read Safety Guide';
@@ -17,7 +18,7 @@ $hero_cta2_link   = '#content';
     <section id="content" class="py-10 bg-white relative overflow-hidden">
         <div class="w-full relative z-10 text-center">
             <!-- Featured Hero Thumbnail Image -->
-            <img src="../assets/blog/is-neurostar-tms-therapy-safe.png" alt="Is NeuroStar TMS Therapy Safe? Complete Safety & Profile Guide" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[400px] object-cover mb-10 rounded-3xl shadow-md">
+            <img src="../assets/blog/is-neurostar-tms-therapy-safe.png" alt="Is NeuroStar TMS Therapy Safe? Complete Safety & Profile Guide" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[400px] object-cover mb-10 rounded-3xl shadow-md" width="800" height="468">
             
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
@@ -518,6 +519,7 @@ $hero_cta2_link   = '#content';
       "description": "Learn about NeuroStar® TMS safety, side effects, risks, and FDA clearance at Tranquil Minds Mental Health in Monticello, MN.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/is-neurostar-tms-therapy-safe.png",
       "datePublished": "2026-09-25",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-09-29",
       "author": {
         "@type": "Organization",

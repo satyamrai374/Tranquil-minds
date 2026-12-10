@@ -81,7 +81,7 @@ $page_schema = '
                 foreach ($posts as $p): ?>
                 <a href="<?php echo $p['link']; ?>" class="group bg-white border border-primary/8 rounded-[1.5rem] overflow-hidden shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
                     <div class="h-52 w-full overflow-hidden relative">
-                        <img src="<?php echo $p['img']; ?>" alt="<?php echo strip_tags($p['t']); ?>" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img src="<?php echo $p['img']; ?>" loading="lazy" alt="<?php echo strip_tags($p['t']); ?>" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                         <div class="absolute top-4 left-4">
                             <span class="px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-primary text-[10px] font-bold uppercase tracking-widest"><?php echo $p['cat']; ?></span>
                         </div>

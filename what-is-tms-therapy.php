@@ -91,7 +91,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                 </div>
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[440px]">
-                        <img src="assets/neurostar/neurostar-2.webp" alt="TMS therapy targeting the brain regions that regulate mood" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/neurostar-2.webp" alt="TMS therapy targeting the brain regions that regulate mood" class="absolute inset-0 w-full h-full object-cover" width="2751" height="2281">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                     <div class="absolute -bottom-6 -left-4 md:-left-8 bg-white rounded-2xl shadow-2xl border border-primary/5 px-5 py-4 flex items-center gap-4 max-w-[80%]">
@@ -116,7 +116,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             <div class="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center mb-14">
                 <div class="fade-in-section relative order-2 lg:order-1">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[400px]">
-                        <img src="assets/neurostar/neurostar-1.webp" alt="A patient comfortably receiving TMS therapy" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/neurostar-1.webp" alt="A patient comfortably receiving TMS therapy" class="absolute inset-0 w-full h-full object-cover" width="800" height="466" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                 </div>
@@ -270,7 +270,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                 </div>
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[440px] bg-cream">
-                        <img src="landing/assets/neurostar-device/NeuroStar%20Side%20View.png" alt="The NeuroStar TMS device used for safe, precise treatment" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="landing/assets/neurostar-device/NeuroStar%20Side%20View.png" alt="The NeuroStar TMS device used for safe, precise treatment" class="absolute inset-0 w-full h-full object-cover" width="2000" height="1521" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                 </div>
@@ -370,7 +370,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                 <!-- Image -->
                 <div class="fade-in-section relative order-1 lg:order-2">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[440px]">
-                        <img src="assets/neurostar/neurostar-equipment.webp" alt="The NeuroStar TMS treatment chair and equipment" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/neurostar-equipment.webp" alt="The NeuroStar TMS treatment chair and equipment" class="absolute inset-0 w-full h-full object-cover" width="551" height="657" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent pointer-events-none"></div>
                         <div class="absolute bottom-6 left-6 right-6">
                             <div class="bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-5 py-4">

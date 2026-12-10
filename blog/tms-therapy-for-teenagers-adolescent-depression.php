@@ -7,6 +7,7 @@ $page_description = "Learn how FDA-cleared NeuroStar TMS therapy helps teenagers
 $hero_title       = 'TMS Therapy for Teenagers &amp;<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Adolescent Depression.</span>';
 $hero_subtitle    = 'What parents in Minnesota need to know about FDA-cleared NeuroStar® TMS for adolescents aged 15 and older.';
 $hero_badge       = 'November 24, 2026 · 8 min read · Adolescent Care';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 24, 2026';
 $hero_cta1_text   = 'Book Parent Consult';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -148,6 +149,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-24",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-24",
       "inLanguage": "en-US",
       "articleSection": "Adolescent Mental Health",

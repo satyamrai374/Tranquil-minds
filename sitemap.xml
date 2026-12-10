@@ -17,52 +17,46 @@
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
-    <url>
-        <loc>https://tranquilmindsmentalhealth.com/landing/</loc>
-        <lastmod>2026-09-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
-    </url>
 
     <!-- ==================== CORE SERVICES ==================== -->
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/neurostar-tms.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/neurostar-tms.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/what-is-tms-therapy.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/what-is-tms-therapy.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-adults.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-adults.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-adolescents.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-adolescents.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/medication-management.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/medication-management.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/psychotherapy.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/psychotherapy.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/creyos.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/creyos.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
@@ -70,79 +64,79 @@
 
     <!-- ==================== CONDITIONS WE TREAT ==================== -->
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/conditions.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/conditions.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/adhd.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/adhd.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/bipolar.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/bipolar.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/ptsd.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/ptsd.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/ocd.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/ocd.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/adolescent-mental-health.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/adolescent-mental-health.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/postpartum-depression.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/postpartum-depression.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/sleep-disorders.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/sleep-disorders.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/chronic-pain.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/chronic-pain.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/smoking-cessation.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/smoking-cessation.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
@@ -150,43 +144,43 @@
 
     <!-- ==================== PATIENT RESOURCES & INFO ==================== -->
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/about.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/about.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/contact.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/contact.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-assessment.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-assessment.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/faq.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/faq.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/insurance.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/insurance.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/testimonials.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/testimonials.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/careers.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/careers.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.60</priority>
@@ -200,109 +194,109 @@
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php</loc>
         <lastmod>2026-11-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php</loc>
         <lastmod>2026-11-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php</loc>
         <lastmod>2026-11-20</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/can-bipolar-disorder-be-managed-without-medication</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/can-bipolar-disorder-be-managed-without-medication.php</loc>
         <lastmod>2026-11-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php</loc>
         <lastmod>2026-11-12</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/is-psychotherapy-covered-by-insurance</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/is-psychotherapy-covered-by-insurance.php</loc>
         <lastmod>2026-11-09</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.php</loc>
         <lastmod>2026-11-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php</loc>
         <lastmod>2026-11-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work.php</loc>
         <lastmod>2026-10-19</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/is-ocd-a-disability.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/is-ocd-a-disability.php</loc>
         <lastmod>2026-10-13</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/is-neurostar-tms-therapy-safe.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/is-neurostar-tms-therapy-safe.php</loc>
         <lastmod>2026-09-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy.php</loc>
         <lastmod>2026-09-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients.php</loc>
         <lastmod>2026-08-19</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects.php</loc>
         <lastmod>2026-08-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo.php</loc>
         <lastmod>2026-08-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare.php</loc>
         <lastmod>2026-08-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance.php</loc>
         <lastmod>2026-08-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/blog/how-tms-works.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/blog/how-tms-works.php</loc>
         <lastmod>2026-07-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
@@ -310,435 +304,435 @@
 
     <!-- ==================== LEGAL & COMPLIANCE ==================== -->
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/privacy-policy.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/privacy-policy.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.40</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/terms-of-service.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/terms-of-service.php</loc>
         <lastmod>2026-09-01</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.40</priority>
     </url>
     <!-- ==================== LOCAL SERVICE AREAS & HYPERLOCAL PAGES ==================== -->
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/locations.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/locations.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-near-me.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-near-me.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/best-tms-clinic-minnesota.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/best-tms-clinic-minnesota.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/insurance-covered-tms-therapy.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/insurance-covered-tms-therapy.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/neurostar-tms-provider-near-me.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/neurostar-tms-provider-near-me.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-buffalo-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-buffalo-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-st-michael-albertville-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-st-michael-albertville-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-otsego-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-otsego-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-maple-grove-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-maple-grove-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-st-cloud-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-st-cloud-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-becker-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-becker-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-rogers-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-rogers-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-buffalo-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-buffalo-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-elk-river-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-elk-river-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-maple-grove-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-maple-grove-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
 
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-monticello-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-monticello-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-monticello-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-monticello-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-monticello-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-monticello-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-monticello-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-monticello-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression-monticello-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression-monticello-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/adolescent-tms-therapy-monticello-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/adolescent-tms-therapy-monticello-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-albertville-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-albertville-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-delano-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-delano-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-annandale-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-annandale-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-maple-lake-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-maple-lake-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-clearwater-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-clearwater-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-rockford-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-rockford-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-hanover-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-hanover-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-montrose-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-montrose-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-howard-lake-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-howard-lake-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-cokato-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-cokato-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-zimmerman-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-zimmerman-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-princeton-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-princeton-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-clear-lake-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-clear-lake-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-sartell-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-sartell-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-sauk-rapids-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-sauk-rapids-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-waite-park-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-waite-park-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-st-joseph-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-st-joseph-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-cold-spring-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-cold-spring-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-ramsey-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-ramsey-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-anoka-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-anoka-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-champlin-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-champlin-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-coon-rapids-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-coon-rapids-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-dayton-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-dayton-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-plymouth-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-plymouth-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-osseo-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-osseo-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-corcoran-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-corcoran-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-greenfield-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-greenfield-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-medina-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-medina-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-wayzata-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-wayzata-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-long-lake-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-long-lake-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-minnetonka-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-minnetonka-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-mound-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/tms-therapy-mound-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-maple-grove-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-maple-grove-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-maple-grove-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-maple-grove-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-maple-grove-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-maple-grove-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression-maple-grove-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/treatment-resistant-depression-maple-grove-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-elk-river-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-elk-river-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-elk-river-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-elk-river-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-st-cloud-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-st-cloud-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-st-cloud-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-st-cloud-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-st-cloud-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/ocd-treatment-st-cloud-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-rogers-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/depression-tms-therapy-rogers-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-otsego-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/anxiety-treatment-otsego-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-st-michael-mn.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-st-michael-mn.php</loc>
         <lastmod>2026-10-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
-        <loc>https://tranquilmindsmentalhealth.com/accessibility-statement.html</loc>
+        <loc>https://tranquilmindsmentalhealth.com/accessibility-statement.php</loc>
         <lastmod>2026-11-26</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>

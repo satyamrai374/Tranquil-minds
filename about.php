@@ -125,8 +125,7 @@ $show_story        = false;
                     <img
                         src="assets/about/tranquil-about-2.webp"
                         alt="Tranquil Minds Mental Health clinic interior — a calming, welcoming space for healing"
-                        class="absolute inset-0 w-full h-full object-cover"
-                    />
+                        class="absolute inset-0 w-full h-full object-cover" width="4000" height="3000" />
                     <!-- Gradient overlay -->
                     <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/20 to-transparent pointer-events-none"></div>
                     <!-- Bottom badge -->
@@ -222,8 +221,7 @@ $show_story        = false;
                         <img
                             src="assets/neurostar/neurostar-2.webp"
                             alt="Neurostar® TMS targeting brain regions for depression treatment"
-                            class="w-full h-auto block"
-                        />
+                            class="w-full h-auto block" width="2751" height="2281" loading="lazy" />
                         <!-- Gradient overlay bottom -->
                         <div class="absolute inset-0 bg-gradient-to-t from-[#2A163F]/80 via-transparent to-transparent pointer-events-none"></div>
                         <!-- Floating label -->
@@ -237,7 +235,7 @@ $show_story        = false;
 
                     <!-- Floating equipment card -->
                     <div class="absolute -bottom-8 -right-4 md:-right-8 w-40 md:w-52 bg-white rounded-[1.5rem] shadow-2xl overflow-hidden border border-primary/10">
-                        <img src="assets/neurostar/neurostar-equipment.webp" alt="Neurostar® TMS Equipment" class="w-full h-auto block" />
+                        <img src="assets/neurostar/neurostar-equipment.webp" alt="Neurostar® TMS Equipment" class="w-full h-auto block" width="551" height="657" loading="lazy" />
                         <div class="px-4 py-3 bg-white">
                             <div class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">Equipment</div>
                             <div class="text-primary text-xs font-bold">Neurostar® Advanced</div>
@@ -383,8 +381,7 @@ $show_story        = false;
                         <img
                             src="assets/new-imags/roxanne.webp"
                             alt="Roxanne DoBrava, Founder & Psychiatric Nurse Practitioner"
-                            class="absolute inset-0 w-full h-full object-cover object-top"
-                        />
+                            class="absolute inset-0 w-full h-full object-cover object-top" width="1410" height="1459" loading="lazy" />
                         <!-- Overlay gradient -->
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-white/20"></div>
                         <!-- Badge -->
@@ -433,7 +430,7 @@ $show_story        = false;
                     <!-- Portrait: photo when we have one, initials otherwise -->
                     <?php if (!empty($member['photo'])): ?>
                     <div class="relative w-full aspect-[4/5] overflow-hidden bg-primary/5">
-                        <img src="<?php echo $member['photo']; ?>"
+                        <img src="<?php echo $member['photo']; ?>" loading="lazy"
                             alt="<?php echo $member['name']; ?>, <?php echo trim($member['role']); ?> at Tranquil Minds Mental Health"
                             class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 group-hover/card:scale-105"
                             loading="lazy">

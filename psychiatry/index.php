@@ -260,7 +260,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
             
             <!-- Brand Logo & Title -->
             <a href="../index.php" class="flex items-center gap-2 sm:gap-2.5 md:gap-3 group flex-shrink-0">
-                <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health" class="h-7 sm:h-9 md:h-10 w-auto object-contain filter brightness-0 invert transition-transform group-hover:scale-105">
+                <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health" class="h-7 sm:h-9 md:h-10 w-auto object-contain filter brightness-0 invert transition-transform group-hover:scale-105" width="1060" height="913">
                 <div class="flex flex-col">
                     <span class="font-heading text-white font-bold text-base sm:text-lg md:text-xl xl:text-2xl tracking-tight leading-none group-hover:text-purple-200 transition-colors">Tranquil Minds</span>
                     <span class="text-[9px] sm:text-[10px] md:text-[11px] text-purple-200 font-semibold tracking-wider uppercase mt-0.5 hidden xs:block">Psychiatry &amp; Medication</span>
@@ -311,7 +311,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                 <!-- Drawer Header -->
                 <div class="flex items-center justify-between pb-4 border-b border-primary/10">
                     <div class="flex items-center gap-2">
-                        <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds" class="h-7 w-auto">
+                        <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds" class="h-7 w-auto" width="1060" height="913" loading="lazy">
                         <span class="font-heading text-primary font-bold text-lg">Tranquil Minds</span>
                     </div>
                     <button id="mobile-menu-close" type="button" class="p-1.5 text-primary hover:text-primary-dark rounded-lg hover:bg-primary/5 focus:outline-none" aria-label="Close menu">
@@ -561,12 +561,12 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                         <h3 class="text-base sm:text-lg font-bold text-primary">In-Network With Major Commercial Insurances &amp; Medicare</h3>
                     </div>
                     <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 opacity-85">
-                        <img src="../assets/insurances/blue-cross-logo.png" alt="Blue Cross Blue Shield" class="h-6 sm:h-7 object-contain">
-                        <img src="../assets/insurances/medicare.webp" alt="Medicare" class="h-6 sm:h-7 object-contain">
-                        <img src="../assets/insurances/united-healthcare-logo.jpeg" alt="UnitedHealthcare" class="h-6 sm:h-7 object-contain">
-                        <img src="../assets/insurances/aetna-logo.png" alt="Aetna" class="h-6 sm:h-7 object-contain">
-                        <img src="../assets/insurances/cigna.webp" alt="Cigna" class="h-5 sm:h-6 object-contain">
-                        <img src="../assets/insurances/optum-logo.png" alt="Optum" class="h-5 sm:h-6 object-contain">
+                        <img src="../assets/insurances/blue-cross-logo.png" alt="Blue Cross Blue Shield" class="h-6 sm:h-7 object-contain" width="739" height="167" loading="lazy">
+                        <img src="../assets/insurances/medicare.webp" alt="Medicare" class="h-6 sm:h-7 object-contain" width="167" height="96" loading="lazy">
+                        <img src="../assets/insurances/united-healthcare-logo.jpeg" alt="UnitedHealthcare" class="h-6 sm:h-7 object-contain" width="840" height="224" loading="lazy">
+                        <img src="../assets/insurances/aetna-logo.png" alt="Aetna" class="h-6 sm:h-7 object-contain" width="185" height="36" loading="lazy">
+                        <img src="../assets/insurances/cigna.webp" alt="Cigna" class="h-5 sm:h-6 object-contain" width="139" height="78" loading="lazy">
+                        <img src="../assets/insurances/optum-logo.png" alt="Optum" class="h-5 sm:h-6 object-contain" width="3840" height="2160" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -591,7 +591,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <div class="bg-white rounded-3xl p-6 sm:p-7 border border-primary/10 shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col justify-between group w-[85%] sm:w-[55%] flex-shrink-0 snap-center md:w-auto md:flex-shrink">
                         <div>
                             <div class="h-44 sm:h-48 w-full rounded-2xl overflow-hidden mb-5 relative">
-                                <img src="../assets/home/medication-management.png" alt="Psychiatric Medication Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="../assets/home/medication-management.png" alt="Psychiatric Medication Management" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width="1024" height="1024" loading="lazy">
                                 <div class="absolute top-3 left-3 bg-primary text-white text-[11px] font-bold px-3 py-1 rounded-full">Core Speciality</div>
                             </div>
                             <h3 class="text-xl font-bold text-primary mb-2">Psychiatric Medication Management</h3>
@@ -615,7 +615,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <div class="bg-white rounded-3xl p-6 sm:p-7 border border-primary/10 shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col justify-between group w-[85%] sm:w-[55%] flex-shrink-0 snap-center md:w-auto md:flex-shrink">
                         <div>
                             <div class="h-44 sm:h-48 w-full rounded-2xl overflow-hidden mb-5 relative">
-                                <img src="../assets/home/tranquil-main-image-home.webp" alt="Comprehensive Psychiatric Diagnostic Evaluations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="../assets/home/tranquil-main-image-home.webp" alt="Comprehensive Psychiatric Diagnostic Evaluations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width="1600" height="2133" loading="lazy">
                                 <div class="absolute top-3 left-3 bg-primary text-white text-[11px] font-bold px-3 py-1 rounded-full">New Patients</div>
                             </div>
                             <h3 class="text-xl font-bold text-primary mb-2">Psychiatric Diagnostic Evaluations</h3>
@@ -639,7 +639,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <div class="bg-white rounded-3xl p-6 sm:p-7 border border-primary/10 shadow-lg hover:shadow-xl transition-all duration-300 flex flex-col justify-between group w-[85%] sm:w-[55%] flex-shrink-0 snap-center md:w-auto md:flex-shrink">
                         <div>
                             <div class="h-44 sm:h-48 w-full rounded-2xl overflow-hidden mb-5 relative">
-                                <img src="../assets/home/psychotherapy.png" alt="Integrative Psychiatry and TMS Therapy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <img src="../assets/home/psychotherapy.png" alt="Integrative Psychiatry and TMS Therapy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width="1024" height="1024" loading="lazy">
                                 <div class="absolute top-3 left-3 bg-primary text-white text-[11px] font-bold px-3 py-1 rounded-full">Integrative Care</div>
                             </div>
                             <h3 class="text-xl font-bold text-primary mb-2">Integrative Psychiatry &amp; TMS</h3>
@@ -687,7 +687,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Condition 1: Depression -->
                     <div class="p-5 bg-cream/40 rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-md transition-all w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
                         <div class="h-40 rounded-xl overflow-hidden mb-4">
-                            <img src="../assets/home/depression.png" alt="Depression and Treatment-Resistant Depression" class="w-full h-full object-cover">
+                            <img src="../assets/home/depression.png" alt="Depression and Treatment-Resistant Depression" class="w-full h-full object-cover" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-lg font-bold text-primary mb-1.5">Depression &amp; Mood Disorders</h3>
                         <p class="text-xs text-gray-600 leading-relaxed font-medium">
@@ -698,7 +698,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Condition 2: Anxiety -->
                     <div class="p-5 bg-cream/40 rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-md transition-all w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
                         <div class="h-40 rounded-xl overflow-hidden mb-4">
-                            <img src="../assets/home/anxiety.png" alt="Anxiety and Panic Disorders" class="w-full h-full object-cover">
+                            <img src="../assets/home/anxiety.png" alt="Anxiety and Panic Disorders" class="w-full h-full object-cover" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-lg font-bold text-primary mb-1.5">Anxiety &amp; Panic Disorders</h3>
                         <p class="text-xs text-gray-600 leading-relaxed font-medium">
@@ -709,7 +709,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Condition 3: ADHD -->
                     <div class="p-5 bg-cream/40 rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-md transition-all w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
                         <div class="h-40 rounded-xl overflow-hidden mb-4">
-                            <img src="../assets/home/adhd.png" alt="ADHD Evaluation and Treatment" class="w-full h-full object-cover">
+                            <img src="../assets/home/adhd.png" alt="ADHD Evaluation and Treatment" class="w-full h-full object-cover" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-lg font-bold text-primary mb-1.5">ADHD &amp; Executive Functioning</h3>
                         <p class="text-xs text-gray-600 leading-relaxed font-medium">
@@ -720,7 +720,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Condition 4: Bipolar -->
                     <div class="p-5 bg-cream/40 rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-md transition-all w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
                         <div class="h-40 rounded-xl overflow-hidden mb-4">
-                            <img src="../assets/home/bipolar.png" alt="Bipolar Disorder" class="w-full h-full object-cover">
+                            <img src="../assets/home/bipolar.png" alt="Bipolar Disorder" class="w-full h-full object-cover" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-lg font-bold text-primary mb-1.5">Bipolar Disorder</h3>
                         <p class="text-xs text-gray-600 leading-relaxed font-medium">
@@ -731,7 +731,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Condition 5: PTSD -->
                     <div class="p-5 bg-cream/40 rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-md transition-all w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
                         <div class="h-40 rounded-xl overflow-hidden mb-4">
-                            <img src="../assets/home/ptsd.png" alt="PTSD and Trauma Care" class="w-full h-full object-cover">
+                            <img src="../assets/home/ptsd.png" alt="PTSD and Trauma Care" class="w-full h-full object-cover" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-lg font-bold text-primary mb-1.5">PTSD &amp; Trauma</h3>
                         <p class="text-xs text-gray-600 leading-relaxed font-medium">
@@ -742,7 +742,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Condition 6: OCD -->
                     <div class="p-5 bg-cream/40 rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-md transition-all w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
                         <div class="h-40 rounded-xl overflow-hidden mb-4">
-                            <img src="../assets/home/ocd.png" alt="OCD and Compulsive Cycles" class="w-full h-full object-cover">
+                            <img src="../assets/home/ocd.png" alt="OCD and Compulsive Cycles" class="w-full h-full object-cover" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-lg font-bold text-primary mb-1.5">OCD &amp; Intrusive Thoughts</h3>
                         <p class="text-xs text-gray-600 leading-relaxed font-medium">
@@ -1053,7 +1053,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                     <!-- Photo & Badges (5 Cols) -->
                     <div class="lg:col-span-5 relative">
                         <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-soft-purple">
-                            <img src="../assets/home/rox-image.png" alt="Roxanne DoBrava, APRN-CNP, PMHNP-BC" class="w-full h-auto object-cover max-h-[480px]">
+                            <img src="../assets/home/rox-image.png" alt="Roxanne DoBrava, APRN-CNP, PMHNP-BC" class="w-full h-auto object-cover max-h-[480px]" width="340" height="353" loading="lazy">
                             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-primary/95 via-primary/70 to-transparent p-5 text-white">
                                 <p class="font-bold text-lg font-heading">Roxanne DoBrava</p>
                                 <p class="text-xs text-purple-200">APRN-CNP, PMHNP-BC &bull; Clinic Founder</p>
@@ -1357,13 +1357,13 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                 <!-- Ambience Mobile Slider / Desktop Grid -->
                 <div class="flex overflow-x-auto gap-4 max-w-6xl mx-auto snap-x snap-mandatory sm:grid sm:grid-cols-3 sm:gap-6 sm:overflow-x-visible no-scrollbar pb-6 sm:pb-0 px-2 sm:px-0">
                     <div class="rounded-3xl overflow-hidden shadow-lg border border-primary/10 group h-64 sm:h-72 w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
-                        <img src="../assets/new-imags/ambience-1.webp" alt="Tranquil Minds Clinic Ambience" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="../assets/new-imags/ambience-1.webp" alt="Tranquil Minds Clinic Ambience" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width="1600" height="1312" loading="lazy">
                     </div>
                     <div class="rounded-3xl overflow-hidden shadow-lg border border-primary/10 group h-64 sm:h-72 w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
-                        <img src="../assets/new-imags/ambience-2.webp" alt="Tranquil Minds Consultation Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="../assets/new-imags/ambience-2.webp" alt="Tranquil Minds Consultation Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width="1600" height="1200" loading="lazy">
                     </div>
                     <div class="rounded-3xl overflow-hidden shadow-lg border border-primary/10 group h-64 sm:h-72 w-[80%] sm:w-auto flex-shrink-0 snap-center sm:flex-shrink">
-                        <img src="../assets/new-imags/ambience-3.webp" alt="Tranquil Minds Treatment Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="../assets/new-imags/ambience-3.webp" alt="Tranquil Minds Treatment Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width="1200" height="1600" loading="lazy">
                     </div>
                 </div>
 
@@ -1596,7 +1596,7 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
                 <!-- Left: Brand Info & Clinic Details (6 Cols) -->
                 <div class="lg:col-span-6 space-y-4 text-center lg:text-left">
                     <div class="flex items-center justify-center lg:justify-start gap-2.5">
-                        <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Logo" class="h-8 filter brightness-0 invert">
+                        <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Logo" class="h-8 filter brightness-0 invert" width="1060" height="913" loading="lazy">
                         <span class="font-heading text-white font-bold text-xl sm:text-2xl">Tranquil Minds</span>
                     </div>
                     

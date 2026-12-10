@@ -213,7 +213,7 @@ $default_condition = 'Depression';
 
                 <div class="lg:col-span-5 fade-in-section">
                     <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-primary/10">
-                        <img src="assets/neurostar/neurostar-2.webp" alt="Certified NeuroStar TMS provider treating patient in Minnesota" class="w-full h-[420px] object-cover">
+                        <img src="assets/neurostar/neurostar-2.webp" alt="Certified NeuroStar TMS provider treating patient in Minnesota" class="w-full h-[420px] object-cover" width="2751" height="2281">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
                             <span class="text-xs font-bold uppercase tracking-wider text-accent-light mb-1">Patented Technology</span>
                             <h3 class="text-2xl font-bold font-heading mb-1">Precise Neural Reactivation</h3>

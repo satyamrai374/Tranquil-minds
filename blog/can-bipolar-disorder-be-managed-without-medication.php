@@ -7,6 +7,7 @@ $page_description = "Can bipolar disorder be managed without medication? Learn w
 $hero_title       = 'Can Bipolar Disorder Be Managed<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Without Medication?</span>';
 $hero_subtitle    = 'An honest, evidence-based look at what therapy and lifestyle changes can and cannot do for bipolar disorder, why medication is usually the foundation, and how to make changes safely.';
 $hero_badge       = 'November 17, 2026 · 9 min read · Bipolar Disorder';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 17, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -495,6 +496,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-17",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-17",
       "inLanguage": "en-US",
       "articleSection": "Bipolar Disorder",

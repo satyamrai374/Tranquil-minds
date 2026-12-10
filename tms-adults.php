@@ -86,7 +86,7 @@ $hero_cta2_link   = '#how';
                 </div>
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[440px]">
-                        <img src="assets/neurostar/NeuroStar-adult.webp" alt="An adult receiving Neurostar® TMS therapy" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/NeuroStar-adult.webp" alt="An adult receiving Neurostar® TMS therapy" class="absolute inset-0 w-full h-full object-cover" width="2384" height="2384">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                     <div class="absolute -bottom-6 -left-4 md:-left-8 bg-white rounded-2xl shadow-2xl border border-primary/5 px-5 py-4 flex items-center gap-4 max-w-[80%]">
@@ -166,7 +166,7 @@ $hero_cta2_link   = '#how';
                 foreach ($treats as $t): ?>
                 <a href="<?php echo $t['link']; ?>" class="group bg-white border border-primary/8 rounded-[1.5rem] overflow-hidden shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1 transition-all duration-300 flex flex-col">
                     <div class="h-44 w-full overflow-hidden relative">
-                        <img src="<?php echo $t['img']; ?>" alt="<?php echo $t['t']; ?>" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img src="<?php echo $t['img']; ?>" loading="lazy" alt="<?php echo $t['t']; ?>" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-lg font-bold text-primary mb-2 group-hover:text-accent transition-colors"><?php echo $t['t']; ?></h3>
@@ -187,7 +187,7 @@ $hero_cta2_link   = '#how';
             <div class="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
                 <div class="fade-in-section relative order-2 lg:order-1">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[420px]">
-                        <img src="assets/neurostar/neurostar-equipment.webp" alt="The NeuroStar TMS treatment chair and equipment" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/neurostar-equipment.webp" alt="The NeuroStar TMS treatment chair and equipment" class="absolute inset-0 w-full h-full object-cover" width="551" height="657" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent pointer-events-none"></div>
                         <div class="absolute bottom-6 left-6 right-6">
                             <div class="bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-5 py-4">

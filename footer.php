@@ -331,7 +331,7 @@ if (empty($hide_contact)): ?>
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Testimonials</a>
                                 <a href="<?php echo $base_path; ?>faq.php"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">FAQ</a>
-                                <a href="<?php echo $base_path; ?>blog/index.php"
+                                <a href="<?php echo $base_path; ?>blog/"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Blog</a>
                                 <a href="<?php echo $base_path; ?>careers.php"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Careers</a>
@@ -344,6 +344,8 @@ if (empty($hide_contact)): ?>
                                      TMS</a>
                                 <a href="<?php echo $base_path; ?>what-is-tms-therapy.php"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">What Is TMS?</a>
+                                <a href="<?php echo $base_path; ?>psychiatry/"
+                                    class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Psychiatry</a>
                                 <a href="<?php echo $base_path; ?>medication-management.php"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Medication Management</a>
                                 <a href="<?php echo $base_path; ?>psychotherapy.php"

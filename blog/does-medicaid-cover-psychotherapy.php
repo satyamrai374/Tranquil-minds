@@ -4,6 +4,7 @@ $page_description = "Does Medicaid cover psychotherapy? Yes. Learn how Medicaid 
 $hero_title       = 'Does Medicaid Cover Psychotherapy?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Complete Benefits &amp; Cost Guide.</span>';
 $hero_subtitle    = 'A comprehensive, evidence-based guide to Medicaid psychotherapy coverage, covered therapy modalities, session limits, and finding compassionate care in Minnesota.';
 $hero_badge       = 'September 11, 2026 · 7 min read · Psychotherapy & Insurance';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 11, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -16,7 +17,7 @@ $hero_cta2_link   = '#content';
     <section id="content" class="py-10 bg-white relative overflow-hidden">
         <div class="w-full relative z-10 text-center">
             <!-- Featured Hero Thumbnail Image -->
-            <img src="../assets/blog/does-medicaid-cover-psychotherapy.png" alt="Does Medicaid Cover Psychotherapy?" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[400px] object-cover mb-10 rounded-3xl shadow-md">
+            <img src="../assets/blog/does-medicaid-cover-psychotherapy.png" alt="Does Medicaid Cover Psychotherapy?" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[400px] object-cover mb-10 rounded-3xl shadow-md" width="1376" height="768">
             
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
@@ -478,6 +479,7 @@ $hero_cta2_link   = '#content';
       "description": "Comprehensive guide detailing how Medicaid covers psychotherapy, covered modalities, cost-sharing, session limits, and Minnesota Medical Assistance mental health benefits.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/does-medicaid-cover-psychotherapy.png",
       "datePublished": "2026-09-11",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-09-11",
       "author": {
         "@type": "Organization",

@@ -16,6 +16,12 @@ Options -Indexes
     # Security: block hidden files (.git, .env, etc.)
     RewriteRule (^\.|/\.) - [F]
 
+    # Old /blog/slug.html URLs -> /blog/slug.php (301)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} ^(.+)\.html$ [NC]
+    RewriteCond %1.php -f
+    RewriteRule ^([^/]+)\.html$ /blog/$1.php [R=301,L,NC]
+
     # Don't rewrite real files or directories
     RewriteCond %{REQUEST_FILENAME} -f [OR]
     RewriteCond %{REQUEST_FILENAME} -d

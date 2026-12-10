@@ -1018,7 +1018,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         d="M9 5l7 7-7 7"></path>
                                 </svg>
                             </a>
-                            <a href="<?php echo $base_path; ?>blog/index.php"
+                            <a href="<?php echo $base_path; ?>blog/"
                                 class="flex items-center justify-between p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <span class="font-bold text-primary">Our Blog</span>
                                 <svg class="w-4 h-4 text-gray-300 group-hover/item:text-accent transition-colors"
@@ -1155,7 +1155,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
             ];
             $nav_mobile_resources = [
                 ['Testimonials', 'testimonials.php'],
-                ['Our Blog', 'blog/index.php'],
+                ['Our Blog', 'blog/'],
                 ['Depression Self-Test', 'depression-assessment.php'],
                 ['Global FAQ', 'faq.php'],
                 ['Cognitive Testing', 'creyos.php'],

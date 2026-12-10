@@ -7,6 +7,7 @@ $page_description = "Compare postpartum depression treatment options: psychother
 $hero_title       = 'Postpartum Depression<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Treatment Options.</span>';
 $hero_subtitle    = 'Compassionate pathways to maternal recovery—from therapy and carefully selected medication to drug-free NeuroStar® TMS compatible with breastfeeding.';
 $hero_badge       = 'November 3, 2026 · 8 min read · Perinatal Care';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 3, 2026';
 $hero_cta1_text   = 'Book Maternal Care Consult';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -137,6 +138,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-03",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-03",
       "inLanguage": "en-US",
       "articleSection": "Postpartum Mental Health",

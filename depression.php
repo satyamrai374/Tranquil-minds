@@ -111,8 +111,7 @@ $hero_cta2_link = '#treatments';
                         <img
                             src="assets/home/depression.png"
                             alt="A person finding hope and relief through depression treatment"
-                            class="absolute inset-0 w-full h-full object-cover"
-                        />
+                            class="absolute inset-0 w-full h-full object-cover" width="1024" height="1024" />
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                     <!-- Floating card -->
@@ -198,8 +197,7 @@ $hero_cta2_link = '#treatments';
                     <img
                         src="assets/home/rox-image.png"
                         alt="Roxanne DoBrava, Founder & Psychiatric Nurse Practitioner"
-                        class="absolute inset-0 w-full h-full object-cover object-top"
-                    />
+                        class="absolute inset-0 w-full h-full object-cover object-top" width="340" height="353" loading="lazy" />
                     <div class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-white/30 pointer-events-none"></div>
                     <!-- Badge -->
                     <div class="absolute bottom-6 left-6 lg:hidden">
@@ -388,7 +386,7 @@ $hero_cta2_link = '#treatments';
                 </div>
                 <!-- RIGHT: Image -->
                 <a href="creyos.php" class="fade-in-section block rounded-[2rem] overflow-hidden shadow-[0_30px_70px_-24px_rgba(42,22,63,0.35)] border border-primary/8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group">
-                    <img src="landing/assets/creyos/Banner%204%20-%20v1.png" alt="Creyos cognitive assessment platform" class="w-full h-auto block group-hover:scale-[1.02] transition-transform duration-500">
+                    <img src="landing/assets/creyos/Banner%204%20-%20v1.png" alt="Creyos cognitive assessment platform" class="w-full h-auto block group-hover:scale-[1.02] transition-transform duration-500" width="1200" height="1000" loading="lazy">
                 </a>
             </div>
         </div>

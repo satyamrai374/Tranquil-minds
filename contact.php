@@ -216,7 +216,7 @@ $page_schema = '
                 ];
                 foreach ($space as $sp): ?>
                 <div class="group relative rounded-[1.5rem] overflow-hidden aspect-[4/3] shadow-sm border border-primary/5 hover:shadow-xl transition-shadow duration-300">
-                    <img src="<?php echo $sp['img']; ?>" alt="<?php echo $sp['alt']; ?>"
+                    <img src="<?php echo $sp['img']; ?>" loading="lazy" alt="<?php echo $sp['alt']; ?>"
                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         loading="lazy">
                     <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent pointer-events-none">

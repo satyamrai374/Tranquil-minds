@@ -88,7 +88,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                     <?php if (!empty($p['svg'])): ?>
                     <svg viewBox="0 0 120 40" class="max-h-10 w-auto grayscale group-hover:grayscale-0 opacity-80 group-hover:opacity-100 transition-all"><text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" font-family="'Quicksand','sans-serif'" font-weight="800" font-size="28" fill="#113e94" letter-spacing="-0.5">medica</text></svg>
                     <?php else: ?>
-                    <img src="<?php echo $p['img']; ?>" alt="<?php echo $p['alt']; ?>" class="max-h-12 max-w-[80%] object-contain mix-blend-multiply grayscale group-hover:grayscale-0 opacity-80 group-hover:opacity-100 transition-all duration-300">
+                    <img src="<?php echo $p['img']; ?>" loading="lazy" alt="<?php echo $p['alt']; ?>" class="max-h-12 max-w-[80%] object-contain mix-blend-multiply grayscale group-hover:grayscale-0 opacity-80 group-hover:opacity-100 transition-all duration-300">
                     <?php endif; ?>
                 </div>
                 <?php endforeach; ?>

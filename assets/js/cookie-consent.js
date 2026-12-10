@@ -58,7 +58,10 @@
     "#tm-cookie-banner .tm-cc-reject{background:#fff;color:#502882}" +
     "#tm-cookie-banner .tm-cc-reject:hover{background:#F3F0F9}" +
     "#tm-cookie-banner button:focus-visible{outline:3px solid #8C78BE;outline-offset:2px}" +
-    "@media (max-width:480px){#tm-cookie-banner{left:12px;right:12px;bottom:12px;padding:18px}}";
+    "@media (max-width:480px){#tm-cookie-banner{left:0;right:0;bottom:0;max-width:none;border-radius:16px 16px 0 0;padding:12px 14px;font-size:12.5px;line-height:1.45}" +
+    "#tm-cookie-banner h2{font-size:14px;margin:0 0 2px}" +
+    "#tm-cookie-banner .tm-cc-actions{margin-top:10px;flex-wrap:nowrap;gap:8px}" +
+    "#tm-cookie-banner button{flex:1 1 0;padding:8px 12px}}";
 
   function privacyUrl() {
     var path = window.location.pathname;

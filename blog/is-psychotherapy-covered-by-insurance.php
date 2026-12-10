@@ -6,6 +6,7 @@ $page_description = "Is psychotherapy covered by insurance? Usually, yes. Learn 
 $hero_title       = 'Is Psychotherapy Covered by Insurance?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">What Patients Should Know.</span>';
 $hero_subtitle    = 'A clear, patient-friendly guide to how health insurance pays for talk therapy, what you can expect to pay, and how to check your mental health benefits before your first session.';
 $hero_badge       = 'November 9, 2026 · 9 min read · Psychotherapy &amp; Insurance';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 9, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -547,6 +548,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-09",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-09",
       "inLanguage": "en-US",
       "articleSection": "Psychotherapy & Insurance",

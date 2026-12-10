@@ -5,6 +5,7 @@ $page_description = "Is OCD a disability? Yes. Learn how severe OCD qualifies un
 $hero_title       = 'Is OCD a Disability?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Legal Rights, ADA &amp; Clinical Guide.</span>';
 $hero_subtitle    = 'An authoritative guide to OCD as a recognized psychiatric disability, common symptoms, diagnosis, ADA workplace protections, Social Security benefits, and care in Monticello, MN.';
 $hero_badge       = 'October 13, 2026 · 9 min read · OCD Care & Mental Health Rights';
+$hero_byline      = 'Written and medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 13, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '../contact.php';
 $hero_cta2_text   = 'Read Full Guide';
@@ -17,7 +18,7 @@ $hero_cta2_link   = '#content';
     <section id="content" class="py-10 bg-white relative overflow-hidden">
         <div class="w-full relative z-10 text-center">
             <!-- Featured Hero Thumbnail Image -->
-            <img src="../assets/blog/is-ocd-a-disability.png" alt="Is OCD a Disability? Legal Rights, ADA Protections, and Clinical Care Guide" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[400px] object-cover mb-10 rounded-3xl shadow-md">
+            <img src="../assets/blog/is-ocd-a-disability.png" alt="Is OCD a Disability? Legal Rights, ADA Protections, and Clinical Care Guide" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[400px] object-cover mb-10 rounded-3xl shadow-md" width="1376" height="768">
             
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
@@ -426,11 +427,12 @@ $hero_cta2_link   = '#content';
       "description": "Is OCD a disability? Yes. Learn how severe OCD qualifies under the ADA, Social Security Blue Book 12.06, common symptoms, diagnosis, and treatments in MN.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/is-ocd-a-disability.png",
       "datePublished": "2026-10-13",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-10-13",
       "author": {
         "@type": "Person",
         "name": "Roxanne DoBrava, APRN-CNP, PMHNP-BC",
-        "url": "https://tranquilmindsmentalhealth.com/about.html",
+        "url": "https://tranquilmindsmentalhealth.com/about.php",
         "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
         "worksFor": {
           "@type": "MedicalOrganization",

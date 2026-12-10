@@ -222,7 +222,7 @@ $hero_cta2_link   = '#contact';
 
                 <div class="lg:col-span-5 fade-in-section">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border border-primary/10">
-                        <img src="assets/new-imags/ambience-1.webp" alt="Tranquil Minds relaxing clinic waiting suite in Monticello MN" class="w-full h-[440px] object-cover">
+                        <img src="assets/new-imags/ambience-1.webp" alt="Tranquil Minds relaxing clinic waiting suite in Monticello MN" class="w-full h-[440px] object-cover" width="1600" height="1312">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
                             <span class="inline-block px-3 py-1 bg-accent/80 backdrop-blur-md rounded-full text-xs font-bold uppercase tracking-widest mb-2 w-max">Peaceful Atmosphere</span>
                             <h3 class="text-2xl font-bold font-heading mb-1">Tranquil Minds Headquarters</h3>
@@ -643,7 +643,7 @@ $hero_cta2_link   = '#contact';
                     <a href="tms-therapy-near-me.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Therapy Near Me</a>
                     <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance-Covered TMS</a>
                     <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Free PHQ-9 Depression Self-Test</a>
-                    <a href="blog/index.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Mental Health Resource Blog</a>
+                    <a href="blog/" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Mental Health Resource Blog</a>
                 </div>
             </div>
         </div>

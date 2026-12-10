@@ -7,6 +7,7 @@ $page_description = "Explore TMS therapy for treatment-resistant depression (TRD
 $hero_title       = 'TMS Therapy for Treatment-Resistant<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Depression.</span>';
 $hero_subtitle    = 'How non-invasive NeuroStar® TMS restores underactive mood circuits when multiple antidepressant trials fail to bring lasting relief.';
 $hero_badge       = 'November 26, 2026 · 8 min read · Treatment-Resistant Depression';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -158,6 +159,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-26",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-26",
       "inLanguage": "en-US",
       "articleSection": "Treatment-Resistant Depression",

@@ -97,9 +97,7 @@ $page_schema = '
     class="relative min-h-[88vh] md:min-h-[85vh] flex items-center overflow-hidden mx-2 md:mx-6 mb-6 rounded-b-[2rem] md:rounded-b-[3rem] mt-0 pt-28 pb-14 md:pt-36 md:pb-20"
     id="home">
     <!-- Background Video -->
-    <video autoplay loop muted playsinline preload="auto" class="absolute inset-0 w-full h-full object-cover z-0">
-        <source src="assets/home/Web-Video-Hero-Section.mp4" type="video/mp4">
-    </video>
+    <video autoplay loop muted playsinline preload="none" poster="assets/home/Web-Video-Hero-Section-poster.webp" data-src="assets/home/Web-Video-Hero-Section-720.mp4" class="absolute inset-0 w-full h-full object-cover z-0" aria-hidden="true"></video><script>(function(v){if(matchMedia('(min-width:768px)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){v.src=v.getAttribute('data-src');var p=v.play();p&&p.catch(function(){})}})(document.currentScript.previousElementSibling)</script>
     <!-- Dark Overlay for Readability -->
     <div class="absolute inset-0 bg-primary/45 mix-blend-multiply z-[1]"></div>
     <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-black/20 z-[1]"></div>
@@ -328,7 +326,7 @@ $page_schema = '
                 <div
                     class="image-wrapper w-full max-w-md rounded-2xl md:rounded-[2rem] overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 group">
                     <img src="assets/home/tranquil-main-image-home.webp" alt="Peaceful Clinic Interior"
-                        class="block w-full h-auto transition-transform duration-500 group-hover:scale-105">
+                        class="block w-full h-auto transition-transform duration-500 group-hover:scale-105" width="1600" height="2133">
                 </div>
             </div>
         </div>
@@ -456,7 +454,7 @@ $page_schema = '
                 <div
                     class="image-wrapper w-full max-w-md rounded-[2.5rem] overflow-hidden shadow-2xl border border-primary/5 relative z-10 group bg-cream">
                     <img src="assets/neurostar/neurostar-equipment.webp" alt="Tranquil Minds Clinic Environment"
-                        class="block w-full h-auto transition-transform duration-700 group-hover:scale-105">
+                        class="block w-full h-auto transition-transform duration-700 group-hover:scale-105" width="551" height="657" loading="lazy">
 
                     <!-- Floating Badge -->
                     <div
@@ -531,7 +529,7 @@ $page_schema = '
                     </div>
 
                     <!-- Placeholder Image -->
-                    <img src="assets/bef-aft.webp" alt="Brain Activity Comparison" class="w-full h-auto rounded-2xl">
+                    <img src="assets/bef-aft.webp" alt="Brain Activity Comparison" class="w-full h-auto rounded-2xl" width="2816" height="1536" loading="lazy">
 
                     <p class="text-center text-xs text-primary/60 mt-4 font-medium italic">Visualization of neural
                         activity increases after TMS treatment.</p>
@@ -580,7 +578,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/depression.png" alt="Depression"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -611,7 +609,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/anxiety.png" alt="Anxiety"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -642,7 +640,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/adhd.png" alt="ADHD / ADD"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -673,7 +671,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/ptsd.png" alt="PTSD"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -704,7 +702,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/ocd.png" alt="OCD"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -735,7 +733,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/bipolar.png" alt="Bipolar Disorder"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -766,7 +764,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/sleep-disorders.png" alt="Sleep Disorders"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -797,7 +795,7 @@ $page_schema = '
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
                         <img src="assets/home/chronic-pain.png" alt="Chronic Pain"
-                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="600" height="400" loading="lazy">
                     </div>
                     <div class="px-2 pb-2">
                         <h3
@@ -874,7 +872,7 @@ $page_schema = '
                     class="relative overflow-hidden rounded-2xl aspect-[4/3] mb-5 bg-white/10 border border-white/20 group-hover:border-accent/50 transition-colors">
                     <!-- Image Placeholder -->
                     <img src="assets/neurostar/neurostar-2.webp" alt="Precision Targeting Visual"
-                        class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 scale-105 transition-all duration-700">
+                        class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 scale-105 transition-all duration-700" width="2751" height="2281" loading="lazy">
                     <div
                         class="absolute bottom-4 right-4 w-8 h-8 rounded-full border border-white/30 flex items-center justify-center font-bold text-sm bg-black/40 backdrop-blur-md text-white">
                         1</div>
@@ -896,8 +894,8 @@ $page_schema = '
                 <div
                     class="relative overflow-hidden rounded-2xl aspect-[4/3] mb-5 bg-white/10 border border-white/20 group-hover:border-accent/50 transition-colors">
                     <!-- Image Placeholder -->
-                    <img src="assets\neuro-center.webp" alt="Neuroplasticity Visual"
-                        class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 scale-100 group-hover:scale-110 transition-all duration-700">
+                    <img src="assets/neuro-center.webp" alt="Neuroplasticity Visual"
+                        class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 scale-100 group-hover:scale-110 transition-all duration-700" loading="lazy" width="4800" height="4200">
                     <div
                         class="absolute bottom-4 right-4 w-8 h-8 rounded-full border border-white/30 flex items-center justify-center font-bold text-sm bg-black/40 backdrop-blur-md text-white">
                         2</div>
@@ -919,7 +917,7 @@ $page_schema = '
                     class="relative overflow-hidden rounded-2xl aspect-[4/3] mb-5 bg-white/10 border border-white/20 group-hover:border-accent/50 transition-colors">
                     <!-- Image Placeholder -->
                     <img src="assets/neurostar/neurostar-1.webp" alt="Long-term Relief Visual"
-                        class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+                        class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" width="800" height="466" loading="lazy">
                     <div
                         class="absolute bottom-4 right-4 w-8 h-8 rounded-full border border-white/30 flex items-center justify-center font-bold text-sm bg-black/40 backdrop-blur-md text-white">
                         3</div>
@@ -957,7 +955,7 @@ $page_schema = '
                 <div
                     class="relative rounded-tl-[4rem] rounded-br-[4rem] overflow-hidden shadow-xl group-hover:shadow-2xl transition-all duration-700">
                     <img src="assets/about/tranquil-about.webp" alt="Roxanne DoBrava, APRN-CNP, PMHNP-BC"
-                        class="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-700  max-h-[600px] grayscale-0">
+                        class="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-700  max-h-[600px] grayscale-0" width="3000" height="4000" loading="lazy">
                 </div>
             </div>
 
@@ -1486,7 +1484,7 @@ $page_schema = '
                 <div
                     class="bg-white rounded-2xl p-4 shadow-2xl group-hover:-translate-y-1 transition-transform duration-300">
                     <img src="assets/QR/phq-form.png" alt="QR code for the free PHQ-9 depression self-assessment"
-                        class="w-32 h-32 md:w-36 md:h-36 block" width="256" height="256">
+                        class="w-32 h-32 md:w-36 md:h-36 block" width="256" height="256" loading="lazy">
                 </div>
                 <span class="text-white/70 text-xs font-semibold mt-3 uppercase tracking-widest">Scan to Start</span>
             </a>
@@ -1528,31 +1526,31 @@ $page_schema = '
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/aetna-logo.png" alt="Aetna"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="185" height="36" loading="lazy">
             </div>
             <!-- Cigna -->
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/cigna.webp" alt="Cigna"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="139" height="78" loading="lazy">
             </div>
             <!-- MN BCBS -->
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/blue-cross-logo.png" alt="MN BCBS"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="739" height="167" loading="lazy">
             </div>
             <!-- Optum -->
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/optum-logo.png" alt="Optum"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="3840" height="2160" loading="lazy">
             </div>
             <!-- United Healthcare -->
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/united-new.png" alt="United Healthcare"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="738" height="231" loading="lazy">
             </div>
             <!-- Medica -->
             <div
@@ -1567,34 +1565,34 @@ $page_schema = '
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/medicare.webp" alt="Medicare"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="167" height="96" loading="lazy">
             </div>
             <!-- Medicaid - MN and WY -->
             <div
                 class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
                 <img src="assets/insurances/medicaid-gov-logo.png" alt="Medicaid - MN and WY"
-                    class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    class="max-h-full max-w-full object-contain mix-blend-multiply" width="800" height="160" loading="lazy">
             </div>
 
             <!-- Hidden for now (commented out) -->
             <!-- 
                 <div class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
-                    <img src="assets/insurances/anthem.webp" alt="Anthem" class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    <img src="assets/insurances/anthem.webp" alt="Anthem" class="max-h-full max-w-full object-contain mix-blend-multiply" width="204" height="68" loading="lazy">
                 </div>
                 <div class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
-                    <img src="assets/insurances/carelon-logo.png" alt="Carelon" class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    <img src="assets/insurances/carelon-logo.png" alt="Carelon" class="max-h-full max-w-full object-contain mix-blend-multiply" width="632" height="148" loading="lazy">
                 </div>
                 <div class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
-                    <img src="assets/insurances/humana-logo.png" alt="Humana" class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    <img src="assets/insurances/humana-logo.png" alt="Humana" class="max-h-full max-w-full object-contain mix-blend-multiply" width="599" height="142" loading="lazy">
                 </div>
                 <div class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
-                    <img src="assets/insurances/Kaiser-Permanente-Logo.png" alt="Kaiser Permanente" class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    <img src="assets/insurances/Kaiser-Permanente-Logo.png" alt="Kaiser Permanente" class="max-h-full max-w-full object-contain mix-blend-multiply" width="1517" height="566" loading="lazy">
                 </div>
                 <div class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
-                    <img src="assets/insurances/meritain-health-logo.jpeg" alt="Meritain Health" class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    <img src="assets/insurances/meritain-health-logo.jpeg" alt="Meritain Health" class="max-h-full max-w-full object-contain mix-blend-multiply" width="428" height="144" loading="lazy">
                 </div>
                 <div class="h-12 w-32 md:w-40 flex items-center justify-center filter grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300 hover:scale-105">
-                    <img src="assets/insurances/tricare.webp" alt="TRICARE" class="max-h-full max-w-full object-contain mix-blend-multiply">
+                    <img src="assets/insurances/tricare.webp" alt="TRICARE" class="max-h-full max-w-full object-contain mix-blend-multiply" width="1513" height="756" loading="lazy">
                 </div>
                 -->
         </div>
@@ -1648,7 +1646,7 @@ $page_schema = '
                         <a href="conditions.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">All Conditions &rarr;</a>
                         <a href="locations.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">68+ Areas Served &rarr;</a>
                         <a href="depression-assessment.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test &rarr;</a>
-                        <a href="blog/index.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Clinical Blog &rarr;</a>
+                        <a href="blog/" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Clinical Blog &rarr;</a>
                     </div>
                 </div>
             </div>

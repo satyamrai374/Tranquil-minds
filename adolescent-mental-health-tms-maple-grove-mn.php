@@ -228,7 +228,7 @@ $default_condition = 'Adolescent Mental Health';
                 <div class="lg:col-span-5 fade-in-section">
                     <div class="bg-white rounded-3xl p-8 border border-primary/10 shadow-xl">
                         <div class="relative rounded-2xl overflow-hidden mb-6">
-                            <img src="assets/neurostar/teen.webp" alt="Teenager receiving safe NeuroStar TMS therapy in Minnesota" class="w-full h-52 object-cover">
+                            <img src="assets/neurostar/teen.webp" alt="Teenager receiving safe NeuroStar TMS therapy in Minnesota" class="w-full h-52 object-cover" width="1000" height="668">
                         </div>
                         <h3 class="text-2xl font-bold text-primary font-heading mb-3">Why Parents Choose NeuroStar for Teens</h3>
                         <ul class="space-y-3 text-sm text-gray-700">

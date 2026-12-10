@@ -114,7 +114,7 @@ $page_description = "Thank you for requesting a psychiatric consultation at Tran
     <header class="w-full bg-primary py-4 border-b border-white/10 shadow-md">
         <div class="container mx-auto px-6 flex items-center justify-between">
             <a href="index.php" class="flex items-center gap-2 sm:gap-3 group">
-                <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Logo" class="h-9 sm:h-11 w-auto filter brightness-0 invert">
+                <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Logo" class="h-9 sm:h-11 w-auto filter brightness-0 invert" width="1060" height="913">
                 <span class="font-heading text-white font-bold text-lg sm:text-2xl tracking-tight leading-none group-hover:text-purple-200 transition-colors">Tranquil Minds</span>
             </a>
 

@@ -78,7 +78,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
     <!-- Google reCAPTCHA -->
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     <link rel="canonical" href="https://tranquilmindsmentalhealth.com/landing/">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="noindex, follow">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Tranquil Minds Mental Health">
     <meta property="og:title" content="Free Consultation - NeuroStar® TMS Therapy | Tranquil Minds Mental Health">
@@ -158,7 +158,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
             <!-- Brand Logo & Text -->
             <a href="../index.html" class="flex items-center gap-1.5 md:gap-3 group">
                 <img src="assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health Logo"
-                    class="h-8 md:h-12 w-auto object-contain filter brightness-0 invert">
+                    class="h-8 md:h-12 w-auto object-contain filter brightness-0 invert" width="1060" height="913">
                 <span
                     class="font-heading text-white font-bold text-base md:text-2xl tracking-tight leading-none group-hover:text-purple-300 transition-colors">Tranquil
                     Minds</span>
@@ -494,7 +494,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         class="group bg-cream/30 border border-primary/5 rounded-[2rem] p-5 hover:bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300 flex flex-col w-[85%] sm:w-[55%] flex-shrink-0 snap-center lg:w-auto lg:flex-shrink">
                         <div class="h-44 md:h-52 w-full rounded-2xl overflow-hidden mb-5">
                             <img src="assets/home/depression.png" alt="Depression Treatment"
-                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">
                             Depression</h3>
@@ -507,7 +507,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         class="group bg-cream/30 border border-primary/5 rounded-[2rem] p-5 hover:bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300 flex flex-col w-[85%] sm:w-[55%] flex-shrink-0 snap-center lg:w-auto lg:flex-shrink">
                         <div class="h-44 md:h-52 w-full rounded-2xl overflow-hidden mb-5">
                             <img src="assets/home/anxiety.png" alt="Anxiety Relief"
-                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">
                             Anxiety</h3>
@@ -520,7 +520,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         class="group bg-cream/30 border border-primary/5 rounded-[2rem] p-5 hover:bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300 flex flex-col w-[85%] sm:w-[55%] flex-shrink-0 snap-center lg:w-auto lg:flex-shrink">
                         <div class="h-44 md:h-52 w-full rounded-2xl overflow-hidden mb-5">
                             <img src="assets/home/adhd.png" alt="ADHD & Executive Function"
-                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">ADHD
                             / ADD</h3>
@@ -533,7 +533,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         class="group bg-cream/30 border border-primary/5 rounded-[2rem] p-5 hover:bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300 flex flex-col w-[85%] sm:w-[55%] flex-shrink-0 snap-center lg:w-auto lg:flex-shrink">
                         <div class="h-44 md:h-52 w-full rounded-2xl overflow-hidden mb-5">
                             <img src="assets/home/ptsd.png" alt="PTSD Recovery"
-                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">PTSD
                         </h3>
@@ -546,7 +546,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         class="group bg-cream/30 border border-primary/5 rounded-[2rem] p-5 hover:bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300 flex flex-col w-[85%] sm:w-[55%] flex-shrink-0 snap-center lg:w-auto lg:flex-shrink">
                         <div class="h-44 md:h-52 w-full rounded-2xl overflow-hidden mb-5">
                             <img src="assets/home/ocd.png" alt="OCD Treatment"
-                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">OCD
                         </h3>
@@ -559,7 +559,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         class="group bg-cream/30 border border-primary/5 rounded-[2rem] p-5 hover:bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300 flex flex-col w-[85%] sm:w-[55%] flex-shrink-0 snap-center lg:w-auto lg:flex-shrink">
                         <div class="h-44 md:h-52 w-full rounded-2xl overflow-hidden mb-5">
                             <img src="assets/home/bipolar.png" alt="Bipolar Disorder Specialized Care"
-                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         </div>
                         <h3 class="text-xl font-bold text-primary mb-2 group-hover:text-primary transition-colors">
                             Bipolar Disorder</h3>
@@ -659,7 +659,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                         <div
                             class="relative rounded-tl-[3.5rem] rounded-br-[3.5rem] overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-700">
                             <img src="assets/home/rox-image.png" alt="Roxanne DoBrava, APRN-CNP, PMHNP-BC"
-                                class="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-700 max-h-[500px]">
+                                class="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-700 max-h-[500px]" width="340" height="353" loading="lazy">
                         </div>
                     </div>
 
@@ -895,7 +895,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
                 <!-- Brand -->
                 <div class="text-center md:text-left">
                     <img src="assets/logo/Tranquil-logo.png" alt="Tranquil Minds Logo"
-                        class="h-8 mx-auto md:mx-0 opacity-80 filter brightness-0 invert mb-3">
+                        class="h-8 mx-auto md:mx-0 opacity-80 filter brightness-0 invert mb-3" width="1060" height="913" loading="lazy">
                     <p class="leading-relaxed">Realigning the rhythms of the mind.</p>
                 </div>
                 <!-- Contact Info -->

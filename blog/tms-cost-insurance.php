@@ -5,6 +5,7 @@ $page_description = "Wondering how much TMS therapy in Monticello, MN costs with
 $hero_title       = 'TMS Cost & Insurance in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'A Complete Guide to NeuroStar TMS Coverage and out-of-pocket costs.';
 $hero_badge       = 'July 14, 2024 · TMS Therapy';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -15,7 +16,7 @@ $hero_cta2_link   = '#content';
 
     <section id="content" class="py-10 bg-white relative overflow-hidden">
         <div class="w-full relative z-10 text-center">
-            <img src="../assets/blog/tms-cost.png" alt="How Much Does TMS Cost With Insurance?" class="w-full max-w-5xl mx-auto h-auto mb-10 rounded-3xl shadow-md">
+            <img src="../assets/blog/tms-cost.png" alt="How Much Does TMS Cost With Insurance?" class="w-full max-w-5xl mx-auto h-auto mb-10 rounded-3xl shadow-md" width="1024" height="1024">
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
                         <!-- Quick Answer / AEO Snapshot -->
@@ -251,6 +252,7 @@ $hero_cta2_link   = '#content';
         }
       },
       "datePublished": "2024-07-14",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-26"
     }
     </script>

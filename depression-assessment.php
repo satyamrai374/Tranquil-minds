@@ -90,7 +90,7 @@ $page_schema = '
                 <!-- RIGHT: Image -->
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[420px]">
-                        <img src="assets/home/depression.png" alt="A calm moment of self-reflection and checking in on your mental health" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/home/depression.png" alt="A calm moment of self-reflection and checking in on your mental health" class="absolute inset-0 w-full h-full object-cover" width="1024" height="1024">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                     <div class="absolute -bottom-6 -left-4 md:-left-8 bg-white rounded-2xl shadow-2xl border border-primary/5 px-5 py-4 flex items-center gap-4 max-w-[80%]">
@@ -135,7 +135,7 @@ $page_schema = '
                     <div class="flex flex-col items-center fade-in-section">
                         <div class="bg-white rounded-[1.5rem] p-5 shadow-2xl">
                             <a href="<?php echo $phq_url; ?>" target="_blank" rel="noopener">
-                                <img src="assets/QR/phq-form.png" alt="QR code to open the PHQ-9 depression self-assessment" class="w-44 h-44 md:w-52 md:h-52 block" width="256" height="256">
+                                <img src="assets/QR/phq-form.png" alt="QR code to open the PHQ-9 depression self-assessment" class="w-44 h-44 md:w-52 md:h-52 block" width="256" height="256" loading="lazy">
                             </a>
                         </div>
                         <p class="text-white/70 text-sm font-semibold mt-4">Scan to take it on your phone</p>

@@ -126,7 +126,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             <div class="fade-in-section relative">
                 <div
                     class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[420px]">
-                    <img src="<?php echo $cond['overview']['image']; ?>"
+                    <img src="<?php echo $cond['overview']['image']; ?>" loading="lazy"
                         alt="<?php echo $cond['overview']['image_alt']; ?>"
                         class="absolute inset-0 w-full h-full object-cover">
                     <div
@@ -220,7 +220,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             <!-- Photo -->
             <div class="lg:w-2/5 relative overflow-hidden min-h-[380px]">
                 <img src="assets/home/rox-image.png" alt="Roxanne DoBrava, Founder & Psychiatric Nurse Practitioner"
-                    class="absolute inset-0 w-full h-full object-cover object-top">
+                    class="absolute inset-0 w-full h-full object-cover object-top" width="340" height="353" loading="lazy">
                 <div
                     class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-white/30 pointer-events-none">
                 </div>
@@ -416,7 +416,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                 <!-- RIGHT: Image -->
                 <a href="creyos.php"
                     class="fade-in-section block rounded-[2rem] overflow-hidden shadow-[0_30px_70px_-24px_rgba(42,22,63,0.35)] border border-primary/8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group">
-                    <img src="<?php echo $cond['creyos']['strip']; ?>" alt="Creyos cognitive assessment platform"
+                    <img src="<?php echo $cond['creyos']['strip']; ?>" loading="lazy" alt="Creyos cognitive assessment platform"
                         class="w-full h-auto block group-hover:scale-[1.02] transition-transform duration-500">
                 </a>
             </div>

@@ -177,7 +177,7 @@ HTML;
                     class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[420px]">
                     <img src="assets/neurostar/neurostar-2.webp"
                         alt="Neurostar® TMS therapy targeting the brain regions involved in mood"
-                        class="absolute inset-0 w-full h-full object-cover">
+                        class="absolute inset-0 w-full h-full object-cover" width="2751" height="2281">
                     <div
                         class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none">
                     </div>
@@ -330,7 +330,7 @@ HTML;
                     <a href="<?php echo $t['link']; ?>"
                         class="group bg-white rounded-[1.5rem] overflow-hidden border border-primary/8 shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1 transition-all duration-300 flex flex-col">
                         <div class="h-40 w-full overflow-hidden relative">
-                            <img src="<?php echo $t['img']; ?>" alt="<?php echo $t['t']; ?>"
+                            <img src="<?php echo $t['img']; ?>" loading="lazy" alt="<?php echo $t['t']; ?>"
                                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" <?php if (!empty($t['pos'])): ?> style="object-position: <?php echo $t['pos']; ?>;" <?php endif; ?>>
                         </div>
                         <div class="p-6 flex flex-col flex-grow">
@@ -361,7 +361,7 @@ HTML;
                 <div
                     class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[380px]">
                     <img src="landing/assets/neurostar-device/NeuroStar%20Side%20View.png"
-                        alt="The NeuroStar TMS device, side view" class="absolute inset-0 w-full h-full object-cover">
+                        alt="The NeuroStar TMS device, side view" class="absolute inset-0 w-full h-full object-cover" width="2000" height="1521" loading="lazy">
                     <div
                         class="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent pointer-events-none">
                     </div>
@@ -526,7 +526,7 @@ HTML;
 
             <div class="lg:w-2/5 relative overflow-hidden min-h-[380px]">
                 <img src="assets/home/rox-image.png" alt="Roxanne DoBrava, Founder & Psychiatric Nurse Practitioner"
-                    class="absolute inset-0 w-full h-full object-cover object-top">
+                    class="absolute inset-0 w-full h-full object-cover object-top" width="340" height="353" loading="lazy">
                 <div
                     class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-white/30 pointer-events-none">
                 </div>

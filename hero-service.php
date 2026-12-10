@@ -41,6 +41,9 @@ $hero_cta2_link = $hero_cta2_link ?? '#tms';
                     style="font-family: 'Bauhaus Soft', cursive;">
                     <?php echo $hero_title; ?>
                 </h1>
+                <?php if (!empty($hero_byline)): ?>
+                <p class="-mt-4 mb-8 text-sm md:text-base text-white/80 font-medium leading-relaxed"><?php echo $hero_byline; ?></p>
+                <?php endif; ?>
 
                 <!-- Subtitle with Glass Card Effect -->
                 <p class="text-xl md:text-2xl text-gray-200 font-light mb-10 max-w-2xl leading-relaxed">

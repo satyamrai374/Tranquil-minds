@@ -87,7 +87,7 @@ $hero_cta2_link   = '#how';
                 </div>
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[420px]">
-                        <img src="assets/neurostar/teen.webp" alt="A teen finding relief through Neurostar® TMS therapy" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/teen.webp" alt="A teen finding relief through Neurostar® TMS therapy" class="absolute inset-0 w-full h-full object-cover" width="1000" height="668">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                     <div class="absolute -bottom-6 -left-4 md:-left-8 bg-white rounded-2xl shadow-2xl border border-primary/5 px-5 py-4 flex items-center gap-4 max-w-[80%]">
@@ -194,7 +194,7 @@ $hero_cta2_link   = '#how';
                 <!-- Image -->
                 <div class="fade-in-section relative">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-24px_rgba(42,22,63,0.35)] min-h-[440px]">
-                        <img src="assets/neurostar/adolescent-depression.webp" alt="A teenager finding relief from depression through Neurostar® TMS therapy" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="assets/neurostar/adolescent-depression.webp" alt="A teenager finding relief from depression through Neurostar® TMS therapy" class="absolute inset-0 w-full h-full object-cover" width="1000" height="667" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary/50 via-transparent to-transparent pointer-events-none"></div>
                     </div>
                 </div>

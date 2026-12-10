@@ -7,6 +7,7 @@ $page_description = "Discover how NeuroStar TMS works to treat depression with t
 $hero_title       = 'How Does NeuroStar TMS Work?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Benefits &amp; Treatment Explained.</span>';
 $hero_subtitle    = 'A clinical guide to how NeuroStar® TMS uses targeted magnetic pulses to stimulate underactive brain pathways to relieve depression without medication, systemic side effects, or downtime.';
 $hero_badge       = 'October 19, 2026 · 9 min read · TMS Therapy';
+$hero_byline      = 'Written and medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 19, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Explore How It Works';
@@ -19,7 +20,7 @@ $hero_cta2_link   = '#content';
     <section id="content" class="py-10 bg-white relative overflow-hidden">
         <div class="w-full relative z-10 text-center">
             <!-- Featured Hero Thumbnail Image -->
-            <img src="../assets/blog/how-does-neurostar-tms-work.png" alt="Young patient receiving NeuroStar TMS therapy with magnetic coil positioned on left forehead at Tranquil Minds Mental Health" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[450px] object-cover mb-10 rounded-3xl shadow-md">
+            <img src="../assets/blog/how-does-neurostar-tms-work.png" alt="Young patient receiving NeuroStar TMS therapy with magnetic coil positioned on left forehead at Tranquil Minds Mental Health" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[450px] object-cover mb-10 rounded-3xl shadow-md" width="1024" height="541">
             
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
@@ -550,11 +551,12 @@ $hero_cta2_link   = '#content';
       "description": "Discover how NeuroStar TMS works to treat depression with targeted magnetic pulses—no medication, sedation, or downtime. Care at Tranquil Minds in Monticello.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/how-does-neurostar-tms-work.png",
       "datePublished": "2026-10-19",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-10-19",
       "author": {
         "@type": "Person",
         "name": "Roxanne DoBrava, APRN-CNP, PMHNP-BC",
-        "url": "https://tranquilmindsmentalhealth.com/about.html",
+        "url": "https://tranquilmindsmentalhealth.com/about.php",
         "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
         "worksFor": {
           "@type": "MedicalOrganization",

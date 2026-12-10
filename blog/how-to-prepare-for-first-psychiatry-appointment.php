@@ -7,6 +7,7 @@ $page_description = "Nervous about your first psychiatric evaluation? Learn step
 $hero_title       = 'What to Expect at Your First<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Psychiatry Appointment.</span>';
 $hero_subtitle    = 'A calm, practical checklist covering intake questions, diagnosis, collaborative care planning, and Telehealth options across Minnesota.';
 $hero_badge       = 'November 6, 2026 · 7 min read · Patient Guide';
+$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 6, 2026';
 $hero_cta1_text   = 'Book Within 5–7 Days';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -135,6 +136,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-06",
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
       "dateModified": "2026-11-06",
       "inLanguage": "en-US",
       "articleSection": "Patient Care Guide",

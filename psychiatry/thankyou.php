@@ -183,6 +183,6 @@ $page_description = "Thank you for requesting a psychiatric consultation at Tran
     </footer>
 
     <script src="../assets/js/cookie-consent.js" defer></script>
-<script src="https://mykohi.com/site-capture.js" data-token="cmxizib7g0005j4bupdtrmtra" data-forms="off" async></script><!-- bp-site-capture -->
+<script src="https://mykohi.com/site-capture.js" data-token="cmxizib7g0005j4bupdtrmtra" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 </html>

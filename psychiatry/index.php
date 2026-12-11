@@ -1743,5 +1743,6 @@ $page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Mind
     </script>
 
     <script src="../assets/js/cookie-consent.js" defer></script>
+<script src="https://mykohi.com/site-capture.js" data-token="cmxizib7g0005j4bupdtrmtra" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 </html>

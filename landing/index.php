@@ -998,6 +998,7 @@ $page_description = "Schedule a free consultation for Neurostar® TMS therapy at
     </script>
 
     <script src="../assets/js/cookie-consent.js" defer></script>
+<script src="https://mykohi.com/site-capture.js" data-token="cmxizib7g0005j4bupdtrmtra" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 
 </html>

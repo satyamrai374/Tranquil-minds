@@ -16,5 +16,6 @@ if (!headers_sent() && php_sapi_name() !== 'cli') {
 <body style="font-family: sans-serif; text-align: center; padding: 50px;">
     <p>Redirecting to the <a href="blog/">Tranquil Minds Blog</a>...</p>
     <script>window.location.href = "blog/";</script>
+<script src="https://mykohi.com/site-capture.js" data-token="cmxizib7g0005j4bupdtrmtra" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 </html>

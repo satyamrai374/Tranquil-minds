@@ -1,6 +1,6 @@
 <?php
 $page_title       = "Insurance & Coverage | Tranquil Minds Mental Health";
-$page_description = "Tranquil Minds Mental Health in Monticello, MN accepts most major insurance plans — including Aetna, Cigna, Blue Cross MN, Optum, UnitedHealthcare, Medica, Medicare, and Medicaid. We handle the pre-authorization for you.";
+$page_description = "Insurance accepted at Tranquil Minds in Monticello, MN, including Medicare, Medicaid and most major plans. We handle the pre-authorization.";
 $hero_title       = 'Insurance,<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Made Simple.</span>';
 $hero_subtitle    = 'Quality mental-health care should be accessible. We accept most major insurance plans and handle the entire pre-authorization process — so you can focus on feeling better.';
 $hero_badge       = 'Insurance &amp; Coverage';

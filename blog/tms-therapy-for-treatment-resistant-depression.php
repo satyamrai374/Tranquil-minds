@@ -2,8 +2,8 @@
 $default_condition = 'Treatment-Resistant Depression';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "TMS Therapy for Treatment-Resistant Depression | Tranquil Minds MN";
-$page_description = "Explore TMS therapy for treatment-resistant depression (TRD): NeuroStar 83% response & 62% remission rates, how 19-minute sessions work, and MN insurance coverage.";
+$page_title       = "TMS for Treatment-Resistant Depression | Tranquil Minds";
+$page_description = "What treatment-resistant depression means, how TMS sessions work, who may be a candidate, and how Minnesota insurance plans usually cover it.";
 $hero_title       = 'TMS Therapy for Treatment-Resistant<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Depression.</span>';
 $hero_subtitle    = 'How non-invasive NeuroStar® TMS restores underactive mood circuits when multiple antidepressant trials fail to bring lasting relief.';
 $hero_badge       = 'November 26, 2026 · 8 min read · Treatment-Resistant Depression';
@@ -13,7 +13,7 @@ $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.html';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-for-treatment-resistant-depression.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -148,7 +148,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.html"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php"
       },
       "headline": "TMS Therapy for Treatment-Resistant Depression: Success Rates & What to Expect",
       "description": "Explore TMS therapy for treatment-resistant depression (TRD): NeuroStar 83% response & 62% remission rates, how 19-minute sessions work, and MN insurance coverage.",
@@ -237,7 +237,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Treatment-Resistant Depression", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.html"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Treatment-Resistant Depression", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php"}
       ]
     }
     </script>

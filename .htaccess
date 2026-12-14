@@ -7,6 +7,11 @@ DirectoryIndex index.php index.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # One address only: https, no www (both used to answer 200)
+    RewriteCond %{HTTPS} off [OR]
+    RewriteCond %{HTTP_HOST} ^www\. [NC]
+    RewriteRule ^(.*)$ https://tranquilmindsmentalhealth.com/$1 [R=301,L,NE]
+
     # Redirect old blog.php to /blog/
     RewriteRule ^blog\.php$ /blog/ [R=301,L,NC]
 

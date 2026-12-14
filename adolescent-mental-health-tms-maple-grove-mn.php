@@ -142,7 +142,7 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Adolescent TMS & Mental Health Near Maple Grove MN | Teen Depression (15+)";
+$page_title       = "Teen TMS & Mental Health Care Near Maple Grove, MN (15+)";
 $page_description = "FDA-cleared adolescent TMS therapy for teenagers (15+) near Maple Grove, MN. Safe, drug-free depression care without medication side effects in Monticello.";
 $hero_title       = 'Adolescent TMS Therapy:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">For Maple Grove Teens.</span>';
 $hero_subtitle    = 'FDA-cleared for ages 15+. Protect your teenager from the risks of psychiatric medication side effects with proven, drug-free NeuroStar® magnetic therapy.';

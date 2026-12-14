@@ -2,7 +2,7 @@
 $default_condition = 'Anxiety';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "What to Expect at Your First Psychiatry Appointment | Tranquil Minds MN";
+$page_title       = "Your First Psychiatry Appointment: What to Expect";
 $page_description = "Nervous about your first psychiatric evaluation? Learn step by step what happens, what to bring, how long it takes, and fast 5–7 day booking in Minnesota.";
 $hero_title       = 'What to Expect at Your First<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Psychiatry Appointment.</span>';
 $hero_subtitle    = 'A calm, practical checklist covering intake questions, diagnosis, collaborative care planning, and Telehealth options across Minnesota.';
@@ -13,7 +13,7 @@ $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.html';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.php';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/how-to-prepare-for-first-psychiatry-appointment.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -125,7 +125,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.html"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.php"
       },
       "headline": "What to Expect at Your First Psychiatry Appointment: A Calm, Step-by-Step Guide",
       "description": "Nervous about your first psychiatric evaluation? Learn step by step what happens, what to bring, how long it takes, and fast 5–7 day booking in Minnesota.",
@@ -210,7 +210,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "First Psychiatry Appointment Guide", "item": "https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.html"}
+        {"@type": "ListItem", "position": 3, "name": "First Psychiatry Appointment Guide", "item": "https://tranquilmindsmentalhealth.com/blog/how-to-prepare-for-first-psychiatry-appointment.php"}
       ]
     }
     </script>

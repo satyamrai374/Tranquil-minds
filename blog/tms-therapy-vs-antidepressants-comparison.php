@@ -2,7 +2,7 @@
 $default_condition = 'Depression';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "TMS Therapy vs. Antidepressants: Effectiveness & Side Effects | Tranquil Minds";
+$page_title       = "TMS Therapy vs. Antidepressants: How They Compare";
 $page_description = "Compare TMS therapy vs. antidepressants side by side: remission rates, systemic side effects, treatment timeline, insurance coverage, and who benefits most.";
 $hero_title       = 'TMS Therapy vs.<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Antidepressants.</span>';
 $hero_subtitle    = 'An evidence-based comparison of remission rates, daily side effects, safety, and long-term outcomes for adults with depression.';
@@ -13,7 +13,7 @@ $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.html';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-vs-antidepressants-comparison.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -161,7 +161,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.html"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php"
       },
       "headline": "TMS Therapy vs. Antidepressants: Comparing Effectiveness, Side Effects & Remission",
       "description": "Compare TMS therapy vs. antidepressants side by side: remission rates, systemic side effects, treatment timeline, insurance coverage, and who benefits most.",
@@ -250,7 +250,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy vs. Antidepressants", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.html"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy vs. Antidepressants", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php"}
       ]
     }
     </script>

@@ -2,7 +2,7 @@
 $default_condition = 'Postpartum Depression';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "Postpartum Depression Treatment Options & Non-Drug TMS | Tranquil Minds MN";
+$page_title       = "Postpartum Depression: Treatment Options Including TMS";
 $page_description = "Compare postpartum depression treatment options: psychotherapy, breastfeeding-compatible medication management, and non-drug NeuroStar TMS therapy in Minnesota.";
 $hero_title       = 'Postpartum Depression<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Treatment Options.</span>';
 $hero_subtitle    = 'Compassionate pathways to maternal recovery—from therapy and carefully selected medication to drug-free NeuroStar® TMS compatible with breastfeeding.';
@@ -13,7 +13,7 @@ $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.html';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/postpartum-depression-treatment-options-tms.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -127,7 +127,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.html"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php"
       },
       "headline": "Postpartum Depression Treatment Options: Therapy, Medication & Non-Drug TMS Care",
       "description": "Compare postpartum depression treatment options: psychotherapy, breastfeeding-compatible medication management, and non-drug NeuroStar TMS therapy in Minnesota.",
@@ -216,7 +216,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Postpartum Depression Treatment Options", "item": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.html"}
+        {"@type": "ListItem", "position": 3, "name": "Postpartum Depression Treatment Options", "item": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php"}
       ]
     }
     </script>

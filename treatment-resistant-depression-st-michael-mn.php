@@ -141,7 +141,7 @@ $page_schema = '
 </script>
 ';
 $page_title       = "Treatment-Resistant Depression St. Michael MN | Expert Care";
-$page_description = "Specialized treatment-resistant depression (TRD) care for St. Michael & Albertville, MN. NeuroStar® TMS therapy located just 10 minutes west on I-94 in Monticello.";
+$page_description = "Care for treatment-resistant depression near St. Michael and Albertville, MN. NeuroStar TMS about ten minutes west on I-94 in Monticello.";
 $hero_title       = 'Treatment-Resistant Depression in STMA:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Hope When Medications Fail.</span>';
 $hero_subtitle    = 'Have 2 or more antidepressants failed to relieve your depression? You are not out of options. Experience proven NeuroStar® TMS therapy just 10 minutes west on I-94.';
 $hero_badge       = 'Treatment Resistance Specialist';

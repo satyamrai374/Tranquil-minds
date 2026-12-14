@@ -1,6 +1,6 @@
 <?php
 $page_title       = "Conditions We Treat Monticello MN | Psychiatrist Near Me";
-$page_description = "Explore the mental-health conditions treated at Tranquil Minds Mental Health in Monticello, MN — see a trusted psychiatrist in Monticello, MN for depression, anxiety, ADHD, PTSD, OCD, and more.";
+$page_description = "Conditions we treat in Monticello, MN: depression, anxiety, ADHD, PTSD, OCD, bipolar disorder and more, with psychiatry, therapy and TMS.";
 $hero_title       = 'Conditions<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">We Treat.</span>';
 $hero_subtitle    = 'Whatever you’re facing, you don’t have to face it alone. Explore the conditions we care for — each with a personalized, evidence-based path to relief.';
 $hero_badge       = 'Conditions We Treat';

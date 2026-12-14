@@ -9,14 +9,14 @@ $page_schema      = '
     {
       "@type": "WebPage",
       "name": "Terms of Service | Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/terms-of-service.html",
+      "url": "https://tranquilmindsmentalhealth.com/terms-of-service.php",
       "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Terms of Service", "item": "https://tranquilmindsmentalhealth.com/terms-of-service.html"}
+        {"@type": "ListItem", "position": 2, "name": "Terms of Service", "item": "https://tranquilmindsmentalhealth.com/terms-of-service.php"}
       ]
     }
   ]

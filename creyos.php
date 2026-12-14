@@ -1,7 +1,7 @@
 <?php
 $default_condition = 'ADHD / ADD';
 $page_title       = "Creyos Cognitive Testing | Tranquil Minds Mental Health";
-$page_description = "Objective cognitive and ADHD testing in Monticello, MN using Creyos — a scientifically validated digital assessment platform built on 30+ years of neuroscience and 400+ peer-reviewed studies.";
+$page_description = "Cognitive and ADHD testing in Monticello, MN with Creyos, a digital assessment we use alongside a clinical evaluation. See what it involves.";
 $hero_title       = 'Cognitive Testing,<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Backed by Science.</span>';
 $hero_subtitle    = 'We use Creyos — a validated digital platform built on decades of neuroscience — to objectively measure how your brain is really performing, so your diagnosis rests on real data.';
 $hero_badge       = 'Our Services · Cognitive Testing';

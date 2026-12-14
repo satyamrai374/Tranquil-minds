@@ -1,6 +1,6 @@
 <?php
 $page_title       = "Contact Us | Tranquil Minds Mental Health";
-$page_description = "Get in touch with Tranquil Minds Mental Health in Monticello, MN. Call, email, or visit us — or book a free 15-minute consultation to start your path toward feeling better.";
+$page_description = "Call, email or visit Tranquil Minds Mental Health in Monticello, MN, or book a free 15-minute consultation.";
 $hero_title       = 'Let’s Start<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">the Conversation.</span>';
 $hero_subtitle    = 'Whether you’re ready to begin or simply exploring your options, we’d love to hear from you. Reaching out is the first step toward feeling like yourself again.';
 $hero_badge       = 'We’re Here to Help';

@@ -1,6 +1,6 @@
 <?php
 $page_title       = "Does Medicaid Cover Psychotherapy? Complete Benefits & Cost Guide";
-$page_description = "Does Medicaid cover psychotherapy? Yes. Learn how Medicaid covers outpatient talk therapy, CBT, session limits, cost-sharing, and Minnesota Medical Assistance benefits.";
+$page_description = "How Medicaid covers outpatient talk therapy and CBT, session limits and cost-sharing, and what Minnesota Medical Assistance includes.";
 $hero_title       = 'Does Medicaid Cover Psychotherapy?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Complete Benefits &amp; Cost Guide.</span>';
 $hero_subtitle    = 'A comprehensive, evidence-based guide to Medicaid psychotherapy coverage, covered therapy modalities, session limits, and finding compassionate care in Minnesota.';
 $hero_badge       = 'September 11, 2026 · 7 min read · Psychotherapy & Insurance';

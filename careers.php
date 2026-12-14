@@ -1,6 +1,6 @@
 <?php
 $page_title       = "Careers | Tranquil Minds Mental Health";
-$page_description = "Join the team at Tranquil Minds Mental Health in Monticello, MN. We're looking for compassionate people who want to make a real difference in mental-health care. Apply with your resume.";
+$page_description = "Join Tranquil Minds Mental Health in Monticello, MN. See open roles in our clinic and apply with your resume.";
 $hero_title       = 'Do Work<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">That Matters.</span>';
 $hero_subtitle    = 'At Tranquil Minds, we\'re building a warm, science-driven place to heal — and we\'re looking for compassionate people to grow with us.';
 $hero_badge       = 'Careers';

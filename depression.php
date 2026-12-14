@@ -37,7 +37,7 @@ $page_schema = '
 </script>
 ';
 $page_title = "Depression Treatment Monticello MN | Treatment Near Me";
-$page_description = "Compassionate, evidence-based depression treatment near me in Monticello, MN. From treatment-resistant depression to Neurostar® TMS, medication management, and therapy.";
+$page_description = "Depression care in Monticello, MN: evaluation, therapy, medication management and NeuroStar TMS when other treatment has not helped enough.";
 $hero_title = 'Depression Treatment in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle = 'Depression is a real, biological condition — not a weakness. At Tranquil Minds, we treat it at the source with advanced, science-backed care tailored to you.';
 $hero_badge = 'Conditions We Treat · Depression';

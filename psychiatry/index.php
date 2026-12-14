@@ -1,6 +1,6 @@
 <?php
-$page_title = "Psychiatrist in Monticello, MN | Board-Certified Psychiatric Care & Medication Management";
-$page_description = "Looking for a psychiatrist in Monticello, MN? Tranquil Minds provides compassionate, board-certified psychiatric evaluations and personalized medication management for depression, anxiety, ADHD, bipolar, and PTSD. Most insurances accepted.";
+$page_title = "Psychiatrist in Monticello, MN | Tranquil Minds";
+$page_description = "Psychiatric evaluations and medication management in Monticello, MN for depression, anxiety, ADHD, bipolar disorder and PTSD. Most insurance accepted.";
 ?>
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">

@@ -53,7 +53,7 @@ $page_schema = '
 </script>
 ';
 $page_title       = "Medication Management Monticello MN | Psychiatrist Near Me";
-$page_description = "Expert psychiatric medication management in Monticello, MN. Personalized, carefully monitored prescribing from a psychiatrist in Monticello, MN for depression, anxiety, ADHD, bipolar disorder, and more — never by guesswork.";
+$page_description = "Psychiatric medication management in Monticello, MN for depression, anxiety, ADHD, bipolar disorder and more, with regular follow-up visits.";
 $hero_title       = 'Medication Management in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'The right medication at the right dose can be life-changing. At Tranquil Minds, prescribing is a careful, ongoing partnership — precise, monitored, and built entirely around you.';
 $hero_badge       = 'Our Services · Medication Management';

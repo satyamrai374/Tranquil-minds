@@ -2,8 +2,8 @@
 $default_condition = 'Adolescent Mental Health';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "TMS Therapy for Teenagers (Ages 15+): FDA-Cleared Care | Tranquil Minds MN";
-$page_description = "Learn how FDA-cleared NeuroStar TMS therapy helps teenagers (ages 15–21) overcome Major Depressive Disorder without systemic medication side effects or missing school.";
+$page_title       = "TMS Therapy for Teenagers (15+): What Parents Should Know";
+$page_description = "How FDA-cleared NeuroStar TMS is used for depression in teens aged 15 to 21: what sessions are like, possible side effects, and fitting care around school.";
 $hero_title       = 'TMS Therapy for Teenagers &amp;<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Adolescent Depression.</span>';
 $hero_subtitle    = 'What parents in Minnesota need to know about FDA-cleared NeuroStar® TMS for adolescents aged 15 and older.';
 $hero_badge       = 'November 24, 2026 · 8 min read · Adolescent Care';
@@ -13,7 +13,7 @@ $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.html';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-for-teenagers-adolescent-depression.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -138,7 +138,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.html"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php"
       },
       "headline": "TMS Therapy for Teenagers: FDA-Cleared Depression Treatment for Ages 15+",
       "description": "Learn how FDA-cleared NeuroStar TMS therapy helps teenagers (ages 15–21) overcome Major Depressive Disorder without systemic medication side effects or missing school.",
@@ -227,7 +227,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Teenagers (Ages 15+)", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.html"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Teenagers (Ages 15+)", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php"}
       ]
     }
     </script>

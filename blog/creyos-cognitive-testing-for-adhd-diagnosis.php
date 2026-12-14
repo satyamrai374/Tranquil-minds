@@ -13,7 +13,7 @@ $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.html';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/creyos-cognitive-testing-for-adhd-diagnosis.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -127,7 +127,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.html"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php"
       },
       "headline": "Creyos Cognitive Testing for ADHD: How Objective Brain Testing Clarifies Diagnosis",
       "description": "How Creyos cognitive testing measures attention, memory, and executive function to deliver accurate ADHD evaluations in Monticello, MN & Minnesota Telehealth.",
@@ -216,7 +216,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Creyos Cognitive Testing for ADHD Diagnosis", "item": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.html"}
+        {"@type": "ListItem", "position": 3, "name": "Creyos Cognitive Testing for ADHD Diagnosis", "item": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php"}
       ]
     }
     </script>

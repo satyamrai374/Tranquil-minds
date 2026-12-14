@@ -141,7 +141,7 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Depression TMS Therapy Buffalo MN | Treatment for Severe Depression";
+$page_title       = "Depression TMS Therapy Buffalo, MN | Tranquil Minds";
 $page_description = "Specialized depression and treatment-resistant depression TMS therapy for Buffalo, MN residents. Located 10 minutes away in Monticello. In-network with insurance.";
 $hero_title       = 'Depression TMS for Buffalo, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">When Pills Have Failed.</span>';
 $hero_subtitle    = 'Major depression is biological, not a personal failing. Discover FDA-cleared NeuroStar® TMS therapy just 10 minutes north on MN-25 in Monticello.';

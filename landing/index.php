@@ -1,6 +1,6 @@
 <?php
 $page_title = "Free Consultation - Tranquil Minds Mental Health";
-$page_description = "Schedule a free consultation for Neurostar® TMS therapy at Tranquil Minds Mental Health. Drug-free, non-invasive treatment for depression & anxiety in Monticello, MN.";
+$page_description = "Book a free consultation about NeuroStar TMS at Tranquil Minds in Monticello, MN. A non-drug, non-invasive option for adults with depression.";
 ?>
 <!DOCTYPE html>
 <html lang="en">

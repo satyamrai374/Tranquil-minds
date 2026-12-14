@@ -1,6 +1,6 @@
 <?php
 $page_title = "Mental Health Provider Monticello MN | Psychiatrist Near Me";
-$page_description = "Learn about Tranquil Minds Mental Health — a trusted mental health provider in Monticello, MN. Our compassionate team offers advanced, science-backed psychiatry Monticello MN.";
+$page_description = "Meet Tranquil Minds Mental Health in Monticello, MN: who we are, how we work, and the psychiatry, therapy and TMS care we offer.";
 $hero_title = 'Expert Psychiatrists in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN</span>';
 $hero_subtitle = 'At Tranquil Minds, we unite cutting-edge neuroscience with genuine compassion — so every patient walks away not just treated, but truly transformed.';
 $hero_badge = 'Our Story & Team';

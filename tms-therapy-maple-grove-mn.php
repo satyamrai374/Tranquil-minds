@@ -125,7 +125,7 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Near Maple Grove MN | NW Metro Non-Drug Depression Care";
+$page_title       = "TMS Therapy Near Maple Grove, MN | Tranquil Minds";
 $page_description = "Looking for TMS therapy near Maple Grove, MN? Skip the metro hospital waitlists. Tranquil Minds provides FDA-cleared NeuroStar® TMS just 20 minutes west on I-94.";
 $hero_title       = 'TMS Therapy for Maple Grove:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Escape the Metro Crowd.</span>';
 $hero_subtitle    = 'Tired of 3-month waitlists and crowded hospital ramps in Hennepin County? Experience private, boutique NeuroStar® TMS therapy just 20 minutes west in peaceful Monticello.';

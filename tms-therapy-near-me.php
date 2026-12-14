@@ -122,7 +122,7 @@ $page_schema = '
 </script>
 ';
 $page_title       = "TMS Therapy Near Me | Certified NeuroStar Clinic Monticello MN";
-$page_description = "Looking for TMS therapy near me? Tranquil Minds provides FDA-cleared NeuroStar® TMS for depression & OCD in Monticello, serving Buffalo, Elk River, STMA, and Central MN.";
+$page_description = "FDA-cleared NeuroStar TMS for depression and OCD in Monticello, serving Buffalo, Elk River, St. Michael, Albertville and Central Minnesota.";
 $hero_title       = 'TMS Therapy Near Me:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Your Nearest Healing Center.</span>';
 $hero_subtitle    = 'Searching for certified NeuroStar® TMS therapy close to home? Discover drug-free, non-invasive relief located right here in Central Minnesota with zero hospital waitlists.';
 $hero_badge       = 'Local Provider · Accepting New Patients';

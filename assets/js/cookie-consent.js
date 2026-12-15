@@ -66,7 +66,7 @@
   function privacyUrl() {
     var path = window.location.pathname;
     var inSubdir = /^\/(landing|psychiatry|blog)\//.test(path);
-    return (inSubdir ? "../" : "") + "privacy-policy.php";
+    return (inSubdir ? "../" : "") + "privacy-policy";
   }
 
   function showBanner() {

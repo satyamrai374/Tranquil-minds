@@ -17,14 +17,14 @@ $page_schema = '
     {
       "@type": "ContactPage",
       "name": "Contact Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/contact.php",
+      "url": "https://tranquilmindsmentalhealth.com/contact",
       "mainEntity": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://tranquilmindsmentalhealth.com/contact.php"}
+        {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://tranquilmindsmentalhealth.com/contact"}
       ]
     },
     {
@@ -177,11 +177,11 @@ $page_schema = '
                     and we’ll be in touch within one business day.
                 </p>
                 <div class="flex flex-wrap justify-center gap-3">
-                    <a href="insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance Plans</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
-                    <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
-                    <a href="locations.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Directions &amp; Service Areas</a>
-                    <a href="faq.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Common Questions</a>
+                    <a href="insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance Plans</a>
+                    <a href="depression-assessment" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                    <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                    <a href="locations" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Directions &amp; Service Areas</a>
+                    <a href="faq" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Common Questions</a>
                 </div>
             </div>
         </div>

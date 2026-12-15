@@ -1,10 +1,10 @@
 <?php
-$page_title       = "How to Get More Patients for Your Mental Health Practice | Tranquil Minds";
-$page_description = "Discover 10 proven strategies to get more patients for your mental health practice. Learn how to optimize your website, utilize SEO, and build referral networks.";
+$page_title       = "10 Ways to Get More Mental Health Patients | Tranquil Minds";
+$page_description = "Discover 10 proven strategies to attract more mental health patients — optimize your website, strengthen local SEO, and build referral networks.";
 $hero_title       = 'How to Get More<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Patients</span>';
 $hero_subtitle    = '10 Proven Strategies for Your Mental Health Practice.';
 $hero_badge       = 'August 19, 2026 &middot; Practice Growth';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Updated Nov 26, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Updated Nov 26, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -60,10 +60,10 @@ $hero_cta2_link   = '#content';
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore More From Tranquil Minds</h3>
                         <p class="text-sm text-gray-500 mb-4">See how our Monticello, MN clinic applies patient-centered access, local care hubs, and evidence-based treatments:</p>
                         <div class="flex flex-wrap gap-2.5 text-xs font-bold mb-5">
-                            <a href="tms-clinic-seo.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Clinic SEO Guide</a>
-                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
-                            <a href="../locations.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">68+ Areas Served</a>
-                            <a href="index.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All Blog Articles</a>
+                            <a href="tms-clinic-seo" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Clinic SEO Guide</a>
+                            <a href="../neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="../locations" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">68+ Areas Served</a>
+                            <a href="./" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All Blog Articles</a>
                         </div>
                         <a href="#contact" class="inline-block px-7 py-3 bg-accent text-white rounded-full font-bold text-sm hover:bg-accent-light transition-colors">Schedule a Free Consultation &rarr;</a>
                     </div>
@@ -79,7 +79,7 @@ $hero_cta2_link   = '#content';
       "@graph": [
         {
           "@type": "BlogPosting",
-          "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients.php"},
+          "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients"},
           "headline": "How to Get More Patients for Your Mental Health Practice (10 Proven Strategies)",
           "description": "Discover 10 proven strategies to get more patients for your mental health practice. Learn how to optimize your website, utilize SEO, and build referral networks.",
           "image": "https://tranquilmindsmentalhealth.com/assets/blog/mental_health_patients.png",
@@ -93,7 +93,7 @@ $hero_cta2_link   = '#content';
           "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
             {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "How to Get More Patients", "item": "https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients.php"}
+            {"@type": "ListItem", "position": 3, "name": "How to Get More Patients", "item": "https://tranquilmindsmentalhealth.com/blog/how-to-get-more-patients"}
           ]
         }
       ]

@@ -25,6 +25,13 @@ $page_description = "Psychiatric evaluations and medication management in Montic
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
     </script>
+    <!-- Google Tag Manager (GTM-NHT29255) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NHT29255"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
 
     <!-- Clarity Code -->
     <script type="text/javascript">
@@ -259,7 +266,7 @@ $page_description = "Psychiatric evaluations and medication management in Montic
         <div class="container mx-auto px-3 sm:px-6 flex items-center justify-between gap-2 sm:gap-4">
             
             <!-- Brand Logo & Title -->
-            <a href="../index.php" class="flex items-center gap-2 sm:gap-2.5 md:gap-3 group flex-shrink-0">
+            <a href="../" class="flex items-center gap-2 sm:gap-2.5 md:gap-3 group flex-shrink-0">
                 <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health" class="h-7 sm:h-9 md:h-10 w-auto object-contain filter brightness-0 invert transition-transform group-hover:scale-105" width="1060" height="913">
                 <div class="flex flex-col">
                     <span class="font-heading text-white font-bold text-base sm:text-lg md:text-xl xl:text-2xl tracking-tight leading-none group-hover:text-purple-200 transition-colors">Tranquil Minds</span>
@@ -1664,9 +1671,9 @@ $page_description = "Psychiatric evaluations and medication management in Montic
             <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-white/40 font-medium">
                 <div>&copy; 2026 Tranquil Minds Mental Health Inc. All rights reserved.</div>
                 <div class="flex gap-4">
-                    <a href="../privacy-policy.php" class="hover:text-white transition-colors">Privacy Policy</a>
-                    <a href="../terms-of-service.php" class="hover:text-white transition-colors">Terms of Service</a>
-                    <a href="../accessibility-statement.php" class="hover:text-white transition-colors">Accessibility</a>
+                    <a href="../privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="../terms-of-service" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="../accessibility-statement" class="hover:text-white transition-colors">Accessibility</a>
                 </div>
             </div>
         </div>

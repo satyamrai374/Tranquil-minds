@@ -7,7 +7,7 @@ $page_schema = '
     {
       "@type": "MedicalTherapy",
       "name": "Psychiatric Medication Management",
-      "url": "https://tranquilmindsmentalhealth.com/medication-management.php",
+      "url": "https://tranquilmindsmentalhealth.com/medication-management",
       "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
       "provider": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
     },
@@ -15,7 +15,7 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Medication Management", "item": "https://tranquilmindsmentalhealth.com/medication-management.php"}
+        {"@type": "ListItem", "position": 2, "name": "Medication Management", "item": "https://tranquilmindsmentalhealth.com/medication-management"}
       ]
     },
     {
@@ -150,14 +150,14 @@ $hero_cta2_link   = '#approach';
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 <?php
                 $conds = [
-                    ['t' => 'Depression', 'link' => 'depression.php', 'img' => 'assets/home/depression.png'],
-                    ['t' => 'Anxiety', 'link' => 'anxiety.php', 'img' => 'assets/home/anxiety.png'],
-                    ['t' => 'Bipolar Disorder', 'link' => 'bipolar.php', 'img' => 'assets/home/bipolar.png'],
-                    ['t' => 'ADHD / ADD', 'link' => 'adhd.php', 'img' => 'assets/home/adhd.png'],
-                    ['t' => 'OCD', 'link' => 'ocd.php', 'img' => 'assets/home/ocd.png'],
-                    ['t' => 'PTSD', 'link' => 'ptsd.php', 'img' => 'assets/home/ptsd.png'],
-                    ['t' => 'Sleep Disorders', 'link' => 'sleep-disorders.php', 'img' => 'assets/home/sleep-disorders.png'],
-                    ['t' => 'Chronic Pain', 'link' => 'chronic-pain.php', 'img' => 'assets/home/chronic-pain.png'],
+                    ['t' => 'Depression', 'link' => 'depression', 'img' => 'assets/home/depression.png'],
+                    ['t' => 'Anxiety', 'link' => 'anxiety', 'img' => 'assets/home/anxiety.png'],
+                    ['t' => 'Bipolar Disorder', 'link' => 'bipolar', 'img' => 'assets/home/bipolar.png'],
+                    ['t' => 'ADHD / ADD', 'link' => 'adhd', 'img' => 'assets/home/adhd.png'],
+                    ['t' => 'OCD', 'link' => 'ocd', 'img' => 'assets/home/ocd.png'],
+                    ['t' => 'PTSD', 'link' => 'ptsd', 'img' => 'assets/home/ptsd.png'],
+                    ['t' => 'Sleep Disorders', 'link' => 'sleep-disorders', 'img' => 'assets/home/sleep-disorders.png'],
+                    ['t' => 'Chronic Pain', 'link' => 'chronic-pain', 'img' => 'assets/home/chronic-pain.png'],
                 ];
                 foreach ($conds as $c): ?>
                 <a href="<?php echo $c['link']; ?>" class="group bg-white border border-primary/8 rounded-[1.5rem] overflow-hidden shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1 transition-all duration-300 flex flex-col">
@@ -174,7 +174,7 @@ $hero_cta2_link   = '#approach';
 
             <!-- View All Conditions CTA -->
             <div class="text-center mt-12 fade-in-section">
-                <a href="conditions.php" class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-full font-bold hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300">
+                <a href="conditions" class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-full font-bold hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300">
                     View All Conditions
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                 </a>
@@ -265,7 +265,7 @@ $hero_cta2_link   = '#approach';
                             Book with Roxanne
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                         </a>
-                        <a href="about.php" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
+                        <a href="about" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
                             Meet the Full Team
                         </a>
                     </div>
@@ -363,12 +363,12 @@ $hero_cta2_link   = '#approach';
                     <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Complementary Care &amp; Resources</h3>
                     <p class="text-sm text-gray-500 mb-4">Medication management works best when coordinated with therapy, objective testing, or non-drug TMS when medications aren’t enough:</p>
                     <div class="flex flex-wrap gap-2.5">
-                        <a href="psychotherapy.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy</a>
-                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS (Non-Drug)</a>
-                        <a href="creyos.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD Testing</a>
-                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
-                        <a href="blog/can-bipolar-disorder-be-managed-without-medication.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Bipolar Medication Guide</a>
-                        <a href="treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">When Antidepressants Fail</a>
+                        <a href="psychotherapy" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy</a>
+                        <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS (Non-Drug)</a>
+                        <a href="creyos" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD Testing</a>
+                        <a href="insurance" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                        <a href="blog/can-bipolar-disorder-be-managed-without-medication" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Bipolar Medication Guide</a>
+                        <a href="treatment-resistant-depression" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">When Antidepressants Fail</a>
                     </div>
                 </div>
             </div>

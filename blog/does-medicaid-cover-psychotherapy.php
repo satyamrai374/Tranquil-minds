@@ -4,7 +4,7 @@ $page_description = "How Medicaid covers outpatient talk therapy and CBT, sessio
 $hero_title       = 'Does Medicaid Cover Psychotherapy?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Complete Benefits &amp; Cost Guide.</span>';
 $hero_subtitle    = 'A comprehensive, evidence-based guide to Medicaid psychotherapy coverage, covered therapy modalities, session limits, and finding compassionate care in Minnesota.';
 $hero_badge       = 'September 11, 2026 · 7 min read · Psychotherapy & Insurance';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 11, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 11, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -75,7 +75,7 @@ $hero_cta2_link   = '#content';
                         <p class="text-gray-600 mb-6 text-lg max-w-2xl mx-auto">
                             Our team at Tranquil Minds Mental Health coordinates directly with your insurance plan to verify benefits before your first visit, ensuring total clarity and peace of mind.
                         </p>
-                        <a href="../contact.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Book Your Free Consultation</a>
+                        <a href="../contact" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Book Your Free Consultation</a>
                     </div>
 
                     <!-- Section 2: Clinical Modalities -->
@@ -117,7 +117,7 @@ $hero_cta2_link   = '#content';
                     </p>
                     <ul class="list-disc pl-5 mb-6 space-y-2">
                         <li>
-                            <strong>Cognitive Behavioral Therapy (CBT):</strong> Widely considered the first-line standard for identifying cognitive distortions and addressing symptoms of <a href="../depression.php" class="text-accent underline hover:text-accent-light">major depression</a> and <a href="../anxiety.php" class="text-accent underline hover:text-accent-light">generalized anxiety</a>.
+                            <strong>Cognitive Behavioral Therapy (CBT):</strong> Widely considered the first-line standard for identifying cognitive distortions and addressing symptoms of <a href="../depression" class="text-accent underline hover:text-accent-light">major depression</a> and <a href="../anxiety" class="text-accent underline hover:text-accent-light">generalized anxiety</a>.
                         </li>
                         <li>
                             <strong>Dialectical Behavior Therapy (DBT):</strong> Concentrates on mindfulness, emotion regulation, interpersonal effectiveness, and distress tolerance skills.
@@ -130,7 +130,7 @@ $hero_cta2_link   = '#content';
                         </li>
                     </ul>
                     <p>
-                        Discover more about our therapeutic framework on our <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">Psychotherapy Services page</a>.
+                        Discover more about our therapeutic framework on our <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">Psychotherapy Services page</a>.
                     </p>
 
                     <!-- Section 3: Medical Necessity & Diagnostic Assessments -->
@@ -159,7 +159,7 @@ $hero_cta2_link   = '#content';
                                 <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
                                 <div>
                                     <strong class="text-primary text-lg block mb-1">Psychiatric Nurse Practitioners (PMHNP-BC) &amp; Psychiatrists (MD/DO)</strong>
-                                    Advanced medical clinicians qualified to conduct therapy, perform psychiatric evaluations, and oversee collaborative <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a>.
+                                    Advanced medical clinicians qualified to conduct therapy, perform psychiatric evaluations, and oversee collaborative <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a>.
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
@@ -180,7 +180,7 @@ $hero_cta2_link   = '#content';
                                 <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
                                 <div>
                                     <strong class="text-primary text-lg block mb-1">Licensed Psychologists (PhD / PsyD)</strong>
-                                    Experts providing targeted psychotherapy and standardized testing, such as <a href="../creyos.php" class="text-accent underline hover:text-accent-light">Creyos cognitive assessments</a>.
+                                    Experts providing targeted psychotherapy and standardized testing, such as <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos cognitive assessments</a>.
                                 </div>
                             </li>
                         </ul>
@@ -256,7 +256,7 @@ $hero_cta2_link   = '#content';
                         </table>
                     </div>
                     <p class="text-sm text-gray-500 italic mb-6">
-                        *Note: Federal regulations explicitly exempt children, pregnant individuals, and vulnerable beneficiary groups from all copayments. For Medicare coverage comparisons, review our guide on <a href="is-tms-therapy-covered-by-medicare.php" class="text-accent underline hover:text-accent-light">Medicare coverage for mental health</a>.
+                        *Note: Federal regulations explicitly exempt children, pregnant individuals, and vulnerable beneficiary groups from all copayments. For Medicare coverage comparisons, review our guide on <a href="is-tms-therapy-covered-by-medicare" class="text-accent underline hover:text-accent-light">Medicare coverage for mental health</a>.
                     </p>
 
                     <!-- Inline CTA 2 -->
@@ -267,8 +267,8 @@ $hero_cta2_link   = '#content';
                             From one-on-one psychotherapy to psychiatric assessments and medication optimization, Tranquil Minds Mental Health offers attentive, science-backed support.
                         </p>
                         <div class="flex flex-col sm:flex-row justify-center gap-4">
-                            <a href="../contact.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300 text-center">Book Free 15-Min Consultation</a>
-                            <a href="../insurance.php" class="inline-block px-8 py-3.5 bg-white/10 border border-white/20 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 text-center">View Accepted Insurance Plans</a>
+                            <a href="../contact" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300 text-center">Book Free 15-Min Consultation</a>
+                            <a href="../insurance" class="inline-block px-8 py-3.5 bg-white/10 border border-white/20 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 text-center">View Accepted Insurance Plans</a>
                         </div>
                     </div>
 
@@ -311,17 +311,17 @@ $hero_cta2_link   = '#content';
                     <!-- Section 9: Advanced Interventions -->
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">When Psychotherapy Alone Isn't Enough: Next-Level Care</h2>
                     <p>
-                        While psychotherapy is essential for personal growth and emotional processing, individuals experiencing <a href="../treatment-resistant-depression.php" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a> or severe mood disorders may benefit from multi-modal treatment strategies:
+                        While psychotherapy is essential for personal growth and emotional processing, individuals experiencing <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a> or severe mood disorders may benefit from multi-modal treatment strategies:
                     </p>
                     <ul class="list-disc pl-5 mb-6 space-y-2">
                         <li>
-                            <strong>Transcranial Magnetic Stimulation (TMS):</strong> An FDA-cleared, non-invasive therapy using targeted magnetic pulses to activate underactive mood networks. Read <a href="how-does-neurostar-tms-work.php" class="text-accent underline hover:text-accent-light">how NeuroStar TMS works</a> and explore our <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a>.
+                            <strong>Transcranial Magnetic Stimulation (TMS):</strong> An FDA-cleared, non-invasive therapy using targeted magnetic pulses to activate underactive mood networks. Read <a href="how-does-neurostar-tms-work" class="text-accent underline hover:text-accent-light">how NeuroStar TMS works</a> and explore our <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a>.
                         </li>
                         <li>
                             <strong>Synchronized Medication Management:</strong> Aligning psychiatric prescriptions with ongoing therapy delivers significantly higher remission and wellness outcomes.
                         </li>
                         <li>
-                            <strong>Insurance for Advanced Modalities:</strong> Explore our comprehensive <a href="tms-cost-insurance.php" class="text-accent underline hover:text-accent-light">TMS insurance guide</a> to review coverage options across major insurance networks and emerging programs.
+                            <strong>Insurance for Advanced Modalities:</strong> Explore our comprehensive <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">TMS insurance guide</a> to review coverage options across major insurance networks and emerging programs.
                         </li>
                     </ul>
 
@@ -445,17 +445,17 @@ $hero_cta2_link   = '#content';
                         At <strong>Tranquil Minds Mental Health</strong> in Monticello, MN, we believe in delivering compassionate, evidence-based care tailored to your unique journey. Whether you are seeking individual talk therapy, psychiatric medication evaluation, or advanced interventions, our experienced clinical team is here to support you every step of the way.
                     </p>
                     <p>
-                        Explore our clinical services on our <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">Psychotherapy clinic page</a>, read about our <a href="../psychiatry/index.php" class="text-accent underline hover:text-accent-light">Monticello Psychiatric Services</a>, or contact us today to schedule your consultation.
+                        Explore our clinical services on our <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">Psychotherapy clinic page</a>, read about our <a href="../psychiatry/" class="text-accent underline hover:text-accent-light">Monticello Psychiatric Services</a>, or contact us today to schedule your consultation.
                     </p>
 
                     <!-- Related Care & Guides -->
                     <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Insurance &amp; Therapy Resources</h3>
                         <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
-                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy Services</a>
-                            <a href="is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is Psychotherapy Covered by Insurance?</a>
-                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
-                            <a href="../medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="../psychotherapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy Services</a>
+                            <a href="is-psychotherapy-covered-by-insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is Psychotherapy Covered by Insurance?</a>
+                            <a href="../insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
+                            <a href="../medication-management" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
                             <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Verify Benefits &amp; Book Free Consult &rarr;</a>
                         </div>
                     </div>
@@ -473,13 +473,13 @@ $hero_cta2_link   = '#content';
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy"
       },
       "headline": "Does Medicaid Cover Psychotherapy? Complete Benefits & Cost Guide",
       "description": "Comprehensive guide detailing how Medicaid covers psychotherapy, covered modalities, cost-sharing, session limits, and Minnesota Medical Assistance mental health benefits.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/does-medicaid-cover-psychotherapy.png",
       "datePublished": "2026-09-11",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-09-11",
       "author": {
         "@type": "Organization",
@@ -582,7 +582,7 @@ $hero_cta2_link   = '#content';
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Does Medicaid Cover Psychotherapy?", "item": "https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy.php"}
+        {"@type": "ListItem", "position": 3, "name": "Does Medicaid Cover Psychotherapy?", "item": "https://tranquilmindsmentalhealth.com/blog/does-medicaid-cover-psychotherapy"}
       ]
     }
     </script>

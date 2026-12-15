@@ -22,7 +22,7 @@ $page_schema = '
     {
       "@type": "MedicalWebPage",
       "name": "Free Depression Self-Assessment (PHQ-9)",
-      "url": "https://tranquilmindsmentalhealth.com/depression-assessment.php",
+      "url": "https://tranquilmindsmentalhealth.com/depression-assessment",
       "about": {"@type": "MedicalCondition", "name": "Major Depressive Disorder"},
       "publisher": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
     },
@@ -30,8 +30,8 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Depression Treatment", "item": "https://tranquilmindsmentalhealth.com/depression.php"},
-        {"@type": "ListItem", "position": 3, "name": "PHQ-9 Depression Self-Assessment", "item": "https://tranquilmindsmentalhealth.com/depression-assessment.php"}
+        {"@type": "ListItem", "position": 2, "name": "Depression Treatment", "item": "https://tranquilmindsmentalhealth.com/depression"},
+        {"@type": "ListItem", "position": 3, "name": "PHQ-9 Depression Self-Assessment", "item": "https://tranquilmindsmentalhealth.com/depression-assessment"}
       ]
     },
     {
@@ -249,10 +249,10 @@ $page_schema = '
             </div>
 
             <div class="text-center mt-10 fade-in-section flex flex-wrap justify-center gap-3">
-                <a href="depression.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression Treatment &rarr;</a>
-                <a href="treatment-resistant-depression.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression &rarr;</a>
-                <a href="neurostar-tms.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy &rarr;</a>
-                <a href="insurance.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance &rarr;</a>
+                <a href="depression" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression Treatment &rarr;</a>
+                <a href="treatment-resistant-depression" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression &rarr;</a>
+                <a href="neurostar-tms" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy &rarr;</a>
+                <a href="insurance" class="px-5 py-2.5 rounded-full bg-white border border-primary/15 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance &rarr;</a>
             </div>
         </div>
     </section>

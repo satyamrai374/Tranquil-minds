@@ -16,7 +16,7 @@ $cond = [
         'heading'    => 'Anxiety Treatment in Monticello, MN',
         'paras'      => [
             'Anxiety is your body’s natural alarm system working overtime. In the moment it can feel like racing thoughts, a pounding heart, or a constant sense of dread that’s hard to explain — and even harder to control.',
-            'Occasional worry is part of life. But when anxiety becomes persistent, overwhelming, or starts shrinking your world, it’s a treatable medical condition — and real relief is within reach. Treatments often include a combination of <a href="psychotherapy.php" class="text-accent hover:underline font-medium">psychotherapy</a> and <a href="medication-management.php" class="text-accent hover:underline font-medium">medication management</a>.',
+            'Occasional worry is part of life. But when anxiety becomes persistent, overwhelming, or starts shrinking your world, it’s a treatable medical condition — and real relief is within reach. Treatments often include a combination of <a href="psychotherapy" class="text-accent hover:underline font-medium">psychotherapy</a> and <a href="medication-management" class="text-accent hover:underline font-medium">medication management</a>.',
         ],
         'points'     => [
             'A highly treatable condition — not something to just “push through”',

@@ -7,7 +7,7 @@ $page_description = "Can bipolar disorder be managed without medication? Learn w
 $hero_title       = 'Can Bipolar Disorder Be Managed<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Without Medication?</span>';
 $hero_subtitle    = 'An honest, evidence-based look at what therapy and lifestyle changes can and cannot do for bipolar disorder, why medication is usually the foundation, and how to make changes safely.';
 $hero_badge       = 'November 17, 2026 · 9 min read · Bipolar Disorder';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 17, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 17, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -83,7 +83,7 @@ HTML;
                         <li><strong>Cyclothymic disorder:</strong> At least two years of frequent mood swings with hypomanic and depressive symptoms that do not meet full episode criteria.</li>
                     </ul>
                     <p>
-                        The type of bipolar disorder you have strongly shapes how much flexibility there is around medication. Learn more on our <a href="../bipolar.php" class="text-accent underline hover:text-accent-light">bipolar disorder treatment page</a>.
+                        The type of bipolar disorder you have strongly shapes how much flexibility there is around medication. Learn more on our <a href="../bipolar" class="text-accent underline hover:text-accent-light">bipolar disorder treatment page</a>.
                     </p>
 
                     <!-- Section 2: Why Medication Is Usually the Foundation -->
@@ -99,7 +99,7 @@ HTML;
                         <li><strong>Atypical antipsychotics:</strong> Several are approved to treat mania, bipolar depression, or both.</li>
                     </ul>
                     <p>
-                        Antidepressants used alone can trigger mania in some people with bipolar disorder, which is one reason an accurate diagnosis and careful <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a> matter so much.
+                        Antidepressants used alone can trigger mania in some people with bipolar disorder, which is one reason an accurate diagnosis and careful <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a> matter so much.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">The Risks of Going Without Treatment</h3>
@@ -107,7 +107,7 @@ HTML;
                     <ul class="list-disc pl-5 mb-6 space-y-2">
                         <li>More frequent and more severe mood episodes over time.</li>
                         <li>Impulsive decisions during mania, such as overspending, risky behavior, or conflict at work and home.</li>
-                        <li>Long, disabling stretches of <a href="../depression.php" class="text-accent underline hover:text-accent-light">depression</a>.</li>
+                        <li>Long, disabling stretches of <a href="../depression" class="text-accent underline hover:text-accent-light">depression</a>.</li>
                         <li>Higher risk of hospitalization, substance use, and suicide.</li>
                     </ul>
                     <p>
@@ -137,7 +137,7 @@ HTML;
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">1. Psychotherapy Designed for Bipolar Disorder</h3>
                     <p>
-                        Several forms of <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">psychotherapy</a> are shown to help when combined with medication:
+                        Several forms of <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy</a> are shown to help when combined with medication:
                     </p>
                     <ul class="list-disc pl-5 mb-6 space-y-2">
                         <li><strong>Psychoeducation:</strong> Learning how your illness works, your triggers, and your early warning signs.</li>
@@ -148,7 +148,7 @@ HTML;
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">2. Protect Your Sleep and Daily Rhythm</h3>
                     <p>
-                        Sleep loss is one of the most common triggers for mania. Going to bed and waking at the same times, limiting late-night screens, and treating <a href="../sleep-disorders.php" class="text-accent underline hover:text-accent-light">sleep problems</a> early can make a real difference.
+                        Sleep loss is one of the most common triggers for mania. Going to bed and waking at the same times, limiting late-night screens, and treating <a href="../sleep-disorders" class="text-accent underline hover:text-accent-light">sleep problems</a> early can make a real difference.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">3. Track Your Mood and Early Warning Signs</h3>
@@ -163,7 +163,7 @@ HTML;
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">5. Exercise, Nutrition, and Stress Management</h3>
                     <p>
-                        Regular physical activity, balanced meals, and stress-reduction practices such as mindfulness support overall mental health and help manage <a href="../anxiety.php" class="text-accent underline hover:text-accent-light">anxiety</a> that often occurs alongside bipolar disorder.
+                        Regular physical activity, balanced meals, and stress-reduction practices such as mindfulness support overall mental health and help manage <a href="../anxiety" class="text-accent underline hover:text-accent-light">anxiety</a> that often occurs alongside bipolar disorder.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">6. Build a Support Network</h3>
@@ -191,7 +191,7 @@ HTML;
                         <div class="md:col-span-2 bg-gradient-to-br from-primary to-primary/90 p-8 md:p-10 flex flex-col justify-center gap-4 text-center relative overflow-hidden">
                             <div class="absolute top-0 right-0 w-[180px] h-[180px] bg-accent/30 rounded-full blur-[60px] pointer-events-none"></div>
                             <p class="text-white/90 text-lg font-semibold relative z-10">Talk to a specialist</p>
-                            <a href="../contact.php" class="relative z-10 inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300">Book Free Consultation</a>
+                            <a href="../contact" class="relative z-10 inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300">Book Free Consultation</a>
                             <a href="tel:+16124298280" class="relative z-10 inline-block px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300">Call 612-429-8280</a>
                         </div>
                     </div>
@@ -230,7 +230,7 @@ HTML;
                         </table>
                     </div>
                     <p>
-                        At our clinic, we can also use <a href="../creyos.php" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> to track focus and memory across mood states, giving you and your provider objective data to guide treatment decisions.
+                        At our clinic, we can also use <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> to track focus and memory across mood states, giving you and your provider objective data to guide treatment decisions.
                     </p>
 
                     <!-- Section 6: How to Reduce Medication Safely -->
@@ -300,7 +300,7 @@ HTML;
                     <!-- Section 8: Local Care -->
                     <h2 id="bipolar-care-monticello" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Bipolar Disorder Treatment in Monticello, MN</h2>
                     <p>
-                        At Tranquil Minds Mental Health, we offer careful diagnosis, medication management, and psychotherapy for bipolar disorder. We serve patients in Monticello, Buffalo, Big Lake, Albertville, St. Michael, and across Wright County, with telehealth available throughout Minnesota. Most care is covered by insurance; see our guide to <a href="is-psychotherapy-covered-by-insurance.php" class="text-accent underline hover:text-accent-light">whether psychotherapy is covered by insurance</a> and our <a href="../insurance.php" class="text-accent underline hover:text-accent-light">accepted insurance plans</a>.
+                        At Tranquil Minds Mental Health, we offer careful diagnosis, medication management, and psychotherapy for bipolar disorder. We serve patients in Monticello, Buffalo, Big Lake, Albertville, St. Michael, and across Wright County, with telehealth available throughout Minnesota. Most care is covered by insurance; see our guide to <a href="is-psychotherapy-covered-by-insurance" class="text-accent underline hover:text-accent-light">whether psychotherapy is covered by insurance</a> and our <a href="../insurance" class="text-accent underline hover:text-accent-light">accepted insurance plans</a>.
                     </p>
 
                     <!-- FAQs -->
@@ -427,7 +427,7 @@ HTML;
                         So, can bipolar disorder be managed without medication? For most people, medication remains the most reliable way to prevent mood episodes, while therapy, steady sleep, mood tracking, and a strong support system make that stability last. A small number of people with milder forms may need less medication over time, but that path is safest when planned together with an experienced provider.
                     </p>
                     <p>
-                        Your concerns about medication are valid, and they deserve a care team that listens. Explore our <a href="../bipolar.php" class="text-accent underline hover:text-accent-light">bipolar disorder treatment</a>, <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a>, and <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">psychotherapy services</a>, or find answers on our <a href="../faq.php" class="text-accent underline hover:text-accent-light">FAQ page</a>.
+                        Your concerns about medication are valid, and they deserve a care team that listens. Explore our <a href="../bipolar" class="text-accent underline hover:text-accent-light">bipolar disorder treatment</a>, <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a>, and <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy services</a>, or find answers on our <a href="../faq" class="text-accent underline hover:text-accent-light">FAQ page</a>.
                     </p>
 
                     <!-- Final Strong CTA Section -->
@@ -446,7 +446,7 @@ HTML;
                                 Whether you are newly diagnosed or want to rethink your current treatment, our Monticello team will build a plan that respects your goals and keeps you safe.
                             </p>
                             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                                <a href="../contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300">Book a Free 15-Minute Consultation</a>
+                                <a href="../contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300">Book a Free 15-Minute Consultation</a>
                                 <a href="tel:+16124298280" class="px-8 py-4 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                                     Call 612-429-8280
@@ -463,11 +463,11 @@ HTML;
                     <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Bipolar Care &amp; Resources</h3>
                         <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
-                            <a href="../bipolar.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Bipolar Disorder Treatment</a>
-                            <a href="../medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
-                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy</a>
-                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
-                            <a href="is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Therapy Insurance Coverage</a>
+                            <a href="../bipolar" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Bipolar Disorder Treatment</a>
+                            <a href="../medication-management" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="../psychotherapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy</a>
+                            <a href="../insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                            <a href="is-psychotherapy-covered-by-insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Therapy Insurance Coverage</a>
                             <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Book Free Consult &rarr;</a>
                         </div>
                     </div>
@@ -496,7 +496,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-17",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-17",
       "inLanguage": "en-US",
       "articleSection": "Bipolar Disorder",
@@ -589,7 +589,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Can Bipolar Disorder Be Managed Without Medication?", "item": "https://tranquilmindsmentalhealth.com/blog/can-bipolar-disorder-be-managed-without-medication.php"}
+        {"@type": "ListItem", "position": 3, "name": "Can Bipolar Disorder Be Managed Without Medication?", "item": "https://tranquilmindsmentalhealth.com/blog/can-bipolar-disorder-be-managed-without-medication"}
       ]
     }
     </script>

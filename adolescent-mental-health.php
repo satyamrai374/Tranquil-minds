@@ -5,7 +5,7 @@ $cond = [
         'text'  => 'For teens, Creyos objectively measures attention and thinking skills — bringing clarity to evaluations, including for ADHD.',
         'strip' => 'landing/assets/creyos/Banner%204%20-%20v1.png',
     ],
-    'page_title'       => 'Teen & Adolescent Mental Health Monticello MN | Psychiatrist Near Me',
+    'page_title'       => 'Teen Mental Health Care Monticello MN | Psychiatrist Near Me',
     'page_description' => 'Compassionate adolescent and teen mental-health care in Monticello, MN. Therapy and careful medication management from a psychiatrist in Monticello, MN.',
     'hero_title'       => 'Teen Mental Health in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>',
     'hero_subtitle'    => 'Adolescence is hard — and sometimes teens need more than encouragement. We provide compassionate, specialized mental-health care for young people and their families.',
@@ -71,7 +71,7 @@ $cond = [
             ['t' => 'Therapy for Teens', 'd' => 'Evidence-based, relatable talk therapy that helps teens build coping skills and feel genuinely understood.', 'tag' => 'Evidence-Based', 'icon' => 'M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z', 'link' => '#contact'],
             ['t' => 'Thoughtful Medication Management', 'd' => 'When appropriate, careful, closely monitored medication — always age-appropriate and family-informed.', 'tag' => 'Personalized Psychiatry', 'icon' => 'M19 7a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h14zm-9 4h4', 'link' => '#contact'],
             ['t' => 'Family Guidance', 'd' => 'Support and coaching for parents, because a teen heals best when the whole family is supported.', 'tag' => 'Family-Centered', 'icon' => 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z', 'link' => '#contact'],
-            ['t' => 'Evaluation &amp; Diagnosis', 'd' => 'Thorough assessment — including ADHD testing via Creyos — to understand what’s really going on.', 'tag' => 'Accurate Diagnosis', 'icon' => 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2', 'link' => 'adhd.php'],
+            ['t' => 'Evaluation &amp; Diagnosis', 'd' => 'Thorough assessment — including ADHD testing via Creyos — to understand what’s really going on.', 'tag' => 'Accurate Diagnosis', 'icon' => 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2', 'link' => 'adhd'],
         ],
     ],
 

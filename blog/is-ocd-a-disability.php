@@ -5,9 +5,9 @@ $page_description = "Is OCD a disability? Yes. Learn how severe OCD qualifies un
 $hero_title       = 'Is OCD a Disability?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Legal Rights, ADA &amp; Clinical Guide.</span>';
 $hero_subtitle    = 'An authoritative guide to OCD as a recognized psychiatric disability, common symptoms, diagnosis, ADA workplace protections, Social Security benefits, and care in Monticello, MN.';
 $hero_badge       = 'October 13, 2026 · 9 min read · OCD Care & Mental Health Rights';
-$hero_byline      = 'Written and medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 13, 2026';
+$hero_byline      = 'Written and medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 13, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
-$hero_cta1_link   = '../contact.php';
+$hero_cta1_link   = '../contact';
 $hero_cta2_text   = 'Read Full Guide';
 $hero_cta2_link   = '#content';
 ?>
@@ -46,7 +46,7 @@ $hero_cta2_link   = '#content';
                         For decades, pop culture has misrepresented obsessive-compulsive disorder as a quirky affinity for tidiness. For over 2.5 million Americans living with the actual medical condition, the reality is far more grueling. If severe intrusive thoughts and rituals are overwhelming your daily life, asking <strong>"is OCD a disability?"</strong> is an essential legal, financial, and clinical question.
                     </p>
                     <p>
-                        In this clinical guide, we cover what OCD is, common symptoms, daily functional disruption, diagnostic criteria, workplace accommodations under the <a href="https://www.ada.gov/" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">ADA</a>, qualifying for <a href="https://www.ssa.gov/disability/professionals/bluebook/12.00-MentalDisorders-Adult.htm" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">Social Security disability</a>, and evidence-based treatment options at <a href="../contact.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, Minnesota.
+                        In this clinical guide, we cover what OCD is, common symptoms, daily functional disruption, diagnostic criteria, workplace accommodations under the <a href="https://www.ada.gov/" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">ADA</a>, qualifying for <a href="https://www.ssa.gov/disability/professionals/bluebook/12.00-MentalDisorders-Adult.htm" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">Social Security disability</a>, and evidence-based treatment options at <a href="../contact" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, Minnesota.
                     </p>
 
                     <!-- Navigation / Table of Contents Box -->
@@ -110,7 +110,7 @@ $hero_cta2_link   = '#content';
                     <ul class="list-disc pl-5 mb-6 space-y-2">
                         <li><strong>Workplace &amp; Academic Paralysis:</strong> Compulsive checking, perfectionism, and fear of mistakes cause chronic tardiness, missed deadlines, and lost productivity.</li>
                         <li><strong>Social &amp; Relationship Strain:</strong> Entangling family members in rituals or requiring constant reassurance strains marriages and isolates the individual.</li>
-                        <li><strong>Physical &amp; Emotional Exhaustion:</strong> Relentless anxiety triggers insomnia, physical strain, and high rates of co-occurring <a href="../depression.php" class="text-accent underline hover:text-accent-light">major depression</a>.</li>
+                        <li><strong>Physical &amp; Emotional Exhaustion:</strong> Relentless anxiety triggers insomnia, physical strain, and high rates of co-occurring <a href="../depression" class="text-accent underline hover:text-accent-light">major depression</a>.</li>
                     </ul>
 
                     <!-- Section 3: How Is OCD Diagnosed? -->
@@ -124,7 +124,7 @@ $hero_cta2_link   = '#content';
                         <li><strong>Exclusion of Other Causes:</strong> Symptoms are not caused by substances or a separate medical condition.</li>
                     </ol>
                     <p>
-                        Clinicians administer the <strong>Yale-Brown Obsessive Compulsive Scale (Y-BOCS)</strong> to measure symptom severity and treatment progress. At Tranquil Minds, we also utilize objective cognitive evaluations via <a href="../creyos.php" class="text-accent underline hover:text-accent-light">Creyos Health</a> to evaluate focus and cognitive flexibility.
+                        Clinicians administer the <strong>Yale-Brown Obsessive Compulsive Scale (Y-BOCS)</strong> to measure symptom severity and treatment progress. At Tranquil Minds, we also utilize objective cognitive evaluations via <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos Health</a> to evaluate focus and cognitive flexibility.
                     </p>
 
                     <!-- Section 4: When Does OCD Become a Disability? -->
@@ -216,7 +216,7 @@ $hero_cta2_link   = '#content';
                             At Tranquil Minds Mental Health in Monticello, MN, board-certified psychiatric clinician Roxanne DoBrava provides specialized diagnostic evaluations, tailored treatment plans, and medical documentation for workplace accommodations.
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                            <a href="../contact.php" class="px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Schedule a Free Consultation</a>
+                            <a href="../contact" class="px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Schedule a Free Consultation</a>
                             <a href="tel:+16124298280" class="px-8 py-3.5 bg-white/15 border border-white/30 text-white rounded-full font-bold hover:bg-white/25 transition-all duration-300">Call (612) 429-8280</a>
                         </div>
                     </div>
@@ -232,7 +232,7 @@ $hero_cta2_link   = '#content';
                         <li><strong>Paragraph C:</strong> Or a medically documented history of persistent OCD over at least two years with ongoing treatment and marginal adjustment.</li>
                     </ul>
                     <p>
-                        Claims not meeting Listing 12.06 are evaluated via a <strong>Residual Functional Capacity (RFC)</strong> assessment. If records show compulsions keep you off-task &gt;15% of the workday or cause &gt;2 monthly absences, benefits can be awarded. Also review our guide on <a href="does-medicaid-cover-psychotherapy.php" class="text-accent underline hover:text-accent-light">Medicaid coverage for mental healthcare</a>.
+                        Claims not meeting Listing 12.06 are evaluated via a <strong>Residual Functional Capacity (RFC)</strong> assessment. If records show compulsions keep you off-task &gt;15% of the workday or cause &gt;2 monthly absences, benefits can be awarded. Also review our guide on <a href="does-medicaid-cover-psychotherapy" class="text-accent underline hover:text-accent-light">Medicaid coverage for mental healthcare</a>.
                     </p>
 
                     <!-- Section 8: Treatment Options & When to Seek Doctor Help -->
@@ -247,26 +247,26 @@ $hero_cta2_link   = '#content';
                             <p class="text-sm text-gray-600 leading-relaxed mb-3">
                                 The gold standard therapy for OCD. Patients systematically face anxiety triggers without engaging in compulsive rituals, breaking the cycle of fear.
                             </p>
-                            <a href="../psychotherapy.php" class="text-accent font-bold text-sm hover:underline">Explore Psychotherapy &rarr;</a>
+                            <a href="../psychotherapy" class="text-accent font-bold text-sm hover:underline">Explore Psychotherapy &rarr;</a>
                         </div>
                         <div class="bg-[#FAFAFF] border border-primary/10 p-6 rounded-2xl shadow-sm">
                             <h4 class="text-xl font-bold text-primary mb-2">Medication Management</h4>
                             <p class="text-sm text-gray-600 leading-relaxed mb-3">
                                 High-dose SSRIs (sertraline, fluoxetine, fluvoxamine) modulate serotonin transmission in hyperactive brain circuits, often augmented by psychiatric clinicians.
                             </p>
-                            <a href="../medication-management.php" class="text-accent font-bold text-sm hover:underline">Medication Options &rarr;</a>
+                            <a href="../medication-management" class="text-accent font-bold text-sm hover:underline">Medication Options &rarr;</a>
                         </div>
                         <div class="bg-[#FAFAFF] border border-primary/10 p-6 rounded-2xl shadow-sm">
                             <h4 class="text-xl font-bold text-primary mb-2">NeuroStar® TMS Therapy</h4>
                             <p class="text-sm text-gray-600 leading-relaxed mb-3">
                                 An FDA-cleared, drug-free, non-invasive treatment that uses targeted magnetic pulses to regulate underactive or dysregulated brain circuits in refractory OCD.
                             </p>
-                            <a href="../neurostar-tms.php" class="text-accent font-bold text-sm hover:underline">Learn About TMS &rarr;</a>
+                            <a href="../neurostar-tms" class="text-accent font-bold text-sm hover:underline">Learn About TMS &rarr;</a>
                         </div>
                     </div>
 
                     <p class="text-sm text-gray-500">
-                        Explore our guides on <a href="how-does-neurostar-tms-work.php" class="text-accent underline">how NeuroStar TMS works</a> and <a href="is-neurostar-tms-therapy-safe.php" class="text-accent underline">NeuroStar TMS safety</a>.
+                        Explore our guides on <a href="how-does-neurostar-tms-work" class="text-accent underline">how NeuroStar TMS works</a> and <a href="is-neurostar-tms-therapy-safe" class="text-accent underline">NeuroStar TMS safety</a>.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">When to Seek Doctor Help for OCD</h3>
@@ -291,7 +291,7 @@ $hero_cta2_link   = '#content';
                         Most importantly, a disability designation is not a life sentence. With timely psychiatric care, evidence-based Exposure and Response Prevention (ERP), personalized medication management, and FDA-cleared NeuroStar® TMS therapy, lasting symptom relief and functional recovery are achievable.
                     </p>
                     <p>
-                        At <a href="../about.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>, board-certified psychiatric clinician <strong>Roxanne DoBrava (APRN-CNP, PMHNP-BC)</strong> provides specialized evaluations, ADA documentation, and individualized treatment in Monticello, MN. If OCD is consuming your daily life, visit our <a href="../ocd.php" class="text-accent underline hover:text-accent-light">OCD Treatment page</a> or reach out today to schedule your consultation.
+                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>, board-certified psychiatric clinician <strong>Roxanne DoBrava (APRN-CNP, PMHNP-BC)</strong> provides specialized evaluations, ADA documentation, and individualized treatment in Monticello, MN. If OCD is consuming your daily life, visit our <a href="../ocd" class="text-accent underline hover:text-accent-light">OCD Treatment page</a> or reach out today to schedule your consultation.
                     </p>
 
                     <!-- Section 10: FAQ Section -->
@@ -386,7 +386,7 @@ $hero_cta2_link   = '#content';
                                 Whether you are seeking relief from relentless obsessions, exploring FDA-cleared NeuroStar® TMS therapy, or navigating disability rights and accommodations, our Monticello clinic is here to support you with clinical excellence.
                             </p>
                             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                                <a href="../contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300">Book a Free 15-Minute Consultation</a>
+                                <a href="../contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300">Book a Free 15-Minute Consultation</a>
                                 <a href="tel:+16124298280" class="px-8 py-4 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                                     Call 612-429-8280
@@ -399,11 +399,11 @@ $hero_cta2_link   = '#content';
                     <div class="not-prose mt-8 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related OCD Treatment &amp; Guides</h3>
                         <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
-                            <a href="../ocd.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">OCD Treatment Overview</a>
-                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS for OCD</a>
-                            <a href="../ocd-treatment-monticello-mn.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">OCD Care in Monticello</a>
-                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy &amp; ERP</a>
-                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                            <a href="../ocd" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">OCD Treatment Overview</a>
+                            <a href="../neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS for OCD</a>
+                            <a href="../ocd-treatment-monticello-mn" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">OCD Care in Monticello</a>
+                            <a href="../psychotherapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy &amp; ERP</a>
+                            <a href="../insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
                             <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Book Free Consult &rarr;</a>
                         </div>
                     </div>
@@ -421,18 +421,18 @@ $hero_cta2_link   = '#content';
       "@type": ["BlogPosting", "Article"],
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/is-ocd-a-disability.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/is-ocd-a-disability"
       },
       "headline": "Is OCD a Disability? Legal Rights, ADA & Benefits Guide",
       "description": "Is OCD a disability? Yes. Learn how severe OCD qualifies under the ADA, Social Security Blue Book 12.06, common symptoms, diagnosis, and treatments in MN.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/is-ocd-a-disability.png",
       "datePublished": "2026-10-13",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-10-13",
       "author": {
         "@type": "Person",
         "name": "Roxanne DoBrava, APRN-CNP, PMHNP-BC",
-        "url": "https://tranquilmindsmentalhealth.com/about.php",
+        "url": "https://tranquilmindsmentalhealth.com/about",
         "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
         "worksFor": {
           "@type": "MedicalOrganization",
@@ -568,7 +568,7 @@ $hero_cta2_link   = '#content';
           "@type": "ListItem",
           "position": 3,
           "name": "Is OCD a Disability? Legal Rights, ADA & Benefits Guide",
-          "item": "https://tranquilmindsmentalhealth.com/blog/is-ocd-a-disability.php"
+          "item": "https://tranquilmindsmentalhealth.com/blog/is-ocd-a-disability"
         }
       ]
     }

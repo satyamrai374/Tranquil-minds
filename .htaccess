@@ -7,20 +7,41 @@ DirectoryIndex index.php index.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
-    # One address only: https, no www (both used to answer 200)
-    RewriteCond %{HTTPS} off [OR]
-    RewriteCond %{HTTP_HOST} ^www\. [NC]
-    RewriteRule ^(.*)$ https://tranquilmindsmentalhealth.com/$1 [R=301,L,NE]
+    # 1. Redirect www to non-www and force HTTPS
+    RewriteCond %{HTTP_HOST} ^www\.tranquilmindsmentalhealth\.com$ [NC]
+    RewriteRule ^ https://tranquilmindsmentalhealth.com%{REQUEST_URI} [R=301,L]
 
-    # Redirect old blog.php to /blog/
-    RewriteRule ^blog\.php$ /blog/ [R=301,L,NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteCond %{HTTP_HOST} ^tranquilmindsmentalhealth\.com$ [NC]
+    RewriteRule ^ https://tranquilmindsmentalhealth.com%{REQUEST_URI} [R=301,L]
 
-    # Redirect old root blog posts to /blog/[slug].php
-    RewriteRule ^(is-neurostar-tms-therapy-safe|does-medicaid-cover-psychotherapy|creyos-cognitive-testing-guide|when-to-consider-tms-depression|how-to-get-more-patients|tms-therapy-side-effects|tms-clinic-seo|is-tms-therapy-covered-by-medicare|tms-cost-insurance|how-tms-works)(\.php|\.html)?$ /blog/$1.php [R=301,L,NC]
+    # 2. Redirect explicit /index.php and /index.html to clean directory URLs
+    RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.(php|html)[\s?] [NC]
+    RewriteRule ^(.*/)?index\.(php|html)$ /%1 [R=301,L,NC]
 
-    # Old .html URLs (still in Google's index) -> the current .php page, when one exists
+    # 3. Redirect old blog.php / blog.html to /blog/
+    RewriteRule ^blog\.(php|html)$ /blog/ [R=301,L,NC]
+
+    # 4. Redirect legacy root blog posts to clean /blog/[slug] URLs
+    RewriteRule ^creyos-cognitive-testing-guide(\.php|\.html)?$ /blog/creyos-cognitive-testing-for-adhd-diagnosis [R=301,L,NC]
+    RewriteRule ^when-to-consider-tms-depression(\.php|\.html)?$ /blog/tms-therapy-for-treatment-resistant-depression [R=301,L,NC]
+    RewriteRule ^(is-neurostar-tms-therapy-safe|does-medicaid-cover-psychotherapy|how-to-get-more-patients|tms-therapy-side-effects|tms-clinic-seo|is-tms-therapy-covered-by-medicare|tms-cost-insurance|how-tms-works)(\.php|\.html)?$ /blog/$1 [R=301,L,NC]
+
+    # 5. Redirect any explicit .php or .html request to its clean extensionless URL (301)
+    RewriteCond %{THE_REQUEST} \s/+(.+?)\.(php|html)[\s?] [NC]
+    RewriteCond %{REQUEST_URI} !^/hero\.html$ [NC]
+    RewriteCond %{DOCUMENT_ROOT}/%1.php -f
+    RewriteRule ^ /%1 [R=301,L]
+
+    # 6. Strip trailing slash on non-directory clean URLs (/about/ -> /about)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+    RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+    # 7. Internally map clean extensionless URLs (/about -> about.php)
     RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} ^(.+)\.html$ [NC]
-    RewriteCond %1.php -f
-    RewriteRule ^(.+)\.html$ /$1.php [R=301,L,NC]
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^(.+?)/?$ $1.php [L]
 </IfModule>

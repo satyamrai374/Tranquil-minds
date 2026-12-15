@@ -7,13 +7,13 @@ $page_description = "How Creyos cognitive testing measures attention, memory, an
 $hero_title       = 'Creyos Cognitive Testing<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">for ADHD Diagnosis.</span>';
 $hero_subtitle    = 'Moving beyond guesswork and paper checklists with science-backed digital cognitive assessments for teens and adults.';
 $hero_badge       = 'November 20, 2026 · 7 min read · ADHD &amp; Cognition';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 20, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 20, 2026';
 $hero_cta1_text   = 'Schedule ADHD Testing';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/creyos-cognitive-testing-for-adhd-diagnosis.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -63,7 +63,7 @@ HTML;
                         "Is this adult ADHD—or am I just burned out and anxious?" That question brings dozens of professionals, college students, and teenagers to Tranquil Minds Mental Health every month.
                     </p>
                     <p>
-                        Historically, many clinics relied solely on 10-minute subjective self-rating forms. Yet trouble concentrating is a symptom shared by ADHD, generalized <a href="../anxiety.php" class="text-accent underline hover:text-accent-light">anxiety</a>, <a href="../depression.php" class="text-accent underline hover:text-accent-light">depression</a>, and <a href="../sleep-disorders.php" class="text-accent underline hover:text-accent-light">sleep disorders</a>. Using <a href="../creyos.php" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> eliminates guesswork by adding measurable brain-performance metrics to your clinical evaluation.
+                        Historically, many clinics relied solely on 10-minute subjective self-rating forms. Yet trouble concentrating is a symptom shared by ADHD, generalized <a href="../anxiety" class="text-accent underline hover:text-accent-light">anxiety</a>, <a href="../depression" class="text-accent underline hover:text-accent-light">depression</a>, and <a href="../sleep-disorders" class="text-accent underline hover:text-accent-light">sleep disorders</a>. Using <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> eliminates guesswork by adding measurable brain-performance metrics to your clinical evaluation.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Why Subjectivity Alone Falls Short in ADHD Diagnosis</h2>
@@ -79,12 +79,12 @@ HTML;
                         <li><strong>Executive Planning &amp; Processing Speed:</strong> Efficiency in sequencing complex tasks—vital for prioritizing at work or school.</li>
                     </ul>
                     <p>
-                        Learn more about how we combine Creyos data with structured clinical interviews on our <a href="../adhd.php" class="text-accent underline hover:text-accent-light">ADHD / ADD Treatment page</a>.
+                        Learn more about how we combine Creyos data with structured clinical interviews on our <a href="../adhd" class="text-accent underline hover:text-accent-light">ADHD / ADD Treatment page</a>.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Using Creyos to Measure Medication &amp; Treatment Progress</h2>
                     <p>
-                        Creyos isn't just for diagnosis. Once a patient begins <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">targeted medication management</a> or behavioral coaching, repeating the baseline assessment lets both patient and provider verify objective gains in focus and memory—instead of guessing whether a dose adjustment truly moved the needle.
+                        Creyos isn't just for diagnosis. Once a patient begins <a href="../medication-management" class="text-accent underline hover:text-accent-light">targeted medication management</a> or behavioral coaching, repeating the baseline assessment lets both patient and provider verify objective gains in focus and memory—instead of guessing whether a dose adjustment truly moved the needle.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions About Creyos ADHD Testing</h2>
@@ -99,7 +99,7 @@ HTML;
                     <p>Unlike hospital neuropsychology waitlists that stretch 4 to 9 months, Tranquil Minds typically schedules initial psychiatric consultations and Creyos testing within 5 to 7 days.</p>
 
                     <h3 class="text-xl font-bold text-primary mt-6 mb-2">Does insurance cover ADHD evaluations?</h3>
-                    <p>Yes, psychiatric consultations and cognitive evaluations are covered under most major Minnesota health plans. See our <a href="../insurance.php" class="text-accent underline hover:text-accent-light">accepted insurance page</a> or ask us for a benefits check.</p>
+                    <p>Yes, psychiatric consultations and cognitive evaluations are covered under most major Minnesota health plans. See our <a href="../insurance" class="text-accent underline hover:text-accent-light">accepted insurance page</a> or ask us for a benefits check.</p>
 
                     <div class="mt-12 p-8 bg-primary/5 rounded-3xl border border-primary/10">
                         <h2 class="text-2xl text-primary mb-4" style="font-family: 'Bauhaus Soft', cursive;">Get Clarity on Focus, Memory &amp; ADHD Within Days</h2>
@@ -109,11 +109,11 @@ HTML;
                             <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                         </div>
                         <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                            <a href="../creyos.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Creyos Assessment Overview</a>
-                            <a href="../adhd.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">ADHD Treatment</a>
-                            <a href="../psychiatry/index.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychiatry &amp; Telehealth</a>
-                            <a href="../medication-management.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
-                            <a href="../faq.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Clinic FAQ</a>
+                            <a href="../creyos" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Creyos Assessment Overview</a>
+                            <a href="../adhd" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">ADHD Treatment</a>
+                            <a href="../psychiatry/" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychiatry &amp; Telehealth</a>
+                            <a href="../medication-management" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="../faq" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Clinic FAQ</a>
                         </div>
                     </div>
                 </div>
@@ -127,7 +127,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis"
       },
       "headline": "Creyos Cognitive Testing for ADHD: How Objective Brain Testing Clarifies Diagnosis",
       "description": "How Creyos cognitive testing measures attention, memory, and executive function to deliver accurate ADHD evaluations in Monticello, MN & Minnesota Telehealth.",
@@ -138,7 +138,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-20",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-20",
       "inLanguage": "en-US",
       "articleSection": "ADHD & Cognitive Testing",
@@ -216,7 +216,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Creyos Cognitive Testing for ADHD Diagnosis", "item": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis.php"}
+        {"@type": "ListItem", "position": 3, "name": "Creyos Cognitive Testing for ADHD Diagnosis", "item": "https://tranquilmindsmentalhealth.com/blog/creyos-cognitive-testing-for-adhd-diagnosis"}
       ]
     }
     </script>

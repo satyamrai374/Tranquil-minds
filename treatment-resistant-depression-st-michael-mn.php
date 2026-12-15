@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Treatment-Resistant Depression for St. Michael MN",
-      "url": "https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn.php",
+      "url": "https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -59,19 +59,19 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "STMA",
-          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-st-michael-albertville-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-st-michael-albertville-mn"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "Treatment-Resistant Depression",
-          "item": "https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/treatment-resistant-depression-st-michael-mn"
         }
       ]
     },
@@ -157,11 +157,11 @@ $default_condition = 'Treatment-Resistant Depression';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="locations.php" class="hover:text-primary transition-colors">Locations</a>
+            <a href="locations" class="hover:text-primary transition-colors">Locations</a>
             <span>/</span>
-            <a href="tms-therapy-st-michael-albertville-mn.php" class="hover:text-primary transition-colors">STMA</a>
+            <a href="tms-therapy-st-michael-albertville-mn" class="hover:text-primary transition-colors">STMA</a>
             <span>/</span>
             <span class="text-primary font-semibold">Treatment-Resistant Depression</span>
         </div>
@@ -180,7 +180,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -203,7 +203,7 @@ $default_condition = 'Treatment-Resistant Depression';
                         In landmark psychiatric research (the STAR*D study), clinical trials proved that if a patient does not achieve remission from their first two medication trials, the likelihood of success with a third or fourth pill drops below 15%. Yet millions of Americans are kept on an endless cycle of dose increases and drug combinations.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        <strong>Treatment-Resistant Depression (TRD) is a physiological issue, not a personal weakness.</strong> When neural circuits in the left dorsolateral prefrontal cortex become chronically understimulated, chemicals cannot reach the receptors effectively. <strong><a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar® TMS therapy</a></strong> physically wakes up these dormant circuits through focused magnetic stimulation, helping over 80% of treatment-resistant patients experience measurable relief.
+                        <strong>Treatment-Resistant Depression (TRD) is a physiological issue, not a personal weakness.</strong> When neural circuits in the left dorsolateral prefrontal cortex become chronically understimulated, chemicals cannot reach the receptors effectively. <strong><a href="neurostar-tms" class="text-accent hover:underline">NeuroStar® TMS therapy</a></strong> physically wakes up these dormant circuits through focused magnetic stimulation, helping over 80% of treatment-resistant patients experience measurable relief.
                     </p>
 
                     <div class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm mb-8">
@@ -217,8 +217,8 @@ $default_condition = 'Treatment-Resistant Depression';
                     </div>
 
                     <div class="flex flex-wrap gap-4">
-                        <a href="contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Consult Our TRD Specialist</a>
-                        <a href="tms-therapy-st-michael-albertville-mn.php" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">STMA Clinic Hub &rarr;</a>
+                        <a href="contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Consult Our TRD Specialist</a>
+                        <a href="tms-therapy-st-michael-albertville-mn" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">STMA Clinic Hub &rarr;</a>
                     </div>
                 </div>
 
@@ -258,12 +258,12 @@ $default_condition = 'Treatment-Resistant Depression';
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Targeted Brain Circuitry</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">Rather than relying on chemical absorption through digestion and bloodstream, TMS creates focused magnetic fields that depolarize neurons directly in the dorsolateral prefrontal cortex.</p>
-                    <a href="what-is-tms-therapy.php" class="text-accent font-bold text-xs hover:underline">How TMS Works &rarr;</a>
+                    <a href="what-is-tms-therapy" class="text-accent font-bold text-xs hover:underline">How TMS Works &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Objective Cognitive Tracking</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">Throughout your TRD care plan, we utilize computerized Creyos cognitive assessments to measure tangible improvements in attention, memory, and executive function.</p>
-                    <a href="creyos.php" class="text-accent font-bold text-xs hover:underline">Cognitive Testing Details &rarr;</a>
+                    <a href="creyos" class="text-accent font-bold text-xs hover:underline">Cognitive Testing Details &rarr;</a>
                 </div>
             </div>
 
@@ -272,10 +272,10 @@ $default_condition = 'Treatment-Resistant Depression';
                 <span class="text-xs uppercase tracking-wider text-primary/60 font-bold block mb-2">Nearby Surrounding Communities</span>
                 <p class="text-xs text-gray-500 mb-3">Serving Wright, Hennepin, and Sherburne counties with advanced TRD care:</p>
                 <div class="flex flex-wrap justify-center gap-3 text-xs">
-                    <a href="tms-therapy-st-michael-albertville-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">STMA Location Hub</a>
-                    <a href="tms-therapy-rogers-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Rogers, MN</a>
-                    <a href="tms-therapy-maple-grove-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Maple Grove, MN</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
+                    <a href="tms-therapy-st-michael-albertville-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">STMA Location Hub</a>
+                    <a href="tms-therapy-rogers-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Rogers, MN</a>
+                    <a href="tms-therapy-maple-grove-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Maple Grove, MN</a>
+                    <a href="insurance-covered-tms-therapy" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
                 </div>
             </div>
         </div>
@@ -300,7 +300,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Treatment-Resistant Depression (TRD) is clinically diagnosed when a patient diagnosed with Major Depressive Disorder does not achieve adequate remission after completing two or more antidepressant medication trials at therapeutic dosages and durations. Read more about <a href="treatment-resistant-depression.php" class="text-accent hover:underline">TRD criteria</a>.
+                            Treatment-Resistant Depression (TRD) is clinically diagnosed when a patient diagnosed with Major Depressive Disorder does not achieve adequate remission after completing two or more antidepressant medication trials at therapeutic dosages and durations. Read more about <a href="treatment-resistant-depression" class="text-accent hover:underline">TRD criteria</a>.
                         </div>
                     </div>
                 </div>
@@ -328,7 +328,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            NeuroStar delivers focused, MRI-strength magnetic pulses directly to the underactive left dorsolateral prefrontal cortex. This stimulates neuron firing, releases brain-derived neurotrophic factor (BDNF), and rebuilds synaptic connections through neuroplasticity. Learn more in <a href="what-is-tms-therapy.php" class="text-accent hover:underline">What Is TMS Therapy</a>.
+                            NeuroStar delivers focused, MRI-strength magnetic pulses directly to the underactive left dorsolateral prefrontal cortex. This stimulates neuron firing, releases brain-derived neurotrophic factor (BDNF), and rebuilds synaptic connections through neuroplasticity. Learn more in <a href="what-is-tms-therapy" class="text-accent hover:underline">What Is TMS Therapy</a>.
                         </div>
                     </div>
                 </div>
@@ -342,7 +342,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            In extensive real-world clinical registry studies of over 14,000 patients, 83% of individuals completing NeuroStar therapy experienced a significant reduction in depressive symptoms, and 62% achieved complete clinical remission. Explore our <a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar TMS page</a>.
+                            In extensive real-world clinical registry studies of over 14,000 patients, 83% of individuals completing NeuroStar therapy experienced a significant reduction in depressive symptoms, and 62% achieved complete clinical remission. Explore our <a href="neurostar-tms" class="text-accent hover:underline">NeuroStar TMS page</a>.
                         </div>
                     </div>
                 </div>
@@ -356,7 +356,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            The drive takes only 10 minutes (9 to 11 miles) heading westbound on I-94 to Monticello Exit 193/194. Sessions take only 19 minutes with zero downtime, allowing you to drive directly to work or home. See our <a href="tms-therapy-st-michael-albertville-mn.php" class="text-accent hover:underline">STMA Location Guide</a>.
+                            The drive takes only 10 minutes (9 to 11 miles) heading westbound on I-94 to Monticello Exit 193/194. Sessions take only 19 minutes with zero downtime, allowing you to drive directly to work or home. See our <a href="tms-therapy-st-michael-albertville-mn" class="text-accent hover:underline">STMA Location Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -370,7 +370,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. Blue Cross Blue Shield of Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Optum, Cigna, and Aetna all have established clinical coverage policies for FDA-cleared TMS therapy for treatment-resistant depression. Check our <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a>.
+                            Yes. Blue Cross Blue Shield of Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Optum, Cigna, and Aetna all have established clinical coverage policies for FDA-cleared TMS therapy for treatment-resistant depression. Check our <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -384,7 +384,7 @@ $default_condition = 'Treatment-Resistant Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            You can request a complimentary 15-minute consultation through our <a href="contact.php" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our clinical team coordinates medical records and submits insurance pre-authorization directly on your behalf.
+                            You can request a complimentary 15-minute consultation through our <a href="contact" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our clinical team coordinates medical records and submits insurance pre-authorization directly on your behalf.
                         </div>
                     </div>
                 </div>
@@ -405,15 +405,15 @@ $default_condition = 'Treatment-Resistant Depression';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="treatment-resistant-depression.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TRD Specialty Care</a>
-                    <a href="tms-adults.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS for Adults</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="treatment-resistant-depression" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TRD Specialty Care</a>
+                    <a href="tms-adults" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS for Adults</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

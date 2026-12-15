@@ -5,7 +5,7 @@ $page_description = "Discover if TMS therapy in Monticello, MN is covered by Med
 $hero_title       = 'Medicare Coverage for TMS in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'A comprehensive guide on Medicare coverage for TMS therapy, eligibility requirements, and the approval process.';
 $hero_badge       = 'August 6, 2026 · TMS Therapy';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -31,8 +31,8 @@ $hero_cta2_link   = '#content';
                             <strong>Yes. Medicare Part B (and most Medicare Advantage Part C plans) covers NeuroStar® TMS therapy</strong> for eligible beneficiaries diagnosed with severe Major Depressive Disorder who have not achieved relief from prior antidepressant trials and psychotherapy. Tranquil Minds verifies your Medicare benefits and manages clinical documentation for you.
                         </p>
                         <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
-                            <a href="../insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance-Covered TMS &rarr;</a>
-                            <a href="tms-cost-insurance.php" class="text-accent hover:underline">TMS Out-of-Pocket Costs &rarr;</a>
+                            <a href="../insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance-Covered TMS &rarr;</a>
+                            <a href="tms-cost-insurance" class="text-accent hover:underline">TMS Out-of-Pocket Costs &rarr;</a>
                             <a href="#contact" class="text-accent hover:underline">Verify Medicare Benefits &rarr;</a>
                         </div>
                     </div>
@@ -63,7 +63,7 @@ $hero_cta2_link   = '#content';
                     <div class="not-prose my-12 p-8 bg-primary/5 border border-primary/10 rounded-3xl text-center shadow-sm">
                         <h3 class="text-2xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Ready to Find Lasting Relief?</h3>
                         <p class="text-gray-600 mb-6 text-lg">Our expert clinical team is here to help you navigate your Medicare coverage and determine if TMS is the right path for your mental health.</p>
-                        <a href="../contact.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Book Your Free Consultation</a>
+                        <a href="../contact" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Book Your Free Consultation</a>
                     </div>
 
                     <!-- Section 2 -->
@@ -77,7 +77,7 @@ $hero_cta2_link   = '#content';
                                 <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
                                 <div>
                                     <strong class="text-primary text-lg block mb-1">A Confirmed Diagnosis of Severe Major Depressive Disorder (MDD)</strong>
-                                    You must have a confirmed diagnosis by a qualified psychiatrist. Read more on our <a href="../treatment-resistant-depression.php" class="text-accent underline hover:text-accent-light">Treatment-Resistant Depression page</a>.
+                                    You must have a confirmed diagnosis by a qualified psychiatrist. Read more on our <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">Treatment-Resistant Depression page</a>.
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
@@ -91,7 +91,7 @@ $hero_cta2_link   = '#content';
                                 <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
                                 <div>
                                     <strong class="text-primary text-lg block mb-1">Documented History of Evidence-Based Psychotherapy</strong>
-                                    Records must show that you engaged in therapy (such as CBT) but experienced no significant improvement. We offer such services in our <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">Psychotherapy clinic</a>.
+                                    Records must show that you engaged in therapy (such as CBT) but experienced no significant improvement. We offer such services in our <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">Psychotherapy clinic</a>.
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
@@ -120,7 +120,7 @@ $hero_cta2_link   = '#content';
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Step 1: Comprehensive Psychiatric Evaluation</h3>
                     <p>The journey begins with a thorough clinical assessment by one of our specialized providers.</p>
-                    <p>During this consultation, we will confirm your MDD diagnosis, review your psychiatric history, and assess your current symptoms. You can easily schedule this initial visit via our <a href="../contact.php" class="text-accent underline hover:text-accent-light">Contact page</a>.</p>
+                    <p>During this consultation, we will confirm your MDD diagnosis, review your psychiatric history, and assess your current symptoms. You can easily schedule this initial visit via our <a href="../contact" class="text-accent underline hover:text-accent-light">Contact page</a>.</p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Step 2: Gathering Medical Records</h3>
                     <p>Our team will work with you (and your previous providers) to collect documentation of your past medication trials.</p>
@@ -139,7 +139,7 @@ $hero_cta2_link   = '#content';
                         <div class="absolute top-0 right-0 w-[200px] h-[200px] bg-white/10 rounded-full blur-[60px] pointer-events-none"></div>
                         <h3 class="text-2xl text-white font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Don't Navigate Insurance Alone</h3>
                         <p class="text-white/90 mb-6 text-lg max-w-2xl mx-auto">Our dedicated billing specialists are experts at securing Medicare and insurance authorizations. Let us do the paperwork so you can focus on healing.</p>
-                        <a href="tms-cost-insurance.php" class="inline-block px-8 py-3.5 bg-white text-primary rounded-full font-bold hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300">View Cost & Insurance Guide</a>
+                        <a href="tms-cost-insurance" class="inline-block px-8 py-3.5 bg-white text-primary rounded-full font-bold hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300">View Cost & Insurance Guide</a>
                     </div>
 
                     <!-- Section 4 -->
@@ -180,7 +180,7 @@ $hero_cta2_link   = '#content';
                                 <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
                                 <div>
                                     <strong class="text-primary text-lg block mb-1">State-of-the-Art Technology</strong>
-                                    Our clinic utilizes the industry-leading <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">Neurostar® Advanced Therapy</a> system to ensure you receive the highest standard of care.
+                                    Our clinic utilizes the industry-leading <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">Neurostar® Advanced Therapy</a> system to ensure you receive the highest standard of care.
                                 </div>
                             </li>
                             <li class="flex items-start gap-3">
@@ -281,12 +281,12 @@ $hero_cta2_link   = '#content';
                     <div class="not-prose mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7">
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Insurance &amp; TMS Guides</h3>
                         <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
-                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
-                            <a href="../insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Insurance-Covered TMS</a>
-                            <a href="tms-cost-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Cost With Insurance</a>
-                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
-                            <a href="../treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Treatment-Resistant Depression</a>
-                            <a href="../depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
+                            <a href="../insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
+                            <a href="../insurance-covered-tms-therapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Insurance-Covered TMS</a>
+                            <a href="tms-cost-insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Cost With Insurance</a>
+                            <a href="../neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="../treatment-resistant-depression" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Treatment-Resistant Depression</a>
+                            <a href="../depression-assessment" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
                         </div>
                     </div>
 
@@ -303,13 +303,13 @@ $hero_cta2_link   = '#content';
       "@type": ["BlogPosting", "Article"],
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare"
       },
       "headline": "Is TMS Therapy Covered by Medicare in Minnesota?",
       "description": "Learn about Medicare coverage for Transcranial Magnetic Stimulation (TMS) therapy in Minnesota. Details on eligibility, costs, prior authorization, and qualifications.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/is-tms-therapy-covered-by-medicare.png",
       "datePublished": "2026-09-25",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-09-29",
       "author": {
         "@type": "Organization",
@@ -385,7 +385,7 @@ $hero_cta2_link   = '#content';
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Is TMS Therapy Covered by Medicare?", "item": "https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare.php"}
+        {"@type": "ListItem", "position": 3, "name": "Is TMS Therapy Covered by Medicare?", "item": "https://tranquilmindsmentalhealth.com/blog/is-tms-therapy-covered-by-medicare"}
       ]
     }
     </script>

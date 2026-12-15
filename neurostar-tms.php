@@ -8,7 +8,7 @@ $page_schema = '
     {
       "@type": "MedicalTherapy",
       "name": "NeuroStar® Transcranial Magnetic Stimulation (TMS)",
-      "url": "https://tranquilmindsmentalhealth.com/neurostar-tms.php",
+      "url": "https://tranquilmindsmentalhealth.com/neurostar-tms",
       "recognizingAuthority": {"@type": "Organization", "name": "U.S. Food and Drug Administration (FDA)"},
       "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
       "indication": ["Major Depressive Disorder", "Anxious Depression", "Obsessive-Compulsive Disorder", "Adolescent Depression (Ages 15-21)"],
@@ -18,7 +18,7 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS Therapy", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"}
+        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS Therapy", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms"}
       ]
     },
     {
@@ -157,14 +157,14 @@ HTML;
                         achieve full remission, with zero sedation or downtime.
                     </p>
                     <div class="flex flex-wrap gap-3 text-xs font-bold">
-                        <a href="what-is-tms-therapy.php"
+                        <a href="what-is-tms-therapy"
                             class="text-primary hover:text-accent underline underline-offset-4">How TMS Works &rarr;</a>
-                        <a href="tms-adults.php" class="text-primary hover:text-accent underline underline-offset-4">TMS
+                        <a href="tms-adults" class="text-primary hover:text-accent underline underline-offset-4">TMS
                             for Adults &rarr;</a>
-                        <a href="tms-adolescents.php"
+                        <a href="tms-adolescents"
                             class="text-primary hover:text-accent underline underline-offset-4">TMS for Teens (15+)
                             &rarr;</a>
-                        <a href="insurance-covered-tms-therapy.php"
+                        <a href="insurance-covered-tms-therapy"
                             class="text-primary hover:text-accent underline underline-offset-4">Insurance Coverage
                             &rarr;</a>
                     </div>
@@ -321,10 +321,10 @@ HTML;
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <?php
             $treats = [
-                ['t' => 'Depression (MDD)', 'd' => 'For adults with major depressive disorder — especially when antidepressants haven’t brought relief.', 'link' => 'depression.php', 'img' => 'assets/home/depression.png'],
-                ['t' => 'Anxious Depression', 'd' => 'FDA-cleared for adults whose depression comes with co-occurring anxiety.', 'link' => 'anxiety.php', 'img' => 'assets/home/anxiety.png'],
-                ['t' => 'OCD', 'd' => 'FDA-cleared as a treatment for obsessive-compulsive disorder in adults.', 'link' => 'ocd.php', 'img' => 'assets/home/ocd.png', 'pos' => 'center 30%'],
-                ['t' => 'Adolescent Depression', 'd' => 'FDA-cleared as an add-on therapy for depression in adolescents ages 15–21.', 'link' => 'adolescent-mental-health.php', 'img' => 'assets/home/adolescent-mental-health.png'],
+                ['t' => 'Depression (MDD)', 'd' => 'For adults with major depressive disorder — especially when antidepressants haven’t brought relief.', 'link' => 'depression', 'img' => 'assets/home/depression.png'],
+                ['t' => 'Anxious Depression', 'd' => 'FDA-cleared for adults whose depression comes with co-occurring anxiety.', 'link' => 'anxiety', 'img' => 'assets/home/anxiety.png'],
+                ['t' => 'OCD', 'd' => 'FDA-cleared as a treatment for obsessive-compulsive disorder in adults.', 'link' => 'ocd', 'img' => 'assets/home/ocd.png', 'pos' => 'center 30%'],
+                ['t' => 'Adolescent Depression', 'd' => 'FDA-cleared as an add-on therapy for depression in adolescents ages 15–21.', 'link' => 'adolescent-mental-health', 'img' => 'assets/home/adolescent-mental-health.png'],
             ];
             foreach ($treats as $t): ?>
                     <a href="<?php echo $t['link']; ?>"
@@ -575,7 +575,7 @@ HTML;
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                         </svg>
                     </a>
-                    <a href="about.php"
+                    <a href="about"
                         class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
                         Meet the Full Team
                     </a>
@@ -643,25 +643,25 @@ HTML;
                 <p class="text-sm text-gray-500 mb-4">Explore clinical safety, Medicare &amp; commercial insurance
                     coverage, and our 2-minute depression self-assessment:</p>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="depression-assessment.php"
+                    <a href="depression-assessment"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min
                         PHQ-9 Self-Test</a>
-                    <a href="blog/how-does-neurostar-tms-work.php"
+                    <a href="blog/how-does-neurostar-tms-work"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How
                         NeuroStar TMS Works</a>
-                    <a href="blog/is-neurostar-tms-therapy-safe.php"
+                    <a href="blog/is-neurostar-tms-therapy-safe"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Is
                         NeuroStar TMS Safe?</a>
-                    <a href="blog/tms-therapy-side-effects.php"
+                    <a href="blog/tms-therapy-side-effects"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS
                         Side Effects Guide</a>
-                    <a href="blog/is-tms-therapy-covered-by-medicare.php"
+                    <a href="blog/is-tms-therapy-covered-by-medicare"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare
                         TMS Coverage</a>
-                    <a href="blog/tms-cost-insurance.php"
+                    <a href="blog/tms-cost-insurance"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS
                         Cost With Insurance</a>
-                    <a href="locations.php"
+                    <a href="locations"
                         class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Areas
                         Served (68+ MN Cities)</a>
                 </div>

@@ -17,7 +17,7 @@ $page_schema = '
     {
       "@type": "AboutPage",
       "name": "About Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/about.php",
+      "url": "https://tranquilmindsmentalhealth.com/about",
       "mainEntity": {
         "@id": "https://tranquilmindsmentalhealth.com/#clinic"
       }
@@ -36,7 +36,7 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://tranquilmindsmentalhealth.com/about.php"}
+        {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://tranquilmindsmentalhealth.com/about"}
       ]
     }
   ]
@@ -694,12 +694,12 @@ $show_story        = false;
                         <span class="text-xs font-bold uppercase tracking-widest text-accent block mb-2">Clinic Summary</span>
                         <h3 class="text-2xl md:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Why Patients Choose Tranquil Minds in Monticello, MN</h3>
                         <p class="text-gray-600 text-sm md:text-base leading-relaxed">
-                            Led by board-certified Psychiatric Nurse Practitioner <strong>Roxanne DoBrava, APRN-CNP, PMHNP-BC</strong>, Tranquil Minds Mental Health provides <a href="neurostar-tms.php" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a>, <a href="medication-management.php" class="text-accent font-semibold hover:underline">medication management</a>, <a href="psychotherapy.php" class="text-accent font-semibold hover:underline">psychotherapy</a>, and <a href="creyos.php" class="text-accent font-semibold hover:underline">Creyos cognitive testing</a> at 154 East Broadway Street, Suite 2, Monticello, MN 55362 — serving Wright, Sherburne, Stearns, and Hennepin counties with <a href="insurance.php" class="text-accent font-semibold hover:underline">major insurance accepted</a>.
+                            Led by board-certified Psychiatric Nurse Practitioner <strong>Roxanne DoBrava, APRN-CNP, PMHNP-BC</strong>, Tranquil Minds Mental Health provides <a href="neurostar-tms" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a>, <a href="medication-management" class="text-accent font-semibold hover:underline">medication management</a>, <a href="psychotherapy" class="text-accent font-semibold hover:underline">psychotherapy</a>, and <a href="creyos" class="text-accent font-semibold hover:underline">Creyos cognitive testing</a> at 154 East Broadway Street, Suite 2, Monticello, MN 55362 — serving Wright, Sherburne, Stearns, and Hennepin counties with <a href="insurance" class="text-accent font-semibold hover:underline">major insurance accepted</a>.
                         </p>
                     </div>
                     <div class="lg:col-span-5 flex flex-wrap gap-3 lg:justify-end">
-                        <a href="conditions.php" class="px-5 py-2.5 bg-white border border-primary/15 text-primary rounded-full text-xs font-bold hover:border-accent hover:text-accent transition-all">Conditions We Treat &rarr;</a>
-                        <a href="locations.php" class="px-5 py-2.5 bg-white border border-primary/15 text-primary rounded-full text-xs font-bold hover:border-accent hover:text-accent transition-all">68+ Areas Served &rarr;</a>
+                        <a href="conditions" class="px-5 py-2.5 bg-white border border-primary/15 text-primary rounded-full text-xs font-bold hover:border-accent hover:text-accent transition-all">Conditions We Treat &rarr;</a>
+                        <a href="locations" class="px-5 py-2.5 bg-white border border-primary/15 text-primary rounded-full text-xs font-bold hover:border-accent hover:text-accent transition-all">68+ Areas Served &rarr;</a>
                         <a href="#contact" class="px-6 py-2.5 bg-accent text-white rounded-full text-xs font-bold hover:bg-accent-light transition-all">Book Free Consultation</a>
                     </div>
                 </div>

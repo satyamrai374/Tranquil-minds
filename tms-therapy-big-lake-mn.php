@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - TMS Therapy for Big Lake, MN",
-      "url": "https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn.php",
+      "url": "https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -50,13 +50,13 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Big Lake, MN",
-          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn"
         }
       ]
     },
@@ -142,9 +142,9 @@ $default_condition = 'Depression';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="locations.php" class="hover:text-primary transition-colors">Locations</a>
+            <a href="locations" class="hover:text-primary transition-colors">Locations</a>
             <span>/</span>
             <span class="text-primary font-semibold">Big Lake, MN</span>
         </div>
@@ -163,7 +163,7 @@ $default_condition = 'Depression';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -186,7 +186,7 @@ $default_condition = 'Depression';
                         For residents of Big Lake, Minnesota, accessing cutting-edge psychiatric treatment does not require an hour-long trek down Highway 10 or navigating Twin Cities traffic. Tranquil Minds Mental Health is situated just across the Mississippi River on Broadway Street in Monticello.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        If you or someone in your family is struggling with persistent major depression, anxious depression, or treatment-resistant symptoms, <strong><a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar® TMS therapy</a></strong> offers a medically validated path forward. Because sessions last only 19 minutes and you can drive immediately afterward, fitting care into your Big Lake routine is completely seamless.
+                        If you or someone in your family is struggling with persistent major depression, anxious depression, or treatment-resistant symptoms, <strong><a href="neurostar-tms" class="text-accent hover:underline">NeuroStar® TMS therapy</a></strong> offers a medically validated path forward. Because sessions last only 19 minutes and you can drive immediately afterward, fitting care into your Big Lake routine is completely seamless.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-4 mb-8">
@@ -201,8 +201,8 @@ $default_condition = 'Depression';
                     </div>
 
                     <div class="flex flex-wrap gap-4">
-                        <a href="contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Book Big Lake Consultation</a>
-                        <a href="anxiety-tms-treatment-big-lake-mn.php" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Anxiety TMS Guide &rarr;</a>
+                        <a href="contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Book Big Lake Consultation</a>
+                        <a href="anxiety-tms-treatment-big-lake-mn" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Anxiety TMS Guide &rarr;</a>
                     </div>
                 </div>
 
@@ -232,7 +232,7 @@ $default_condition = 'Depression';
                         </ol>
 
                         <div class="bg-[#FAFAFF] p-4 rounded-xl border border-primary/5 text-xs text-gray-500 mb-4">
-                            <strong>Accepted In-Network:</strong> Blue Cross Blue Shield, HealthPartners, Medica, UnitedHealthcare, Medicare. See our <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a>.
+                            <strong>Accepted In-Network:</strong> Blue Cross Blue Shield, HealthPartners, Medica, UnitedHealthcare, Medicare. See our <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a>.
                         </div>
 
                         <a href="https://maps.google.com/?q=154+East+Broadway+Street+Suite+2,+Monticello,+MN+55362" target="_blank" rel="noopener" class="text-accent font-bold text-xs hover:underline flex items-center gap-1">Open in Google Maps &rarr;</a>
@@ -254,19 +254,19 @@ $default_condition = 'Depression';
             <div class="grid md:grid-cols-2 gap-4 fade-in-section mb-10">
                 <div class="flex items-start gap-3 p-5 bg-[#FAFAFF] rounded-2xl border border-primary/5">
                     <span class="w-6 h-6 rounded-full bg-accent/15 text-accent flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">✓</span>
-                    <span class="text-sm text-gray-700">Antidepressant medications have left you emotionally flat, exhausted, or caused weight gain. Learn about our <a href="treatment-resistant-depression.php" class="text-accent hover:underline font-semibold">TRD programs</a>.</span>
+                    <span class="text-sm text-gray-700">Antidepressant medications have left you emotionally flat, exhausted, or caused weight gain. Learn about our <a href="treatment-resistant-depression" class="text-accent hover:underline font-semibold">TRD programs</a>.</span>
                 </div>
                 <div class="flex items-start gap-3 p-5 bg-[#FAFAFF] rounded-2xl border border-primary/5">
                     <span class="w-6 h-6 rounded-full bg-accent/15 text-accent flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">✓</span>
-                    <span class="text-sm text-gray-700">You experience persistent brain fog and memory issues that make your workday difficult. Explore our <a href="creyos.php" class="text-accent hover:underline font-semibold">Creyos cognitive testing</a>.</span>
+                    <span class="text-sm text-gray-700">You experience persistent brain fog and memory issues that make your workday difficult. Explore our <a href="creyos" class="text-accent hover:underline font-semibold">Creyos cognitive testing</a>.</span>
                 </div>
                 <div class="flex items-start gap-3 p-5 bg-[#FAFAFF] rounded-2xl border border-primary/5">
                     <span class="w-6 h-6 rounded-full bg-accent/15 text-accent flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">✓</span>
-                    <span class="text-sm text-gray-700">Severe anxiety or panic attacks compound your depressive episodes. Read our <a href="anxiety.php" class="text-accent hover:underline font-semibold">Anxiety Treatment guide</a>.</span>
+                    <span class="text-sm text-gray-700">Severe anxiety or panic attacks compound your depressive episodes. Read our <a href="anxiety" class="text-accent hover:underline font-semibold">Anxiety Treatment guide</a>.</span>
                 </div>
                 <div class="flex items-start gap-3 p-5 bg-[#FAFAFF] rounded-2xl border border-primary/5">
                     <span class="w-6 h-6 rounded-full bg-accent/15 text-accent flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">✓</span>
-                    <span class="text-sm text-gray-700">You want a solution that doesn't rely on daily narcotics or sedation. Understand <a href="what-is-tms-therapy.php" class="text-accent hover:underline font-semibold">how TMS works</a>.</span>
+                    <span class="text-sm text-gray-700">You want a solution that doesn't rely on daily narcotics or sedation. Understand <a href="what-is-tms-therapy" class="text-accent hover:underline font-semibold">how TMS works</a>.</span>
                 </div>
             </div>
 
@@ -275,10 +275,10 @@ $default_condition = 'Depression';
                 <span class="text-xs uppercase tracking-wider text-primary/60 font-bold block mb-2">Nearby Surrounding Communities</span>
                 <p class="text-xs text-gray-500 mb-3">We also provide premier outpatient psychiatric and TMS services to neighboring towns:</p>
                 <div class="flex flex-wrap justify-center gap-3 text-xs">
-                    <a href="tms-therapy-elk-river-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Elk River, MN</a>
-                    <a href="tms-therapy-becker-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Becker, MN</a>
-                    <a href="tms-therapy-buffalo-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Buffalo, MN</a>
-                    <a href="tms-therapy-otsego-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Otsego, MN</a>
+                    <a href="tms-therapy-elk-river-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Elk River, MN</a>
+                    <a href="tms-therapy-becker-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Becker, MN</a>
+                    <a href="tms-therapy-buffalo-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Buffalo, MN</a>
+                    <a href="tms-therapy-otsego-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Otsego, MN</a>
                 </div>
             </div>
         </div>
@@ -317,7 +317,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. Because our clinic is just 5 minutes across the river and <a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar TMS</a> sessions last only 19 minutes with zero recovery time or grogginess, Big Lake patients frequently schedule sessions before boarding the Northstar train, on their lunch break, or after work.
+                            Yes. Because our clinic is just 5 minutes across the river and <a href="neurostar-tms" class="text-accent hover:underline">NeuroStar TMS</a> sessions last only 19 minutes with zero recovery time or grogginess, Big Lake patients frequently schedule sessions before boarding the Northstar train, on their lunch break, or after work.
                         </div>
                     </div>
                 </div>
@@ -345,7 +345,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            The most common sensation is mild, temporary scalp tapping or tenderness during pulses that typically subsides within the first week. TMS does not cause weight gain, sexual dysfunction, memory loss, or sedation common with psychiatric medications. Learn more about safety in our <a href="what-is-tms-therapy.php" class="text-accent hover:underline">What Is TMS Therapy</a> guide.
+                            The most common sensation is mild, temporary scalp tapping or tenderness during pulses that typically subsides within the first week. TMS does not cause weight gain, sexual dysfunction, memory loss, or sedation common with psychiatric medications. Learn more about safety in our <a href="what-is-tms-therapy" class="text-accent hover:underline">What Is TMS Therapy</a> guide.
                         </div>
                     </div>
                 </div>
@@ -359,7 +359,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            TMS is covered by all major Minnesota insurance carriers including Blue Cross Blue Shield Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Aetna, Cigna, and Optum for eligible treatment-resistant conditions. Check our detailed <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a> for requirements.
+                            TMS is covered by all major Minnesota insurance carriers including Blue Cross Blue Shield Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Aetna, Cigna, and Optum for eligible treatment-resistant conditions. Check our detailed <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a> for requirements.
                         </div>
                     </div>
                 </div>
@@ -373,7 +373,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            NeuroStar TMS is FDA-cleared for Major Depressive Disorder with comorbid anxiety symptoms. It stimulates underactive left DLPFC brain networks while calming overstimulated amygdala loops, restoring natural emotional balance. Read our dedicated <a href="anxiety-tms-treatment-big-lake-mn.php" class="text-accent hover:underline">Big Lake Anxiety TMS page</a>.
+                            NeuroStar TMS is FDA-cleared for Major Depressive Disorder with comorbid anxiety symptoms. It stimulates underactive left DLPFC brain networks while calming overstimulated amygdala loops, restoring natural emotional balance. Read our dedicated <a href="anxiety-tms-treatment-big-lake-mn" class="text-accent hover:underline">Big Lake Anxiety TMS page</a>.
                         </div>
                     </div>
                 </div>
@@ -387,7 +387,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Unlike Twin Cities health systems with 3 to 6-month waitlists, Tranquil Minds can typically evaluate Big Lake patients within days and initiate TMS sessions as soon as insurance authorization is secured (typically 1 to 2 weeks). Start today by visiting our <a href="contact.php" class="text-accent hover:underline">Contact page</a>.
+                            Unlike Twin Cities health systems with 3 to 6-month waitlists, Tranquil Minds can typically evaluate Big Lake patients within days and initiate TMS sessions as soon as insurance authorization is secured (typically 1 to 2 weeks). Start today by visiting our <a href="contact" class="text-accent hover:underline">Contact page</a>.
                         </div>
                     </div>
                 </div>
@@ -408,15 +408,15 @@ $default_condition = 'Depression';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="depression.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
-                    <a href="tms-adults.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="depression" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
+                    <a href="tms-adults" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

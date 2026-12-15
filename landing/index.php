@@ -6,6 +6,24 @@ $page_description = "Book a free consultation about NeuroStar TMS at Tranquil Mi
 <html lang="en">
 
 <head>
+    <!-- Consent defaults (must load before Google Tag Manager) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      (function () {
+        var c = null;
+        try { c = localStorage.getItem('tm_cookie_consent'); } catch (e) {}
+        var s = c === 'granted' ? 'granted' : 'denied';
+        gtag('consent', 'default', { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s, wait_for_update: 500 });
+      })();
+    </script>
+    <!-- Google Tag Manager (GTM-NHT29255) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NHT29255"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $page_title; ?></title>
@@ -156,7 +174,7 @@ $page_description = "Book a free consultation about NeuroStar TMS at Tranquil Mi
     <header class="w-full bg-transparent border-b border-white/10 absolute top-0 left-0 z-40 py-4">
         <div class="container mx-auto px-6 flex items-center justify-between">
             <!-- Brand Logo & Text -->
-            <a href="../index.html" class="flex items-center gap-1.5 md:gap-3 group">
+            <a href="../" class="flex items-center gap-1.5 md:gap-3 group">
                 <img src="assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health Logo"
                     class="h-8 md:h-12 w-auto object-contain filter brightness-0 invert" width="1060" height="913">
                 <span

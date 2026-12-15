@@ -73,7 +73,7 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Patient Testimonials", "item": "https://tranquilmindsmentalhealth.com/testimonials.php"}
+        {"@type": "ListItem", "position": 2, "name": "Patient Testimonials", "item": "https://tranquilmindsmentalhealth.com/testimonials"}
       ]
     }
   ]
@@ -172,10 +172,10 @@ $page_schema = '
                     Read &amp; Leave a Review on Google
                 </a>
                 <div class="flex flex-wrap justify-center gap-3 pt-2">
-                    <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Explore NeuroStar® TMS</a>
-                    <a href="depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression Treatment</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
-                    <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                    <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Explore NeuroStar® TMS</a>
+                    <a href="depression" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression Treatment</a>
+                    <a href="depression-assessment" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                    <a href="insurance" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
                 </div>
             </div>
         </div>

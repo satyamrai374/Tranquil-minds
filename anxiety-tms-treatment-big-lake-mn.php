@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Anxiety TMS Treatment for Big Lake MN",
-      "url": "https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn.php",
+      "url": "https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -60,19 +60,19 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Big Lake, MN",
-          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-big-lake-mn"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "Anxiety TMS Treatment",
-          "item": "https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/anxiety-tms-treatment-big-lake-mn"
         }
       ]
     },
@@ -158,11 +158,11 @@ $default_condition = 'Anxiety';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="locations.php" class="hover:text-primary transition-colors">Locations</a>
+            <a href="locations" class="hover:text-primary transition-colors">Locations</a>
             <span>/</span>
-            <a href="tms-therapy-big-lake-mn.php" class="hover:text-primary transition-colors">Big Lake, MN</a>
+            <a href="tms-therapy-big-lake-mn" class="hover:text-primary transition-colors">Big Lake, MN</a>
             <span>/</span>
             <span class="text-primary font-semibold">Anxiety TMS Treatment</span>
         </div>
@@ -181,7 +181,7 @@ $default_condition = 'Anxiety';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -204,7 +204,7 @@ $default_condition = 'Anxiety';
                         For many Big Lake residents, depression rarely exists alone—it is accompanied by a knot in the stomach, racing thoughts, chronic muscle tension, and sudden waves of panic. When doctors prescribe sedative medications like Xanax, Valium, or high-dose SNRIs, patients often trade severe anxiety for grogginess and dependency.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        <strong><a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar® TMS therapy is FDA-cleared for depression with comorbid anxiety symptoms</a>.</strong> By delivering rhythmic magnetic stimulation to underactive prefrontal cortex regulatory circuits, TMS helps the brain restore its natural braking system over the hyperactive amygdala. You gain calm, clear focus without sedation.
+                        <strong><a href="neurostar-tms" class="text-accent hover:underline">NeuroStar® TMS therapy is FDA-cleared for depression with comorbid anxiety symptoms</a>.</strong> By delivering rhythmic magnetic stimulation to underactive prefrontal cortex regulatory circuits, TMS helps the brain restore its natural braking system over the hyperactive amygdala. You gain calm, clear focus without sedation.
                     </p>
 
                     <div class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm mb-8">
@@ -218,8 +218,8 @@ $default_condition = 'Anxiety';
                     </div>
 
                     <div class="flex flex-wrap gap-4">
-                        <a href="contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Book Big Lake Anxiety Consultation</a>
-                        <a href="tms-therapy-big-lake-mn.php" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Big Lake Clinic Hub &rarr;</a>
+                        <a href="contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Book Big Lake Anxiety Consultation</a>
+                        <a href="tms-therapy-big-lake-mn" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Big Lake Clinic Hub &rarr;</a>
                     </div>
                 </div>
 
@@ -260,12 +260,12 @@ $default_condition = 'Anxiety';
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Psychiatric Assessment</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">Roxanne DoBrava, PMHNP-BC, performs careful evaluations to distinguish primary Generalized Anxiety Disorder from comorbid depressive disorders and medication-induced akathisia.</p>
-                    <a href="psychiatry/index.php" class="text-accent font-bold text-xs hover:underline">Psychiatric Evaluation Details &rarr;</a>
+                    <a href="psychiatry/" class="text-accent font-bold text-xs hover:underline">Psychiatric Evaluation Details &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Targeted Neurostimulation</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">Non-invasive pulses gently recalibrate the frontolimbic emotional network, giving you your internal composure back without addictive side effects.</p>
-                    <a href="what-is-tms-therapy.php" class="text-accent font-bold text-xs hover:underline">How TMS Works &rarr;</a>
+                    <a href="what-is-tms-therapy" class="text-accent font-bold text-xs hover:underline">How TMS Works &rarr;</a>
                 </div>
             </div>
 
@@ -274,10 +274,10 @@ $default_condition = 'Anxiety';
                 <span class="text-xs uppercase tracking-wider text-primary/60 font-bold block mb-2">Nearby Surrounding Communities</span>
                 <p class="text-xs text-gray-500 mb-3">Serving Sherburne and Wright county residents:</p>
                 <div class="flex flex-wrap justify-center gap-3 text-xs">
-                    <a href="tms-therapy-big-lake-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Big Lake Hub</a>
-                    <a href="tms-therapy-elk-river-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Elk River, MN</a>
-                    <a href="tms-therapy-becker-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Becker, MN</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
+                    <a href="tms-therapy-big-lake-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Big Lake Hub</a>
+                    <a href="tms-therapy-elk-river-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Elk River, MN</a>
+                    <a href="tms-therapy-becker-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Becker, MN</a>
+                    <a href="insurance-covered-tms-therapy" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
                 </div>
             </div>
         </div>
@@ -302,7 +302,7 @@ $default_condition = 'Anxiety';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Anxious depression occurs when severe depressive episodes are accompanied by persistent worry, physical restlessness, or panic. TMS strengthens the brain's prefrontal cortex, restoring top-down regulatory control over an overactive amygdala and quieting the fight-or-flight response. Read our <a href="anxiety.php" class="text-accent hover:underline">Anxiety Overview</a>.
+                            Anxious depression occurs when severe depressive episodes are accompanied by persistent worry, physical restlessness, or panic. TMS strengthens the brain's prefrontal cortex, restoring top-down regulatory control over an overactive amygdala and quieting the fight-or-flight response. Read our <a href="anxiety" class="text-accent hover:underline">Anxiety Overview</a>.
                         </div>
                     </div>
                 </div>
@@ -316,7 +316,7 @@ $default_condition = 'Anxiety';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. NeuroStar holds an explicit FDA clearance for Major Depressive Disorder with comorbid anxiety symptoms, offering clinically proven reduction in both depressive apathy and agonizing daily anxiety. Learn more on our <a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar TMS page</a>.
+                            Yes. NeuroStar holds an explicit FDA clearance for Major Depressive Disorder with comorbid anxiety symptoms, offering clinically proven reduction in both depressive apathy and agonizing daily anxiety. Learn more on our <a href="neurostar-tms" class="text-accent hover:underline">NeuroStar TMS page</a>.
                         </div>
                     </div>
                 </div>
@@ -344,7 +344,7 @@ $default_condition = 'Anxiety';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Many patients notice physical relaxation—such as reduced jaw tension, deeper sleep, and less chest tightness—by weeks 2 to 4 of their daily 19-minute NeuroStar sessions. Read more in <a href="what-is-tms-therapy.php" class="text-accent hover:underline">What Is TMS Therapy</a>.
+                            Many patients notice physical relaxation—such as reduced jaw tension, deeper sleep, and less chest tightness—by weeks 2 to 4 of their daily 19-minute NeuroStar sessions. Read more in <a href="what-is-tms-therapy" class="text-accent hover:underline">What Is TMS Therapy</a>.
                         </div>
                     </div>
                 </div>
@@ -358,7 +358,7 @@ $default_condition = 'Anxiety';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            The drive takes less than 5 minutes (about 3 miles) directly south across the MN-25 Mississippi River bridge. Because TMS involves no anesthesia or sedation, you can drive yourself back to Big Lake immediately. See our <a href="tms-therapy-big-lake-mn.php" class="text-accent hover:underline">Big Lake Location Guide</a>.
+                            The drive takes less than 5 minutes (about 3 miles) directly south across the MN-25 Mississippi River bridge. Because TMS involves no anesthesia or sedation, you can drive yourself back to Big Lake immediately. See our <a href="tms-therapy-big-lake-mn" class="text-accent hover:underline">Big Lake Location Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -372,7 +372,7 @@ $default_condition = 'Anxiety';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. Major Minnesota insurance carriers including Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Medicare cover TMS when anxiety occurs alongside treatment-resistant depression. See our full <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a>.
+                            Yes. Major Minnesota insurance carriers including Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Medicare cover TMS when anxiety occurs alongside treatment-resistant depression. See our full <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -386,7 +386,7 @@ $default_condition = 'Anxiety';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            You can request a free 15-minute consultation via our <a href="contact.php" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Roxanne DoBrava, PMHNP-BC, will review your clinical history and verify your insurance coverage.
+                            You can request a free 15-minute consultation via our <a href="contact" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Roxanne DoBrava, PMHNP-BC, will review your clinical history and verify your insurance coverage.
                         </div>
                     </div>
                 </div>
@@ -407,15 +407,15 @@ $default_condition = 'Anxiety';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="anxiety.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Anxiety Disorder Care</a>
-                    <a href="psychotherapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Evidence-Based Psychotherapy</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="anxiety" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Anxiety Disorder Care</a>
+                    <a href="psychotherapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Evidence-Based Psychotherapy</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

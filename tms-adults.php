@@ -8,7 +8,7 @@ $page_schema = '
     {
       "@type": "MedicalTherapy",
       "name": "NeuroStar® TMS Therapy for Adults",
-      "url": "https://tranquilmindsmentalhealth.com/tms-adults.php",
+      "url": "https://tranquilmindsmentalhealth.com/tms-adults",
       "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
       "indication": ["Major Depressive Disorder", "Anxious Depression", "Obsessive-Compulsive Disorder"],
       "provider": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
@@ -17,8 +17,8 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"},
-        {"@type": "ListItem", "position": 3, "name": "TMS for Adults", "item": "https://tranquilmindsmentalhealth.com/tms-adults.php"}
+        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms"},
+        {"@type": "ListItem", "position": 3, "name": "TMS for Adults", "item": "https://tranquilmindsmentalhealth.com/tms-adults"}
       ]
     },
     {
@@ -159,9 +159,9 @@ $hero_cta2_link   = '#how';
             <div class="grid sm:grid-cols-3 gap-6">
                 <?php
                 $treats = [
-                    ['t' => 'Depression (MDD)', 'd' => 'For adults with major depressive disorder — including treatment-resistant depression.', 'link' => 'depression.php', 'img' => 'assets/home/depression.png'],
-                    ['t' => 'Anxious Depression', 'd' => 'For adults whose depression comes with co-occurring anxiety.', 'link' => 'anxiety.php', 'img' => 'assets/home/anxiety.png'],
-                    ['t' => 'OCD', 'd' => 'FDA-cleared as a treatment for obsessive-compulsive disorder in adults.', 'link' => 'ocd.php', 'img' => 'assets/home/ocd.png'],
+                    ['t' => 'Depression (MDD)', 'd' => 'For adults with major depressive disorder — including treatment-resistant depression.', 'link' => 'depression', 'img' => 'assets/home/depression.png'],
+                    ['t' => 'Anxious Depression', 'd' => 'For adults whose depression comes with co-occurring anxiety.', 'link' => 'anxiety', 'img' => 'assets/home/anxiety.png'],
+                    ['t' => 'OCD', 'd' => 'FDA-cleared as a treatment for obsessive-compulsive disorder in adults.', 'link' => 'ocd', 'img' => 'assets/home/ocd.png'],
                 ];
                 foreach ($treats as $t): ?>
                 <a href="<?php echo $t['link']; ?>" class="group bg-white border border-primary/8 rounded-[1.5rem] overflow-hidden shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1 transition-all duration-300 flex flex-col">
@@ -221,7 +221,7 @@ $hero_cta2_link   = '#how';
                         </div>
                         <?php endforeach; ?>
                     </div>
-                    <a href="what-is-tms-therapy.php" class="inline-flex items-center gap-2 mt-8 text-accent font-bold text-base hover:text-primary transition-colors">
+                    <a href="what-is-tms-therapy" class="inline-flex items-center gap-2 mt-8 text-accent font-bold text-base hover:text-primary transition-colors">
                         Learn more about how TMS works
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </a>
@@ -300,11 +300,11 @@ $hero_cta2_link   = '#how';
                 <div class="mt-10 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-6 fade-in-section">
                     <div class="text-xs font-bold uppercase tracking-widest text-primary/60 mb-3">Related Adult TMS Resources</div>
                     <div class="flex flex-wrap gap-2.5">
-                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS</a>
-                        <a href="treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression</a>
-                        <a href="ocd.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">OCD Care</a>
-                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage</a>
-                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test</a>
+                        <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS</a>
+                        <a href="treatment-resistant-depression" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression</a>
+                        <a href="ocd" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">OCD Care</a>
+                        <a href="insurance-covered-tms-therapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage</a>
+                        <a href="depression-assessment" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>

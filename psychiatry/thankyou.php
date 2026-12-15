@@ -25,6 +25,13 @@ $page_description = "Thank you for requesting a psychiatric consultation at Tran
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
     </script>
+    <!-- Google Tag Manager (GTM-NHT29255) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NHT29255"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
 
     <!-- Clarity Code -->
     <script type="text/javascript">
@@ -40,6 +47,7 @@ $page_description = "Thank you for requesting a psychiatric consultation at Tran
     <title><?php echo $page_title; ?></title>
     <meta name="description" content="<?php echo $page_description; ?>">
     <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://tranquilmindsmentalhealth.com/psychiatry/thankyou">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../assets/logo/Tranquil-logo.png">
@@ -113,7 +121,7 @@ $page_description = "Thank you for requesting a psychiatric consultation at Tran
     <!-- Header -->
     <header class="w-full bg-primary py-4 border-b border-white/10 shadow-md">
         <div class="container mx-auto px-6 flex items-center justify-between">
-            <a href="index.php" class="flex items-center gap-2 sm:gap-3 group">
+            <a href="./" class="flex items-center gap-2 sm:gap-3 group">
                 <img src="../assets/logo/Tranquil-logo.png" alt="Tranquil Minds Logo" class="h-9 sm:h-11 w-auto filter brightness-0 invert" width="1060" height="913">
                 <span class="font-heading text-white font-bold text-lg sm:text-2xl tracking-tight leading-none group-hover:text-purple-200 transition-colors">Tranquil Minds</span>
             </a>
@@ -167,7 +175,7 @@ $page_description = "Thank you for requesting a psychiatric consultation at Tran
                     <svg class="w-4 h-4 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                     <span>Call Clinic Directly</span>
                 </a>
-                <a href="../index.php" class="inline-flex items-center justify-center px-6 py-3.5 bg-cream hover:bg-gray-100 text-primary font-bold rounded-full transition-all text-sm border border-primary/10">
+                <a href="../" class="inline-flex items-center justify-center px-6 py-3.5 bg-cream hover:bg-gray-100 text-primary font-bold rounded-full transition-all text-sm border border-primary/10">
                     Return to Home
                 </a>
             </div>

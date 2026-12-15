@@ -16,7 +16,7 @@ $cond = [
         'heading'    => 'Bipolar Disorder Treatment in Monticello, MN',
         'paras'      => [
             'Bipolar disorder involves significant shifts in mood, energy, and activity — from emotional highs (mania or hypomania) to deep lows. These shifts are biological, and they’re far more than ordinary mood changes.',
-            'With careful, consistent psychiatric care, stability is absolutely achievable. The right plan can smooth the extremes and help you build a steady, fulfilling life through <a href="medication-management.php" class="text-accent hover:underline font-medium">medication management</a> and ongoing <a href="psychotherapy.php" class="text-accent hover:underline font-medium">psychotherapy</a> support.',
+            'With careful, consistent psychiatric care, stability is absolutely achievable. The right plan can smooth the extremes and help you build a steady, fulfilling life through <a href="medication-management" class="text-accent hover:underline font-medium">medication management</a> and ongoing <a href="psychotherapy" class="text-accent hover:underline font-medium">psychotherapy</a> support.',
         ],
         'points'     => [
             'A medical condition rooted in brain chemistry',

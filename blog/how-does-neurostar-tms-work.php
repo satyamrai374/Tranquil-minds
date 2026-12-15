@@ -7,7 +7,7 @@ $page_description = "Discover how NeuroStar TMS works to treat depression with t
 $hero_title       = 'How Does NeuroStar TMS Work?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Benefits &amp; Treatment Explained.</span>';
 $hero_subtitle    = 'A clinical guide to how NeuroStar® TMS uses targeted magnetic pulses to stimulate underactive brain pathways to relieve depression without medication, systemic side effects, or downtime.';
 $hero_badge       = 'October 19, 2026 · 9 min read · TMS Therapy';
-$hero_byline      = 'Written and medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 19, 2026';
+$hero_byline      = 'Written and medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 19, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Explore How It Works';
@@ -48,7 +48,7 @@ $hero_cta2_link   = '#content';
                         When first-line antidepressant medications cause difficult side effects—or fail to provide relief—patients are often left searching for answers. If you are exploring non-drug treatments for depression, understanding <strong>how does NeuroStar TMS work</strong> can empower you to make informed decisions about your mental healthcare.
                     </p>
                     <p>
-                        At <a href="../about.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, Minnesota, we provide <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar® Advanced Therapy</a>. As an FDA-cleared psychiatric medical technology, NeuroStar TMS treats <a href="../depression.php" class="text-accent underline hover:text-accent-light">Major Depressive Disorder</a>, anxious depression, adolescent depression, and <a href="../ocd.php" class="text-accent underline hover:text-accent-light">OCD</a> directly at the neurological source.
+                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, Minnesota, we provide <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® Advanced Therapy</a>. As an FDA-cleared psychiatric medical technology, NeuroStar TMS treats <a href="../depression" class="text-accent underline hover:text-accent-light">Major Depressive Disorder</a>, anxious depression, adolescent depression, and <a href="../ocd" class="text-accent underline hover:text-accent-light">OCD</a> directly at the neurological source.
                     </p>
                     <p>
                         In this guide, we break down the physics and biology of magnetic stimulation, provide a clear walkthrough of a treatment session, contrast TMS with oral antidepressants, and review what to expect during care.
@@ -86,7 +86,7 @@ $hero_cta2_link   = '#content';
                         <li><strong>Inhibiting negative rumination:</strong> Dampening intrusive feelings of guilt or hopelessness.</li>
                     </ul>
                     <p>
-                        When the left DLPFC becomes underactive, communication with deeper emotional centers—such as the amygdala and hippocampus—slows down. Rather than flooding the entire body with synthetic drugs, NeuroStar TMS directly stimulates this dormant region using focused magnetic energy. Learn more on our <a href="../what-is-tms-therapy.php" class="text-accent underline hover:text-accent-light">What Is TMS Therapy page</a>.
+                        When the left DLPFC becomes underactive, communication with deeper emotional centers—such as the amygdala and hippocampus—slows down. Rather than flooding the entire body with synthetic drugs, NeuroStar TMS directly stimulates this dormant region using focused magnetic energy. Learn more on our <a href="../what-is-tms-therapy" class="text-accent underline hover:text-accent-light">What Is TMS Therapy page</a>.
                     </p>
 
                     <!-- Section 2: The Science of Magnetic Pulses -->
@@ -123,7 +123,7 @@ $hero_cta2_link   = '#content';
                     </div>
 
                     <p>
-                        By activating these neurons, TMS prompts the brain to produce and circulate its own neurochemicals naturally. Read our in-depth safety review: <a href="is-neurostar-tms-therapy-safe.php" class="text-accent underline hover:text-accent-light">Is NeuroStar TMS Therapy Safe?</a>.
+                        By activating these neurons, TMS prompts the brain to produce and circulate its own neurochemicals naturally. Read our in-depth safety review: <a href="is-neurostar-tms-therapy-safe" class="text-accent underline hover:text-accent-light">Is NeuroStar TMS Therapy Safe?</a>.
                     </p>
 
                     <!-- Section 3: Neuroplasticity -->
@@ -158,7 +158,7 @@ $hero_cta2_link   = '#content';
                                 Our psychiatric team at Tranquil Minds in Monticello, MN will assess your symptoms, verify insurance coverage, and map out your personalized path forward.
                             </p>
                             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                                <a href="../contact.php" class="px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_30px_rgba(140,120,190,0.5)] transition-all duration-300">
+                                <a href="../contact" class="px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_30px_rgba(140,120,190,0.5)] transition-all duration-300">
                                     Book Free Consultation
                                 </a>
                                 <a href="tel:+16124298280" class="px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2">
@@ -310,7 +310,7 @@ $hero_cta2_link   = '#content';
                     </div>
 
                     <p>
-                        For patients managing <a href="../treatment-resistant-depression.php" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, avoiding systemic side effects while receiving proven brain-directed care is a decisive benefit. Review our guide: <a href="tms-therapy-side-effects.php" class="text-accent underline hover:text-accent-light">Common Side Effects of TMS Therapy</a>.
+                        For patients managing <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, avoiding systemic side effects while receiving proven brain-directed care is a decisive benefit. Review our guide: <a href="tms-therapy-side-effects" class="text-accent underline hover:text-accent-light">Common Side Effects of TMS Therapy</a>.
                     </p>
 
                     <!-- Section 7: Proven Clinical Benefits -->
@@ -347,10 +347,10 @@ $hero_cta2_link   = '#content';
                         NeuroStar TMS is FDA-cleared for multiple psychiatric applications:
                     </p>
                     <ul class="list-disc pl-6 mb-6 space-y-2">
-                        <li><strong>Adult Major Depression:</strong> Adults who have not found adequate relief from prior antidepressant trials. Read our <a href="../tms-adults.php" class="text-accent underline hover:text-accent-light">TMS for Adults page</a>.</li>
-                        <li><strong>Adolescent Depression (Ages 15–21):</strong> In 2024, the FDA cleared NeuroStar as the first and only TMS therapy for adolescent depression. Learn more on our <a href="../tms-adolescents.php" class="text-accent underline hover:text-accent-light">TMS for Adolescents page</a> and <a href="../adolescent-mental-health.php" class="text-accent underline hover:text-accent-light">Adolescent Mental Health Services</a>.</li>
+                        <li><strong>Adult Major Depression:</strong> Adults who have not found adequate relief from prior antidepressant trials. Read our <a href="../tms-adults" class="text-accent underline hover:text-accent-light">TMS for Adults page</a>.</li>
+                        <li><strong>Adolescent Depression (Ages 15–21):</strong> In 2024, the FDA cleared NeuroStar as the first and only TMS therapy for adolescent depression. Learn more on our <a href="../tms-adolescents" class="text-accent underline hover:text-accent-light">TMS for Adolescents page</a> and <a href="../adolescent-mental-health" class="text-accent underline hover:text-accent-light">Adolescent Mental Health Services</a>.</li>
                         <li><strong>Anxious Depression:</strong> Adults suffering from depression co-occurring with persistent anxiety.</li>
-                        <li><strong>Obsessive-Compulsive Disorder (OCD):</strong> Adjunctive treatment for refractory OCD symptoms. Read our detailed analysis: <a href="is-ocd-a-disability.php" class="text-accent underline hover:text-accent-light">Is OCD a Disability?</a>.</li>
+                        <li><strong>Obsessive-Compulsive Disorder (OCD):</strong> Adjunctive treatment for refractory OCD symptoms. Read our detailed analysis: <a href="is-ocd-a-disability" class="text-accent underline hover:text-accent-light">Is OCD a Disability?</a>.</li>
                     </ul>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Safety Contraindications</h3>
@@ -361,13 +361,13 @@ $hero_cta2_link   = '#content';
                     <!-- Section 9: Care & Clinical Support (No clinic name/location directly in heading) -->
                     <h2 id="care-and-support" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Comprehensive Psychiatric Care &amp; Clinical Support</h2>
                     <p>
-                        At <a href="../about.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>, our team brings doctor-led, compassionate mental health care to patients across Wright County and central Minnesota—including Monticello, Buffalo, Big Lake, Becker, St. Cloud, Albertville, and Otsego.
+                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>, our team brings doctor-led, compassionate mental health care to patients across Wright County and central Minnesota—including Monticello, Buffalo, Big Lake, Becker, St. Cloud, Albertville, and Otsego.
                     </p>
                     <p>
-                        In addition to NeuroStar TMS, our clinic provides <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a>, <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">psychotherapy</a>, and objective <a href="../creyos.php" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> to measure mental clarity throughout recovery.
+                        In addition to NeuroStar TMS, our clinic provides <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a>, <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy</a>, and objective <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> to measure mental clarity throughout recovery.
                     </p>
                     <p>
-                        Most major health plans in Minnesota—including Blue Cross Blue Shield, HealthPartners, UCare, Medica, Optum, and Medicare—cover NeuroStar TMS. Check our insurance guides: <a href="tms-cost-insurance.php" class="text-accent underline hover:text-accent-light">How Much Does TMS Cost With Insurance?</a> and <a href="is-tms-therapy-covered-by-medicare.php" class="text-accent underline hover:text-accent-light">Is TMS Covered by Medicare?</a>.
+                        Most major health plans in Minnesota—including Blue Cross Blue Shield, HealthPartners, UCare, Medica, Optum, and Medicare—cover NeuroStar TMS. Check our insurance guides: <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">How Much Does TMS Cost With Insurance?</a> and <a href="is-tms-therapy-covered-by-medicare" class="text-accent underline hover:text-accent-light">Is TMS Covered by Medicare?</a>.
                     </p>
 
 
@@ -527,11 +527,11 @@ $hero_cta2_link   = '#content';
             <div class="max-w-7xl mx-auto mt-8 bg-white border border-primary/10 rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
                 <span class="text-xs font-bold uppercase tracking-widest text-primary/60">Related Guides &amp; Care:</span>
                 <div class="flex flex-wrap gap-2.5 text-xs font-bold">
-                    <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
-                    <a href="is-neurostar-tms-therapy-safe.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Safety Profile</a>
-                    <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
-                    <a href="tms-cost-insurance.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
-                    <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
+                    <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
+                    <a href="is-neurostar-tms-therapy-safe" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Safety Profile</a>
+                    <a href="tms-therapy-side-effects" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                    <a href="tms-cost-insurance" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
+                    <a href="../depression-assessment" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
                 </div>
             </div>
         </div>
@@ -545,18 +545,18 @@ $hero_cta2_link   = '#content';
       "@type": ["BlogPosting", "Article"],
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work"
       },
       "headline": "How Does NeuroStar TMS Work? Benefits & Treatment Explained",
       "description": "Discover how NeuroStar TMS works to treat depression with targeted magnetic pulses—no medication, sedation, or downtime. Care at Tranquil Minds in Monticello.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/how-does-neurostar-tms-work.png",
       "datePublished": "2026-10-19",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-10-19",
       "author": {
         "@type": "Person",
         "name": "Roxanne DoBrava, APRN-CNP, PMHNP-BC",
-        "url": "https://tranquilmindsmentalhealth.com/about.php",
+        "url": "https://tranquilmindsmentalhealth.com/about",
         "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
         "worksFor": {
           "@type": "MedicalOrganization",
@@ -703,7 +703,7 @@ $hero_cta2_link   = '#content';
           "@type": "ListItem",
           "position": 3,
           "name": "How Does NeuroStar TMS Work? Benefits & Treatment Explained",
-          "item": "https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work.php"
+          "item": "https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work"
         }
       ]
     }

@@ -5,9 +5,9 @@ $page_description = "Learn about NeuroStar® TMS safety, side effects, risks, an
 $hero_title       = 'Is NeuroStar® TMS Therapy Safe? What to Know';
 $hero_subtitle    = 'An evidence-based guide to NeuroStar TMS safety, FDA clearances, non-systemic benefits, side effects, and patient care in Monticello, MN.';
 $hero_badge       = 'September 25, 2026 · 9 min read · TMS Therapy';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
-$hero_cta1_link   = '../contact.php';
+$hero_cta1_link   = '../contact';
 $hero_cta2_text   = 'Read Safety Guide';
 $hero_cta2_link   = '#content';
 ?>
@@ -46,10 +46,10 @@ $hero_cta2_link   = '#content';
                         When evaluating any medical treatment for depression, anxiety, or OCD—especially after medications have failed to deliver relief—it is entirely natural to ask: <strong>"Is NeuroStar TMS therapy safe?"</strong> Understanding the safety profile, potential side effects, long-term tolerability, and FDA clearance of Transcranial Magnetic Stimulation is vital for making an informed decision about your mental healthcare.
                     </p>
                     <p>
-                        Major Depressive Disorder (MDD) affects millions of adults and adolescents across the United States. For many individuals in Monticello, MN and surrounding central Minnesota communities, traditional oral antidepressants either prove ineffective or produce intolerable adverse effects. <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar Advanced Therapy</a> offers an FDA-cleared, non-pharmacological medical alternative that targets depression directly at its neurological source.
+                        Major Depressive Disorder (MDD) affects millions of adults and adolescents across the United States. For many individuals in Monticello, MN and surrounding central Minnesota communities, traditional oral antidepressants either prove ineffective or produce intolerable adverse effects. <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar Advanced Therapy</a> offers an FDA-cleared, non-pharmacological medical alternative that targets depression directly at its neurological source.
                     </p>
                     <p>
-                        In this detailed, clinical guide, we explore the comprehensive safety record of NeuroStar TMS therapy, review its FDA clearance timeline, compare its safety profile against traditional depression medications, address rare risks and misconceptions, and detail what patients can expect at <a href="../contact.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>.
+                        In this detailed, clinical guide, we explore the comprehensive safety record of NeuroStar TMS therapy, review its FDA clearance timeline, compare its safety profile against traditional depression medications, address rare risks and misconceptions, and detail what patients can expect at <a href="../contact" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>.
                     </p>
 
                     <!-- Navigation / Table of Contents Box -->
@@ -77,7 +77,7 @@ $hero_cta2_link   = '#content';
                         NeuroStar TMS utilizes focused, pulsed magnetic fields—similar in type and strength to those produced by an Magnetic Resonance Imaging (<a href="https://en.wikipedia.org/wiki/Magnetic_resonance_imaging" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">MRI machine</a>)—to stimulate specific nerve cells in the brain. Specifically, the magnetic treatment coil is precisely positioned over the left dorsolateral prefrontal cortex (DLPFC), an area known to be underactive in individuals suffering from depression.
                     </p>
                     <p>
-                        Learn more about the specific biological mechanisms on our dedicated <a href="how-does-neurostar-tms-work.php" class="text-accent underline hover:text-accent-light">How Does NeuroStar TMS Work? guide</a> and review our <a href="../what-is-tms-therapy.php" class="text-accent underline hover:text-accent-light">What Is TMS Therapy page</a>.
+                        Learn more about the specific biological mechanisms on our dedicated <a href="how-does-neurostar-tms-work" class="text-accent underline hover:text-accent-light">How Does NeuroStar TMS Work? guide</a> and review our <a href="../what-is-tms-therapy" class="text-accent underline hover:text-accent-light">What Is TMS Therapy page</a>.
                     </p>
 
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8 not-prose">
@@ -126,13 +126,13 @@ $hero_cta2_link   = '#content';
                         <p class="text-white/90 mb-6 text-lg max-w-2xl mx-auto">
                             Our psychiatric medical team in Monticello, MN conducts comprehensive safety screenings to ensure TMS is 100% appropriate and safe for your unique health profile.
                         </p>
-                        <a href="../contact.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Book Your Free Safety Consultation</a>
+                        <a href="../contact" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Book Your Free Safety Consultation</a>
                     </div>
 
                     <!-- Section 3: TMS vs Meds -->
                     <h2 id="tms-vs-meds" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">NeuroStar TMS Safety Profile vs. Antidepressants</h2>
                     <p>
-                        For patients managing <a href="../treatment-resistant-depression.php" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, the side effects of chronic pharmaceutical use are often just as debilitating as the depression itself. Standard Selective Serotonin Reuptake Inhibitors (SSRIs), Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs), and tricyclic antidepressants frequently carry systemic side effects because they circulate globally throughout the central nervous system and major organs.
+                        For patients managing <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, the side effects of chronic pharmaceutical use are often just as debilitating as the depression itself. Standard Selective Serotonin Reuptake Inhibitors (SSRIs), Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs), and tricyclic antidepressants frequently carry systemic side effects because they circulate globally throughout the central nervous system and major organs.
                     </p>
 
                     <div class="overflow-x-auto my-8 not-prose">
@@ -196,7 +196,7 @@ $hero_cta2_link   = '#content';
                     </p>
 
                     <p>
-                        For an expanded breakdown of side effect management protocols, read our detailed guide on <a href="tms-therapy-side-effects.php" class="text-accent underline hover:text-accent-light">Common Side Effects of TMS Therapy</a>.
+                        For an expanded breakdown of side effect management protocols, read our detailed guide on <a href="tms-therapy-side-effects" class="text-accent underline hover:text-accent-light">Common Side Effects of TMS Therapy</a>.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">1. Scalp Discomfort or Mild Pain During Session</h3>
@@ -236,8 +236,8 @@ $hero_cta2_link   = '#content';
                             NeuroStar TMS offers a proven, insurance-covered path to lasting recovery without systemic drugs. Learn how affordable your treatment can be.
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                            <a href="tms-cost-insurance.php" class="inline-block px-8 py-3.5 bg-white text-primary rounded-full font-bold hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300">Check TMS Insurance Coverage</a>
-                            <a href="is-tms-therapy-covered-by-medicare.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300">Medicare TMS Guide</a>
+                            <a href="tms-cost-insurance" class="inline-block px-8 py-3.5 bg-white text-primary rounded-full font-bold hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300">Check TMS Insurance Coverage</a>
+                            <a href="is-tms-therapy-covered-by-medicare" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300">Medicare TMS Guide</a>
                         </div>
                     </div>
 
@@ -340,13 +340,13 @@ $hero_cta2_link   = '#content';
                         This approval represents a monumental breakthrough for teenage mental health safety. Traditional antidepressant medications carry FDA "black box warnings" regarding increased risks of suicidal thoughts in teenagers and young adults. In contrast, NeuroStar TMS provides teenagers with a safe, non-drug alternative that does not alter body metabolism, cause weight gain, or interfere with school performance.
                     </p>
                     <p>
-                        Explore our dedicated specialized care pages: <a href="../tms-adolescents.php" class="text-accent underline hover:text-accent-light">TMS for Adolescents</a> and <a href="../adolescent-mental-health.php" class="text-accent underline hover:text-accent-light">Adolescent Mental Health Services</a>.
+                        Explore our dedicated specialized care pages: <a href="../tms-adolescents" class="text-accent underline hover:text-accent-light">TMS for Adolescents</a> and <a href="../adolescent-mental-health" class="text-accent underline hover:text-accent-light">Adolescent Mental Health Services</a>.
                     </p>
 
                     <!-- Section 8: Local Clinic Standards -->
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Safety Protocols &amp; Care at Tranquil Minds Mental Health</h2>
                     <p>
-                        At <a href="../about.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, MN, patient safety, comfort, and clinical excellence guide every step of our care.
+                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, MN, patient safety, comfort, and clinical excellence guide every step of our care.
                     </p>
                     <p>
                         Our practice serves individuals and families throughout Wright County and the surrounding central Minnesota region—including Buffalo, Big Lake, Becker, St. Cloud, Rogers, and the northwest Twin Cities metro area.
@@ -367,7 +367,7 @@ $hero_cta2_link   = '#content';
                         With over 15 years of FDA clearances, 6.1+ million sessions completed nationwide, zero systemic side effects, and zero memory loss, NeuroStar TMS allows you to reclaim your quality of life without disrupting your daily routine. You can drive to your session, relax while receiving targeted brain stimulation, and immediately return to your normal daily activities.
                     </p>
                     <p>
-                        If you or a loved one in Monticello, MN or central Minnesota are ready to explore drug-free relief from depression, the team at <a href="../contact.php" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> is here to support you with compassionate, expert, and doctor-led care.
+                        If you or a loved one in Monticello, MN or central Minnesota are ready to explore drug-free relief from depression, the team at <a href="../contact" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> is here to support you with compassionate, expert, and doctor-led care.
                     </p>
 
                     <!-- FAQS SECTION -->
@@ -394,7 +394,7 @@ $hero_cta2_link   = '#content';
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">No. NeuroStar TMS does not cause brain damage, structural changes, or memory loss. In fact, clinical trials demonstrate that as depression symptoms improve during TMS, cognitive clarity, concentration, and executive function frequently show measurable improvement. We also utilize <a href="../creyos.php" class="text-accent underline">Creyos cognitive testing</a> to track cognitive improvements objectiveley.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">No. NeuroStar TMS does not cause brain damage, structural changes, or memory loss. In fact, clinical trials demonstrate that as depression symptoms improve during TMS, cognitive clarity, concentration, and executive function frequently show measurable improvement. We also utilize <a href="../creyos" class="text-accent underline">Creyos cognitive testing</a> to track cognitive improvements objectiveley.</p>
                             </div>
                         </details>
                         <!-- FAQ 3 -->
@@ -495,11 +495,11 @@ $hero_cta2_link   = '#content';
             <div class="max-w-7xl mx-auto mt-8 bg-white border border-primary/10 rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
                 <span class="text-xs font-bold uppercase tracking-widest text-primary/60">Related Guides &amp; Care:</span>
                 <div class="flex flex-wrap gap-2.5 text-xs font-bold">
-                    <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
-                    <a href="how-does-neurostar-tms-work.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">How NeuroStar Works</a>
-                    <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
-                    <a href="../tms-adolescents.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS for Teens (15+)</a>
-                    <a href="../insurance.php" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                    <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
+                    <a href="how-does-neurostar-tms-work" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">How NeuroStar Works</a>
+                    <a href="tms-therapy-side-effects" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                    <a href="../tms-adolescents" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS for Teens (15+)</a>
+                    <a href="../insurance" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
                 </div>
             </div>
         </div>
@@ -513,13 +513,13 @@ $hero_cta2_link   = '#content';
       "@type": ["BlogPosting", "Article"],
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/is-neurostar-tms-therapy-safe.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/is-neurostar-tms-therapy-safe"
       },
       "headline": "Is NeuroStar® TMS Therapy Safe? What to Know",
       "description": "Learn about NeuroStar® TMS safety, side effects, risks, and FDA clearance at Tranquil Minds Mental Health in Monticello, MN.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/is-neurostar-tms-therapy-safe.png",
       "datePublished": "2026-09-25",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-09-29",
       "author": {
         "@type": "Organization",
@@ -648,7 +648,7 @@ $hero_cta2_link   = '#content';
           "@type": "ListItem",
           "position": 3,
           "name": "Is NeuroStar® TMS Therapy Safe? What to Know",
-          "item": "https://tranquilmindsmentalhealth.com/blog/is-neurostar-tms-therapy-safe.php"
+          "item": "https://tranquilmindsmentalhealth.com/blog/is-neurostar-tms-therapy-safe"
         }
       ]
     }

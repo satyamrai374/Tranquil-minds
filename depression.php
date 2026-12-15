@@ -9,17 +9,17 @@ $page_schema = '
       "@type": "MedicalCondition",
       "name": "Major Depressive Disorder (Depression)",
       "possibleTreatment": [
-        {"@type": "MedicalTherapy", "name": "Transcranial Magnetic Stimulation (TMS)", "url": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"},
-        {"@type": "MedicalTherapy", "name": "Medication Management", "url": "https://tranquilmindsmentalhealth.com/medication-management.php"},
-        {"@type": "MedicalTherapy", "name": "Psychotherapy", "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php"}
+        {"@type": "MedicalTherapy", "name": "Transcranial Magnetic Stimulation (TMS)", "url": "https://tranquilmindsmentalhealth.com/neurostar-tms"},
+        {"@type": "MedicalTherapy", "name": "Medication Management", "url": "https://tranquilmindsmentalhealth.com/medication-management"},
+        {"@type": "MedicalTherapy", "name": "Psychotherapy", "url": "https://tranquilmindsmentalhealth.com/psychotherapy"}
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Conditions We Treat", "item": "https://tranquilmindsmentalhealth.com/conditions.php"},
-        {"@type": "ListItem", "position": 3, "name": "Depression Treatment", "item": "https://tranquilmindsmentalhealth.com/depression.php"}
+        {"@type": "ListItem", "position": 2, "name": "Conditions We Treat", "item": "https://tranquilmindsmentalhealth.com/conditions"},
+        {"@type": "ListItem", "position": 3, "name": "Depression Treatment", "item": "https://tranquilmindsmentalhealth.com/depression"}
       ]
     },
     {
@@ -71,7 +71,7 @@ $hero_cta2_link = '#treatments';
                         Depression is one of the most common — and most treatable — mental health conditions. It physically changes how the brain regulates mood, energy, and motivation, which is why simply "trying harder" is never the answer.
                     </p>
                     <p class="text-gray-600 text-lg leading-relaxed mb-8">
-                        If low mood, exhaustion, or a loss of interest in the things you once loved have lingered for weeks, it may be more than a rough patch. If you are looking for depression treatment near me, or exploring options like <a href="neurostar-tms.php" class="text-accent hover:underline font-medium">TMS for depression in Monticello, MN</a>, the right care can help — and recovery is absolutely possible.
+                        If low mood, exhaustion, or a loss of interest in the things you once loved have lingered for weeks, it may be more than a rough patch. If you are looking for depression treatment near me, or exploring options like <a href="neurostar-tms" class="text-accent hover:underline font-medium">TMS for depression in Monticello, MN</a>, the right care can help — and recovery is absolutely possible.
                     </p>
 
                     <!-- Key points -->
@@ -99,7 +99,7 @@ $hero_cta2_link = '#treatments';
                             Take our 2-minute PHQ-9 check or book a free consult
                         </div>
                         <div class="flex flex-wrap gap-2">
-                            <a href="depression-assessment.php" class="px-4 py-2 bg-primary/8 text-primary rounded-full font-bold text-xs hover:bg-primary hover:text-white transition-colors">2-Min PHQ-9 Test</a>
+                            <a href="depression-assessment" class="px-4 py-2 bg-primary/8 text-primary rounded-full font-bold text-xs hover:bg-primary hover:text-white transition-colors">2-Min PHQ-9 Test</a>
                             <a href="#contact" data-condition="Depression" class="condition-card px-4 py-2 bg-accent text-white rounded-full font-bold text-xs hover:bg-accent-light transition-colors">Book Free Consult &rarr;</a>
                         </div>
                     </div>
@@ -235,7 +235,7 @@ $hero_cta2_link = '#treatments';
                             Book with Roxanne
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                         </a>
-                        <a href="about.php" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
+                        <a href="about" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
                             Meet the Full Team
                         </a>
                     </div>
@@ -312,21 +312,21 @@ $hero_cta2_link = '#treatments';
                         'd' => 'A non-invasive, drug-free therapy that uses gentle magnetic pulses to reactivate the brain circuits involved in mood. FDA-cleared and especially effective for treatment-resistant depression.',
                         'tag' => 'Drug-Free · FDA-Cleared',
                         'icon' => 'M13 10V3L4 14h7v7l9-11h-7z',
-                        'link' => 'neurostar-tms.php',
+                        'link' => 'neurostar-tms',
                     ],
                     [
                         't' => 'Medication Management',
                         'd' => 'Precise, closely monitored prescribing tailored to your biology, history, and goals — thoughtful care, never guesswork.',
                         'tag' => 'Personalized Psychiatry',
                         'icon' => 'M19 7a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h14zm-9 4h4',
-                        'link' => 'medication-management.php',
+                        'link' => 'medication-management',
                     ],
                     [
                         't' => 'Psychotherapy',
                         'd' => 'Compassionate, evidence-based talk therapy in a safe, judgment-free space that helps you heal the whole person — not just the diagnosis.',
                         'tag' => 'Whole-Person Care',
                         'icon' => 'M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z',
-                        'link' => 'psychotherapy.php',
+                        'link' => 'psychotherapy',
                     ],
                 ];
                 foreach ($treatments as $tr): ?>
@@ -379,13 +379,13 @@ $hero_cta2_link = '#treatments';
                         </div>
                         <?php endforeach; ?>
                     </div>
-                    <a href="creyos.php" class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-full font-bold hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300">
+                    <a href="creyos" class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-full font-bold hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300">
                         Learn About Creyos Testing
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </a>
                 </div>
                 <!-- RIGHT: Image -->
-                <a href="creyos.php" class="fade-in-section block rounded-[2rem] overflow-hidden shadow-[0_30px_70px_-24px_rgba(42,22,63,0.35)] border border-primary/8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group">
+                <a href="creyos" class="fade-in-section block rounded-[2rem] overflow-hidden shadow-[0_30px_70px_-24px_rgba(42,22,63,0.35)] border border-primary/8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group">
                     <img src="landing/assets/creyos/Banner%204%20-%20v1.png" alt="Creyos cognitive assessment platform" class="w-full h-auto block group-hover:scale-[1.02] transition-transform duration-500" width="1200" height="1000" loading="lazy">
                 </a>
             </div>
@@ -480,13 +480,13 @@ $hero_cta2_link = '#treatments';
                 <div class="mt-12 bg-white border border-primary/10 rounded-3xl p-7 fade-in-section">
                     <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Depression Care &amp; Guides</h3>
                     <div class="flex flex-wrap gap-2.5 mt-3">
-                        <a href="treatment-resistant-depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression</a>
-                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
-                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
-                        <a href="postpartum-depression.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Postpartum Depression</a>
-                        <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How NeuroStar TMS Works</a>
-                        <a href="blog/is-tms-therapy-covered-by-medicare.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare Coverage Guide</a>
-                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                        <a href="treatment-resistant-depression" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Treatment-Resistant Depression</a>
+                        <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                        <a href="depression-assessment" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                        <a href="postpartum-depression" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Postpartum Depression</a>
+                        <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How NeuroStar TMS Works</a>
+                        <a href="blog/is-tms-therapy-covered-by-medicare" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare Coverage Guide</a>
+                        <a href="insurance" class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
                     </div>
                 </div>
             </div>

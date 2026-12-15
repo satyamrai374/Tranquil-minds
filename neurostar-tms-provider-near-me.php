@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Certified NeuroStar TMS Provider",
-      "url": "https://tranquilmindsmentalhealth.com/neurostar-tms-provider-near-me.php",
+      "url": "https://tranquilmindsmentalhealth.com/neurostar-tms-provider-near-me",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -52,13 +52,13 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "NeuroStar TMS",
-          "item": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"
+          "item": "https://tranquilmindsmentalhealth.com/neurostar-tms"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "NeuroStar Provider Near Me",
-          "item": "https://tranquilmindsmentalhealth.com/neurostar-tms-provider-near-me.php"
+          "item": "https://tranquilmindsmentalhealth.com/neurostar-tms-provider-near-me"
         }
       ]
     },
@@ -144,9 +144,9 @@ $default_condition = 'Depression';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="neurostar-tms.php" class="hover:text-primary transition-colors">NeuroStar TMS</a>
+            <a href="neurostar-tms" class="hover:text-primary transition-colors">NeuroStar TMS</a>
             <span>/</span>
             <span class="text-primary font-semibold">NeuroStar Provider Near Me</span>
         </div>
@@ -165,7 +165,7 @@ $default_condition = 'Depression';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -185,10 +185,10 @@ $default_condition = 'Depression';
                         Why Discerning Patients Seek Out a NeuroStar® Certified Provider
                     </h2>
                     <p class="text-gray-600 text-lg leading-relaxed mb-6 font-light">
-                        Not all magnetic stimulation machines are created equal. NeuroStar® is the pioneering system backed by the largest clinical evidence base in the world, with over 8.5 million treatments delivered to more than 230,000 patients. Learn more about <a href="what-is-tms-therapy.php" class="text-accent font-semibold hover:underline">how TMS works</a>.
+                        Not all magnetic stimulation machines are created equal. NeuroStar® is the pioneering system backed by the largest clinical evidence base in the world, with over 8.5 million treatments delivered to more than 230,000 patients. Learn more about <a href="what-is-tms-therapy" class="text-accent font-semibold hover:underline">how TMS works</a>.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        At Tranquil Minds in Monticello, MN, our team is certified specifically in NeuroStar Advanced Therapy protocols. Using patented <strong>Contact Sensing technology</strong>, our device actively measures contact with the patient's scalp in real-time, giving you total peace of mind that every pulse reaches the precise millimeter of brain tissue required for lasting remission. We serve patients across our <a href="locations.php" class="text-accent font-semibold hover:underline">Central MN service areas</a>.
+                        At Tranquil Minds in Monticello, MN, our team is certified specifically in NeuroStar Advanced Therapy protocols. Using patented <strong>Contact Sensing technology</strong>, our device actively measures contact with the patient's scalp in real-time, giving you total peace of mind that every pulse reaches the precise millimeter of brain tissue required for lasting remission. We serve patients across our <a href="locations" class="text-accent font-semibold hover:underline">Central MN service areas</a>.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-4 mb-8">
@@ -204,7 +204,7 @@ $default_condition = 'Depression';
                                 <span class="w-5 h-5 rounded-full bg-accent/20 text-accent flex items-center justify-center text-xs">✓</span>
                                 Adolescent Clearance (15+)
                             </div>
-                            <p class="text-gray-500 text-xs">The only TMS therapy FDA-cleared as a first-line alternative for teenagers. Read about <a href="tms-adolescents.php" class="text-accent hover:underline">adolescent TMS</a>.</p>
+                            <p class="text-gray-500 text-xs">The only TMS therapy FDA-cleared as a first-line alternative for teenagers. Read about <a href="tms-adolescents" class="text-accent hover:underline">adolescent TMS</a>.</p>
                         </div>
                     </div>
 
@@ -238,22 +238,22 @@ $default_condition = 'Depression';
                 <div class="bg-[#FAFAFF] p-6 rounded-3xl border border-primary/10">
                     <div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">FDA-Cleared</div>
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Major Depressive Disorder (Adults)</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">For adults who have failed to achieve satisfactory improvement from prior medication. Read our <a href="depression.php" class="text-accent hover:underline">Depression care guide</a>.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed">For adults who have failed to achieve satisfactory improvement from prior medication. Read our <a href="depression" class="text-accent hover:underline">Depression care guide</a>.</p>
                 </div>
                 <div class="bg-[#FAFAFF] p-6 rounded-3xl border border-primary/10">
                     <div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">FDA-Cleared</div>
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Adolescents Ages 15 to 21</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">The only TMS therapy cleared for teenagers with depression, providing a safe option. Read our <a href="adolescent-mental-health.php" class="text-accent hover:underline">Adolescent mental health guide</a>.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed">The only TMS therapy cleared for teenagers with depression, providing a safe option. Read our <a href="adolescent-mental-health" class="text-accent hover:underline">Adolescent mental health guide</a>.</p>
                 </div>
                 <div class="bg-[#FAFAFF] p-6 rounded-3xl border border-primary/10">
                     <div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">FDA-Cleared</div>
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Obsessive-Compulsive Disorder (OCD)</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">Specialized deep magnetic protocols to soothe hyperactive brain circuits. Read our <a href="ocd.php" class="text-accent hover:underline">OCD care guide</a>.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed">Specialized deep magnetic protocols to soothe hyperactive brain circuits. Read our <a href="ocd" class="text-accent hover:underline">OCD care guide</a>.</p>
                 </div>
                 <div class="bg-[#FAFAFF] p-6 rounded-3xl border border-primary/10">
                     <div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">FDA-Cleared</div>
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Depression with Anxious Symptoms</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">Clinically proven to reduce severe co-occurring anxiety alongside depressive episodes. Read our <a href="anxiety.php" class="text-accent hover:underline">Anxiety guide</a>.</p>
+                    <p class="text-gray-600 text-sm leading-relaxed">Clinically proven to reduce severe co-occurring anxiety alongside depressive episodes. Read our <a href="anxiety" class="text-accent hover:underline">Anxiety guide</a>.</p>
                 </div>
             </div>
         </div>
@@ -322,7 +322,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            NeuroStar is the pioneer of TMS therapy, backed by over 8.5 million treatments. It features patented Contact Sensing technology and holds the broadest FDA clearances including adult depression, adolescent depression (15+), and OCD. Read more on our <a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar TMS page</a>.
+                            NeuroStar is the pioneer of TMS therapy, backed by over 8.5 million treatments. It features patented Contact Sensing technology and holds the broadest FDA clearances including adult depression, adolescent depression (15+), and OCD. Read more on our <a href="neurostar-tms" class="text-accent hover:underline">NeuroStar TMS page</a>.
                         </div>
                     </div>
                 </div>
@@ -350,7 +350,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            NeuroStar holds FDA clearance for Major Depressive Disorder in adults, Adolescent Depression in youth ages 15 to 21, Obsessive-Compulsive Disorder (OCD), and Major Depression with comorbid anxiety symptoms. Explore our complete <a href="conditions.php" class="text-accent hover:underline">Conditions We Treat</a> directory.
+                            NeuroStar holds FDA clearance for Major Depressive Disorder in adults, Adolescent Depression in youth ages 15 to 21, Obsessive-Compulsive Disorder (OCD), and Major Depression with comorbid anxiety symptoms. Explore our complete <a href="conditions" class="text-accent hover:underline">Conditions We Treat</a> directory.
                         </div>
                     </div>
                 </div>
@@ -364,7 +364,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. NeuroStar is the first and only TMS therapy FDA-cleared for adolescents aged 15 and older, offering a non-drug treatment with no personality dampening, cognitive blunting, or weight gain. Read more on our <a href="tms-adolescents.php" class="text-accent hover:underline">Adolescent TMS page</a>.
+                            Yes. NeuroStar is the first and only TMS therapy FDA-cleared for adolescents aged 15 and older, offering a non-drug treatment with no personality dampening, cognitive blunting, or weight gain. Read more on our <a href="tms-adolescents" class="text-accent hover:underline">Adolescent TMS page</a>.
                         </div>
                     </div>
                 </div>
@@ -406,7 +406,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            You can schedule a consultation directly on our <a href="contact.php" class="text-accent hover:underline">Contact page</a> or by calling <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our team will verify your clinical indications and explain your treatment plan.
+                            You can schedule a consultation directly on our <a href="contact" class="text-accent hover:underline">Contact page</a> or by calling <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our team will verify your clinical indications and explain your treatment plan.
                         </div>
                     </div>
                 </div>
@@ -427,15 +427,15 @@ $default_condition = 'Depression';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="depression.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
-                    <a href="tms-adults.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="depression" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
+                    <a href="tms-adults" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

@@ -13,14 +13,31 @@ Options -Indexes
     RewriteEngine On
     RewriteBase /blog/
 
+    # Redirect www to non-www and force HTTPS
+    RewriteCond %{HTTP_HOST} ^www\.tranquilmindsmentalhealth\.com$ [NC]
+    RewriteRule ^ https://tranquilmindsmentalhealth.com%{REQUEST_URI} [R=301,L]
+
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteCond %{HTTP_HOST} ^tranquilmindsmentalhealth\.com$ [NC]
+    RewriteRule ^ https://tranquilmindsmentalhealth.com%{REQUEST_URI} [R=301,L]
+
     # Security: block hidden files (.git, .env, etc.)
     RewriteRule (^\.|/\.) - [F]
 
-    # Old /blog/slug.html URLs -> /blog/slug.php (301)
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} ^(.+)\.html$ [NC]
-    RewriteCond %1.php -f
-    RewriteRule ^([^/]+)\.html$ /blog/$1.php [R=301,L,NC]
+    # Redirect explicit /blog/index.php and /blog/index.html to /blog/
+    RewriteCond %{THE_REQUEST} \s/+blog/index\.(php|html)[\s?] [NC]
+    RewriteRule ^index\.(php|html)$ /blog/ [R=301,L,NC]
+
+    # Redirect explicit /blog/slug.php and /blog/slug.html to clean /blog/slug
+    RewriteCond %{THE_REQUEST} \s/+blog/([^/\s?]+)\.(php|html)[\s?] [NC]
+    RewriteCond %{DOCUMENT_ROOT}/blog/%1.php -f
+    RewriteRule ^ /blog/%1 [R=301,L]
+
+    # Strip trailing slash on clean blog post URLs (/blog/slug/ -> /blog/slug)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{DOCUMENT_ROOT}/blog/$1.php -f
+    RewriteRule ^([^/]+)/$ /blog/$1 [R=301,L]
 
     # Don't rewrite real files or directories
     RewriteCond %{REQUEST_FILENAME} -f [OR]
@@ -30,10 +47,6 @@ Options -Indexes
     # Clean URLs: map /blog/slug to /blog/slug.php if the .php file exists
     RewriteCond %{REQUEST_FILENAME}.php -f
     RewriteRule ^([^/]+)/?$ $1.php [L]
-
-    # Clean URLs: map /blog/slug to /blog/slug.html if the .html file exists
-    RewriteCond %{REQUEST_FILENAME}.html -f
-    RewriteRule ^([^/]+)/?$ $1.html [L]
 </IfModule>
 
 # 4. Security Headers

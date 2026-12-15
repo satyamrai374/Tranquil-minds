@@ -5,7 +5,7 @@ $page_description = "Wondering how much TMS therapy in Monticello, MN costs with
 $hero_title       = 'TMS Cost & Insurance in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'A Complete Guide to NeuroStar TMS Coverage and out-of-pocket costs.';
 $hero_badge       = 'July 14, 2024 · TMS Therapy';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -30,8 +30,8 @@ $hero_cta2_link   = '#content';
                                 <strong>Most insured patients pay only their standard specialist copay or remaining deductible/coinsurance for NeuroStar® TMS therapy.</strong> Major commercial plans (BCBS MN, HealthPartners, Medica, UnitedHealthcare, Aetna, Cigna) and Medicare cover TMS for qualifying Major Depressive Disorder, and Tranquil Minds verifies your exact out-of-pocket cost before treatment begins.
                             </p>
                             <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
-                                <a href="../insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance-Covered TMS Guide &rarr;</a>
-                                <a href="is-tms-therapy-covered-by-medicare.php" class="text-accent hover:underline">Medicare Coverage &rarr;</a>
+                                <a href="../insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance-Covered TMS Guide &rarr;</a>
+                                <a href="is-tms-therapy-covered-by-medicare" class="text-accent hover:underline">Medicare Coverage &rarr;</a>
                                 <a href="#contact" class="text-accent hover:underline">Verify Benefits Free &rarr;</a>
                             </div>
                         </div>
@@ -215,11 +215,11 @@ $hero_cta2_link   = '#content';
                                 <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                             </div>
                             <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                                <a href="../insurance.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
-                                <a href="../insurance-covered-tms-therapy.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Insurance-Covered TMS</a>
-                                <a href="is-tms-therapy-covered-by-medicare.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medicare Coverage</a>
-                                <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
-                                <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">PHQ-9 Self-Test</a>
+                                <a href="../insurance" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                                <a href="../insurance-covered-tms-therapy" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Insurance-Covered TMS</a>
+                                <a href="is-tms-therapy-covered-by-medicare" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medicare Coverage</a>
+                                <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                                <a href="../depression-assessment" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">PHQ-9 Self-Test</a>
                             </div>
                         </div>
                 </div>
@@ -233,7 +233,7 @@ $hero_cta2_link   = '#content';
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance"
       },
       "headline": "How Much Does TMS Cost With Insurance?",
       "description": "Wondering how much TMS therapy costs with insurance? Learn about NeuroStar TMS coverage, Medicare, out-of-pocket costs, and what to expect at Tranquil Minds Mental Health in Monticello, MN.",
@@ -252,7 +252,7 @@ $hero_cta2_link   = '#content';
         }
       },
       "datePublished": "2024-07-14",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-26"
     }
     </script>
@@ -307,7 +307,7 @@ $hero_cta2_link   = '#content';
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "How Much Does TMS Cost With Insurance?", "item": "https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance.php"}
+        {"@type": "ListItem", "position": 3, "name": "How Much Does TMS Cost With Insurance?", "item": "https://tranquilmindsmentalhealth.com/blog/tms-cost-insurance"}
       ]
     }
     </script>

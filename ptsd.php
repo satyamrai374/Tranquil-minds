@@ -6,7 +6,7 @@ $cond = [
         'strip' => 'landing/assets/creyos/Banner%201%20-%20v1.png',
     ],
     'page_title'       => 'PTSD Treatment Monticello MN | Psychiatrist Near Me',
-    'page_description' => 'Compassionate, trauma-informed PTSD treatment in Monticello, MN. See a psychiatrist in Monticello, MN for evidence-based psychotherapy and medication management.',
+    'page_description' => 'Compassionate, trauma-informed PTSD treatment in Monticello, MN — evidence-based psychotherapy and medication management tailored to your recovery.',
     'hero_title'       => 'PTSD & Trauma Treatment in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>',
     'hero_subtitle'    => 'PTSD is a natural response to overwhelming experiences — never a weakness. With compassionate, evidence-based care, a sense of safety can return.',
     'hero_badge'       => 'Conditions We Treat · PTSD',
@@ -16,7 +16,7 @@ $cond = [
         'heading'    => 'TMS for PTSD in Monticello, MN',
         'paras'      => [
             'Trauma changes the brain’s alarm system, keeping it stuck in survival mode long after the danger has passed. PTSD can follow any overwhelming experience — and it is never a sign of weakness.',
-            'You don’t have to stay trapped in the past. With compassionate, evidence-based care, including <a href="neurostar-tms.php" class="text-accent hover:underline font-medium">TMS for PTSD in Monticello, MN</a>, the grip of trauma can loosen, and a sense of safety can return.',
+            'You don’t have to stay trapped in the past. With compassionate, evidence-based care, including <a href="neurostar-tms" class="text-accent hover:underline font-medium">TMS for PTSD in Monticello, MN</a>, the grip of trauma can loosen, and a sense of safety can return.',
         ],
         'points'     => [
             'A natural response to overwhelming experiences — not a flaw',

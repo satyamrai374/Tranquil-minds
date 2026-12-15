@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - TMS Therapy for Elk River, MN",
-      "url": "https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn.php",
+      "url": "https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -50,13 +50,13 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Elk River, MN",
-          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn"
         }
       ]
     },
@@ -142,9 +142,9 @@ $default_condition = 'Depression';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="locations.php" class="hover:text-primary transition-colors">Locations</a>
+            <a href="locations" class="hover:text-primary transition-colors">Locations</a>
             <span>/</span>
             <span class="text-primary font-semibold">Elk River, MN</span>
         </div>
@@ -163,7 +163,7 @@ $default_condition = 'Depression';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -183,10 +183,10 @@ $default_condition = 'Depression';
                         Advanced Depression &amp; OCD Relief for the Elk River Community
                     </h2>
                     <p class="text-gray-600 text-lg leading-relaxed mb-6 font-light">
-                        Residents of Elk River, Otsego, and surrounding Sherburne County communities are often told that medication and talk therapy are the only tools for mental wellness. But when prescription pills cause emotional blunting, insomnia, or simply fail to lift the heavy dark cloud of clinical depression, what comes next? Learn more on our <a href="treatment-resistant-depression.php" class="text-accent font-semibold hover:underline">treatment-resistant depression guide</a>.
+                        Residents of Elk River, Otsego, and surrounding Sherburne County communities are often told that medication and talk therapy are the only tools for mental wellness. But when prescription pills cause emotional blunting, insomnia, or simply fail to lift the heavy dark cloud of clinical depression, what comes next? Learn more on our <a href="treatment-resistant-depression" class="text-accent font-semibold hover:underline">treatment-resistant depression guide</a>.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        <strong><a href="neurostar-tms.php" class="text-accent font-semibold hover:underline">Transcranial Magnetic Stimulation (TMS)</a></strong> is an FDA-cleared, non-invasive treatment that uses focused MRI-strength magnetic fields to awaken dormant neural circuits in the mood center of your brain. Just 15 minutes down the road in Monticello, Tranquil Minds delivers elite NeuroStar® TMS care in a tranquil, confidential clinic. Explore our <a href="ocd-treatment-elk-river-mn.php" class="text-accent font-semibold hover:underline">Elk River OCD Treatment guide</a>.
+                        <strong><a href="neurostar-tms" class="text-accent font-semibold hover:underline">Transcranial Magnetic Stimulation (TMS)</a></strong> is an FDA-cleared, non-invasive treatment that uses focused MRI-strength magnetic fields to awaken dormant neural circuits in the mood center of your brain. Just 15 minutes down the road in Monticello, Tranquil Minds delivers elite NeuroStar® TMS care in a tranquil, confidential clinic. Explore our <a href="ocd-treatment-elk-river-mn" class="text-accent font-semibold hover:underline">Elk River OCD Treatment guide</a>.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-4 mb-8">
@@ -229,7 +229,7 @@ $default_condition = 'Depression';
                         </div>
 
                         <div class="bg-[#FAFAFF] p-4 rounded-xl border border-primary/5 text-xs text-gray-500">
-                            <strong>Accepting Elk River Patients:</strong> Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Medicare in-network. Read our <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a>.
+                            <strong>Accepting Elk River Patients:</strong> Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Medicare in-network. Read our <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -249,12 +249,12 @@ $default_condition = 'Depression';
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-2">Treatment-Resistant Depression</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">When two or more antidepressants have disappointed you, NeuroStar magnetic therapy physically stimulates underactive prefrontal cortex neurons to spark neuroplasticity.</p>
-                    <a href="treatment-resistant-depression.php" class="text-accent font-bold text-xs hover:underline">Learn About TRD &rarr;</a>
+                    <a href="treatment-resistant-depression" class="text-accent font-bold text-xs hover:underline">Learn About TRD &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-2">OCD &amp; Intrusive Thoughts</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">Elk River patients struggling with obsessive loops, checking, or contamination anxiety find deep relief through NeuroStar's specialized OCD coil positioning.</p>
-                    <a href="ocd-treatment-elk-river-mn.php" class="text-accent font-bold text-xs hover:underline">Read Elk River OCD Guide &rarr;</a>
+                    <a href="ocd-treatment-elk-river-mn" class="text-accent font-bold text-xs hover:underline">Read Elk River OCD Guide &rarr;</a>
                 </div>
             </div>
         </div>
@@ -307,7 +307,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Antidepressants circulate throughout the entire bloodstream and often cause fatigue, sexual side effects, or weight gain. TMS uses targeted magnetic pulses that directly stimulate mood-regulating brain tissue with zero systemic side effects. Read our <a href="what-is-tms-therapy.php" class="text-accent hover:underline">What Is TMS Therapy guide</a>.
+                            Antidepressants circulate throughout the entire bloodstream and often cause fatigue, sexual side effects, or weight gain. TMS uses targeted magnetic pulses that directly stimulate mood-regulating brain tissue with zero systemic side effects. Read our <a href="what-is-tms-therapy" class="text-accent hover:underline">What Is TMS Therapy guide</a>.
                         </div>
                     </div>
                 </div>
@@ -321,7 +321,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Tranquil Minds is in-network with Blue Cross Blue Shield of Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Optum, Cigna, and Aetna for qualifying patients. Check our <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a> for full pre-authorization details.
+                            Tranquil Minds is in-network with Blue Cross Blue Shield of Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Optum, Cigna, and Aetna for qualifying patients. Check our <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a> for full pre-authorization details.
                         </div>
                     </div>
                 </div>
@@ -335,7 +335,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. NeuroStar is FDA-cleared for OCD, using deep magnetic pulses to soothe the hyperactive brain circuits that trigger repetitive obsessions, checking rituals, and intrusive anxiety. Read our specialized <a href="ocd-treatment-elk-river-mn.php" class="text-accent hover:underline">Elk River OCD treatment page</a>.
+                            Yes. NeuroStar is FDA-cleared for OCD, using deep magnetic pulses to soothe the hyperactive brain circuits that trigger repetitive obsessions, checking rituals, and intrusive anxiety. Read our specialized <a href="ocd-treatment-elk-river-mn" class="text-accent hover:underline">Elk River OCD treatment page</a>.
                         </div>
                     </div>
                 </div>
@@ -349,7 +349,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. NeuroStar holds FDA clearance for adolescents aged 15 and older with Major Depressive Disorder, offering Elk River high schoolers a non-drug alternative that does not impair memory or focus. Explore <a href="tms-adolescents.php" class="text-accent hover:underline">Adolescent TMS</a>.
+                            Yes. NeuroStar holds FDA clearance for adolescents aged 15 and older with Major Depressive Disorder, offering Elk River high schoolers a non-drug alternative that does not impair memory or focus. Explore <a href="tms-adolescents" class="text-accent hover:underline">Adolescent TMS</a>.
                         </div>
                     </div>
                 </div>
@@ -363,7 +363,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            You can request a free 15-minute consultation through our <a href="contact.php" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our team will verify your insurance and schedule your appointment with Roxanne DoBrava, PMHNP-BC.
+                            You can request a free 15-minute consultation through our <a href="contact" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our team will verify your insurance and schedule your appointment with Roxanne DoBrava, PMHNP-BC.
                         </div>
                     </div>
                 </div>
@@ -384,15 +384,15 @@ $default_condition = 'Depression';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="depression.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
-                    <a href="tms-adults.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="depression" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
+                    <a href="tms-adults" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

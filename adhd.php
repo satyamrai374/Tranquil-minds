@@ -16,7 +16,7 @@ $cond = [
         'heading'    => 'ADHD Treatment in Monticello, MN',
         'paras'      => [
             'ADHD isn’t a lack of effort or willpower — it’s a difference in how the brain manages attention, impulse, and organization. It affects children, teens, and adults, and often looks different at every age.',
-            'With an accurate diagnosis and the right support, the challenges of ADHD become far more manageable — and its strengths, like creativity and energy, can truly shine. Comprehensive care often includes <a href="medication-management.php" class="text-accent hover:underline font-medium">medication management</a> and <a href="psychotherapy.php" class="text-accent hover:underline font-medium">psychotherapy</a>.',
+            'With an accurate diagnosis and the right support, the challenges of ADHD become far more manageable — and its strengths, like creativity and energy, can truly shine. Comprehensive care often includes <a href="medication-management" class="text-accent hover:underline font-medium">medication management</a> and <a href="psychotherapy" class="text-accent hover:underline font-medium">psychotherapy</a>.',
         ],
         'points'     => [
             'A neurodevelopmental difference — not a character flaw',
@@ -77,7 +77,7 @@ $cond = [
 
     'faqs' => [
         ['q' => 'How is ADHD diagnosed?', 'a' => 'Diagnosis combines a detailed clinical evaluation with objective testing. We use Creyos, a validated cognitive-screening platform, to measure attention, memory, and executive function — so your diagnosis is based on real data, not guesswork.'],
-        ['q' => 'What is Creyos?', 'a' => 'Creyos is a science-based digital platform for cognitive assessment. It uses short, engaging tasks to objectively measure areas like attention and executive function, helping us screen for ADHD and track cognitive health over time. <a href="creyos.php" class="text-accent font-bold underline">Learn more about Creyos testing</a>.'],
+        ['q' => 'What is Creyos?', 'a' => 'Creyos is a science-based digital platform for cognitive assessment. It uses short, engaging tasks to objectively measure areas like attention and executive function, helping us screen for ADHD and track cognitive health over time. <a href="creyos" class="text-accent font-bold underline">Learn more about Creyos testing</a>.'],
         ['q' => 'Can adults be tested for ADHD?', 'a' => 'Absolutely. ADHD often goes undiagnosed into adulthood. Our evaluation and Creyos testing are well suited for adults who suspect ADHD may explain lifelong challenges with focus and organization.'],
         ['q' => 'Do I have to take medication?', 'a' => 'No. Medication is one effective option, but not the only one. We’ll discuss every approach — including strategies and support — and build a plan around your preferences.'],
         ['q' => 'Do you accept insurance?', 'a' => 'We accept most major insurance plans. During your consultation, we’ll help you verify your specific benefits for evaluation and treatment.'],

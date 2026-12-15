@@ -7,13 +7,13 @@ $page_description = "What treatment-resistant depression means, how TMS sessions
 $hero_title       = 'TMS Therapy for Treatment-Resistant<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Depression.</span>';
 $hero_subtitle    = 'How non-invasive NeuroStar® TMS restores underactive mood circuits when multiple antidepressant trials fail to bring lasting relief.';
 $hero_badge       = 'November 26, 2026 · 8 min read · Treatment-Resistant Depression';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-for-treatment-resistant-depression.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -63,7 +63,7 @@ HTML;
                         Trying two, three, or even five different antidepressant prescriptions without feeling meaningfully better can leave anyone exhausted. If you feel stuck in a cycle of dose increases, medication switches, and unwanted side effects, you may be experiencing <strong>treatment-resistant depression (TRD)</strong>—and medication is no longer your only path forward.
                     </p>
                     <p>
-                        At Tranquil Minds Mental Health in Monticello, Minnesota, we specialize in helping patients across Wright, Sherburne, and Hennepin counties break through stubborn depression using <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar® Transcranial Magnetic Stimulation (TMS)</a> alongside personalized <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">psychiatric medication management</a>.
+                        At Tranquil Minds Mental Health in Monticello, Minnesota, we specialize in helping patients across Wright, Sherburne, and Hennepin counties break through stubborn depression using <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® Transcranial Magnetic Stimulation (TMS)</a> alongside personalized <a href="../medication-management" class="text-accent underline hover:text-accent-light">psychiatric medication management</a>.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">What Qualifies as Treatment-Resistant Depression (TRD)?</h2>
@@ -71,7 +71,7 @@ HTML;
                         In clinical psychiatry, treatment-resistant depression is typically diagnosed when a person with Major Depressive Disorder has not achieved adequate relief after <strong>at least two adequate trials of antidepressant medications</strong> from different classes (for example, an SSRI and an SNRI), taken at an effective dose for a sufficient duration—usually 6 to 8 weeks each.
                     </p>
                     <p>
-                        According to the <a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">National Institute of Mental Health (NIMH) overview on brain stimulation therapies</a>, repetitive transcranial magnetic stimulation is an established, evidence-based non-invasive option when standard medications fail to deliver remission. You can also explore our dedicated <a href="../treatment-resistant-depression.php" class="text-accent underline hover:text-accent-light">Treatment-Resistant Depression care page</a> to see how we evaluate eligibility.
+                        According to the <a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">National Institute of Mental Health (NIMH) overview on brain stimulation therapies</a>, repetitive transcranial magnetic stimulation is an established, evidence-based non-invasive option when standard medications fail to deliver remission. You can also explore our dedicated <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">Treatment-Resistant Depression care page</a> to see how we evaluate eligibility.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Why Oral Medications Often Plateau—and How TMS Acts Differently</h2>
@@ -87,7 +87,7 @@ HTML;
                         <li><strong>Zero Systemic Side Effects:</strong> Because nothing circulates through your stomach or bloodstream, TMS avoids medication-related weight gain, sedation, or withdrawal symptoms.</li>
                     </ul>
                     <p>
-                        To dive deeper into the science behind magnetic cortical stimulation, read our clinical breakdown on <a href="how-does-neurostar-tms-work.php" class="text-accent underline hover:text-accent-light">how NeuroStar TMS works step by step</a>.
+                        To dive deeper into the science behind magnetic cortical stimulation, read our clinical breakdown on <a href="how-does-neurostar-tms-work" class="text-accent underline hover:text-accent-light">how NeuroStar TMS works step by step</a>.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Clinical Remission &amp; Success Rates in TRD</h2>
@@ -102,10 +102,10 @@ HTML;
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">What a Typical 6-Week TRD Schedule Looks Like</h2>
                     <p>
-                        At Tranquil Minds in Monticello, most patients complete 30 to 36 brief outpatient sessions over roughly six weeks (five days per week, Monday–Friday), followed by a gradual taper. Because each NeuroStar® session lasts around <strong>19 minutes</strong> and requires no sedation, you can listen to music, watch a show, or chat comfortably—then drive straight back to work or home in <a href="../tms-therapy-monticello-mn.php" class="text-accent underline hover:text-accent-light">Monticello</a>, Buffalo, Elk River, Maple Grove, or St. Cloud.
+                        At Tranquil Minds in Monticello, most patients complete 30 to 36 brief outpatient sessions over roughly six weeks (five days per week, Monday–Friday), followed by a gradual taper. Because each NeuroStar® session lasts around <strong>19 minutes</strong> and requires no sedation, you can listen to music, watch a show, or chat comfortably—then drive straight back to work or home in <a href="../tms-therapy-monticello-mn" class="text-accent underline hover:text-accent-light">Monticello</a>, Buffalo, Elk River, Maple Grove, or St. Cloud.
                     </p>
                     <p>
-                        Unsure where your symptoms stand today? Take our confidential <a href="../depression-assessment.php" class="text-accent underline hover:text-accent-light">2-minute PHQ-9 Depression Self-Assessment</a> or review <a href="tms-cost-insurance.php" class="text-accent underline hover:text-accent-light">how insurance covers TMS therapy</a> for Minnesota patients.
+                        Unsure where your symptoms stand today? Take our confidential <a href="../depression-assessment" class="text-accent underline hover:text-accent-light">2-minute PHQ-9 Depression Self-Assessment</a> or review <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">how insurance covers TMS therapy</a> for Minnesota patients.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions About TMS for TRD</h2>
@@ -130,11 +130,11 @@ HTML;
                             <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                         </div>
                         <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                            <a href="../treatment-resistant-depression.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TRD Care Guide</a>
-                            <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
-                            <a href="../tms-adults.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Adults</a>
-                            <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
-                            <a href="../insurance.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted MN Insurance</a>
+                            <a href="../treatment-resistant-depression" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TRD Care Guide</a>
+                            <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                            <a href="../tms-adults" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Adults</a>
+                            <a href="tms-therapy-side-effects" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                            <a href="../insurance" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted MN Insurance</a>
                         </div>
                     </div>
                 </div>
@@ -148,7 +148,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression"
       },
       "headline": "TMS Therapy for Treatment-Resistant Depression: Success Rates & What to Expect",
       "description": "Explore TMS therapy for treatment-resistant depression (TRD): NeuroStar 83% response & 62% remission rates, how 19-minute sessions work, and MN insurance coverage.",
@@ -159,7 +159,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-26",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-26",
       "inLanguage": "en-US",
       "articleSection": "Treatment-Resistant Depression",
@@ -237,7 +237,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Treatment-Resistant Depression", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression.php"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Treatment-Resistant Depression", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-treatment-resistant-depression"}
       ]
     }
     </script>

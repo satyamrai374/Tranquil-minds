@@ -5,7 +5,7 @@ $page_description = "Learn about the common, mild side effects of TMS therapy, h
 $hero_title       = 'TMS Therapy Side Effects in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'An in-depth look at the most common and mild side effects of TMS therapy and what you should expect.';
 $hero_badge       = 'August 17, 2026 · TMS Therapy';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Sep 29, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -31,8 +31,8 @@ $hero_cta2_link   = '#content';
                             <strong>The most common side effects of TMS therapy are mild, temporary scalp discomfort and light tension headaches during the first week of treatment.</strong> Because TMS is localized and drug-free, it causes zero systemic medication side effects such as weight gain, sexual dysfunction, drowsiness, or memory loss.
                         </p>
                         <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
-                            <a href="is-neurostar-tms-therapy-safe.php" class="text-accent hover:underline">NeuroStar Safety Guide &rarr;</a>
-                            <a href="../neurostar-tms.php" class="text-accent hover:underline">Explore NeuroStar® TMS &rarr;</a>
+                            <a href="is-neurostar-tms-therapy-safe" class="text-accent hover:underline">NeuroStar Safety Guide &rarr;</a>
+                            <a href="../neurostar-tms" class="text-accent hover:underline">Explore NeuroStar® TMS &rarr;</a>
                             <a href="#contact" class="text-accent hover:underline">Book Free Consultation &rarr;</a>
                         </div>
                     </div>
@@ -44,14 +44,14 @@ $hero_cta2_link   = '#content';
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">The Localized Nature of TMS: Why It Matters</h2>
                     <p>To truly understand the side effect profile of TMS, one must first understand how the technology works.</p>
-                    <p>During a session, a specialized magnetic coil is placed gently against your scalp. It targets the area of the brain known to be underactive in individuals suffering from <a href="https://en.wikipedia.org/wiki/Major_depressive_disorder" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">Major Depressive Disorder (MDD)</a>. Read more about this mechanism on our <a href="how-does-neurostar-tms-work.php" class="text-accent underline hover:text-accent-light">How Does NeuroStar TMS Work? guide</a> and our detailed safety overview: <a href="is-neurostar-tms-therapy-safe.php" class="text-accent underline hover:text-accent-light">Is NeuroStar® TMS Therapy Safe? What to Know</a>.</p>
+                    <p>During a session, a specialized magnetic coil is placed gently against your scalp. It targets the area of the brain known to be underactive in individuals suffering from <a href="https://en.wikipedia.org/wiki/Major_depressive_disorder" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">Major Depressive Disorder (MDD)</a>. Read more about this mechanism on our <a href="how-does-neurostar-tms-work" class="text-accent underline hover:text-accent-light">How Does NeuroStar TMS Work? guide</a> and our detailed safety overview: <a href="is-neurostar-tms-therapy-safe" class="text-accent underline hover:text-accent-light">Is NeuroStar® TMS Therapy Safe? What to Know</a>.</p>
                     <p>Because the magnetic field only reaches a few centimeters into the skull, it stimulates the targeted brain tissue without systematically affecting the rest of your body's organs.</p>
 
                     <!-- Inline CTA 1 -->
                     <div class="not-prose my-12 p-8 bg-primary/5 border border-primary/10 rounded-3xl text-center shadow-sm">
                         <h3 class="text-2xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Have Questions About Your Safety?</h3>
                         <p class="text-gray-600 mb-6 text-lg">Our clinical staff is dedicated to radical transparency and patient education. Let's discuss your specific concerns in a private, no-pressure environment.</p>
-                        <a href="../contact.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Schedule Your Free Call</a>
+                        <a href="../contact" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-lg transition-all duration-300">Schedule Your Free Call</a>
                     </div>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Breaking Down the 5 Most Common Side Effects</h2>
@@ -101,7 +101,7 @@ $hero_cta2_link   = '#content';
                         <div class="absolute top-0 right-0 w-[200px] h-[200px] bg-white/10 rounded-full blur-[60px] pointer-events-none"></div>
                         <h3 class="text-2xl text-white font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">Explore Treatment Resistant Solutions</h3>
                         <p class="text-white/90 mb-6 text-lg max-w-2xl mx-auto">Tired of medication side effects? TMS offers a powerful, FDA-cleared alternative for major depressive disorder.</p>
-                        <a href="../neurostar-tms.php" class="inline-block px-8 py-3.5 bg-white text-primary rounded-full font-bold hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300">Learn More About NeuroStar</a>
+                        <a href="../neurostar-tms" class="inline-block px-8 py-3.5 bg-white text-primary rounded-full font-bold hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300">Learn More About NeuroStar</a>
                     </div>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Rare but Serious Risks: The Risk of Seizures</h2>
@@ -217,12 +217,12 @@ $hero_cta2_link   = '#content';
                     <div class="not-prose mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7">
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related TMS Guides &amp; Care</h3>
                         <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
-                            <a href="is-neurostar-tms-therapy-safe.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is NeuroStar TMS Safe?</a>
-                            <a href="how-does-neurostar-tms-work.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">How NeuroStar TMS Works</a>
-                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
-                            <a href="../tms-adults.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Adults</a>
-                            <a href="../tms-adolescents.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Teens (15+)</a>
-                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                            <a href="is-neurostar-tms-therapy-safe" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is NeuroStar TMS Safe?</a>
+                            <a href="how-does-neurostar-tms-work" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">How NeuroStar TMS Works</a>
+                            <a href="../neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
+                            <a href="../tms-adults" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Adults</a>
+                            <a href="../tms-adolescents" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS for Teens (15+)</a>
+                            <a href="../insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
                         </div>
                     </div>
 
@@ -239,13 +239,13 @@ $hero_cta2_link   = '#content';
       "@type": ["BlogPosting", "Article"],
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects"
       },
       "headline": "TMS Therapy Side Effects: Complete Safety Guide",
       "description": "Comprehensive guide to common and rare side effects of TMS therapy, safety contraindications, and clinical protocols in Monticello, MN.",
       "image": "https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-side-effects.png",
       "datePublished": "2026-09-25",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-09-29",
       "author": {
         "@type": "Organization",
@@ -313,7 +313,7 @@ $hero_cta2_link   = '#content';
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy Side Effects", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects.php"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy Side Effects", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-side-effects"}
       ]
     }
     </script>

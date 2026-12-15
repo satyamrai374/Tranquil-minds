@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Insurance Covered TMS Therapy",
-      "url": "https://tranquilmindsmentalhealth.com/insurance-covered-tms-therapy.php",
+      "url": "https://tranquilmindsmentalhealth.com/insurance-covered-tms-therapy",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -45,13 +45,13 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Insurance",
-          "item": "https://tranquilmindsmentalhealth.com/insurance.php"
+          "item": "https://tranquilmindsmentalhealth.com/insurance"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Insurance Covered TMS",
-          "item": "https://tranquilmindsmentalhealth.com/insurance-covered-tms-therapy.php"
+          "item": "https://tranquilmindsmentalhealth.com/insurance-covered-tms-therapy"
         }
       ]
     },
@@ -137,9 +137,9 @@ $default_condition = 'Depression';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="insurance.php" class="hover:text-primary transition-colors">Insurance</a>
+            <a href="insurance" class="hover:text-primary transition-colors">Insurance</a>
             <span>/</span>
             <span class="text-primary font-semibold">Insurance Covered TMS Therapy</span>
         </div>
@@ -158,7 +158,7 @@ $default_condition = 'Depression';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -178,7 +178,7 @@ $default_condition = 'Depression';
                     Insurers That Cover TMS Therapy in Minnesota
                 </h2>
                 <p class="text-gray-600 text-lg">
-                    Transcranial Magnetic Stimulation is recognized by the FDA and mainstream medical associations as a standard of care for <a href="depression.php" class="text-accent font-semibold hover:underline">Major Depression</a> and <a href="ocd.php" class="text-accent font-semibold hover:underline">OCD</a>. We coordinate directly with all major Minnesota carriers:
+                    Transcranial Magnetic Stimulation is recognized by the FDA and mainstream medical associations as a standard of care for <a href="depression" class="text-accent font-semibold hover:underline">Major Depression</a> and <a href="ocd" class="text-accent font-semibold hover:underline">OCD</a>. We coordinate directly with all major Minnesota carriers:
                 </p>
             </div>
 
@@ -221,7 +221,7 @@ $default_condition = 'Depression';
                     Typical Insurance Requirements for TMS
                 </h2>
                 <p class="text-gray-600 text-base leading-relaxed mb-8">
-                    To qualify for insurance authorization, most plans look for documentation showing that standard first-line therapies have been insufficient. Learn more about <a href="treatment-resistant-depression.php" class="text-accent font-semibold hover:underline">treatment-resistant depression</a>:
+                    To qualify for insurance authorization, most plans look for documentation showing that standard first-line therapies have been insufficient. Learn more about <a href="treatment-resistant-depression" class="text-accent font-semibold hover:underline">treatment-resistant depression</a>:
                 </p>
 
                 <div class="space-y-4">
@@ -245,7 +245,7 @@ $default_condition = 'Depression';
                         <div class="w-7 h-7 rounded-full bg-accent text-white flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">3</div>
                         <div>
                             <h3 class="font-bold text-primary text-base">Previous Trial of Evidence-Based Psychotherapy</h3>
-                            <p class="text-gray-500 text-sm mt-0.5">A history of engaging in talk therapy (CBT, ACT, psychotherapy) without complete recovery. We also offer integrated <a href="psychotherapy.php" class="text-accent hover:underline">psychotherapy services</a>.</p>
+                            <p class="text-gray-500 text-sm mt-0.5">A history of engaging in talk therapy (CBT, ACT, psychotherapy) without complete recovery. We also offer integrated <a href="psychotherapy" class="text-accent hover:underline">psychotherapy services</a>.</p>
                         </div>
                     </div>
                 </div>
@@ -267,7 +267,7 @@ $default_condition = 'Depression';
             <div class="text-center max-w-3xl mx-auto mb-14 fade-in-section">
                 <span class="text-accent-light font-bold tracking-widest uppercase text-xs mb-2 block">Peace of Mind</span>
                 <h2 class="text-3xl md:text-5xl font-heading mb-4">Our 4-Step Prior Authorization Promise</h2>
-                <p class="text-white/70 text-lg">We handle the administrative burden with your insurance carrier so you can focus 100% on getting well. Check our <a href="locations.php" class="text-accent-light underline">Locations Hub</a> to find care near you.</p>
+                <p class="text-white/70 text-lg">We handle the administrative burden with your insurance carrier so you can focus 100% on getting well. Check our <a href="locations" class="text-accent-light underline">Locations Hub</a> to find care near you.</p>
             </div>
 
             <div class="grid md:grid-cols-4 gap-6 fade-in-section">
@@ -328,7 +328,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Most insurance policies require a diagnosis of Major Depressive Disorder, documented trials of 2 to 4 different antidepressant medications from different classes without sufficient relief, and a prior trial of evidence-based psychotherapy. If you have questions about your specific history, schedule a consultation on our <a href="contact.php" class="text-accent hover:underline">Contact page</a>.
+                            Most insurance policies require a diagnosis of Major Depressive Disorder, documented trials of 2 to 4 different antidepressant medications from different classes without sufficient relief, and a prior trial of evidence-based psychotherapy. If you have questions about your specific history, schedule a consultation on our <a href="contact" class="text-accent hover:underline">Contact page</a>.
                         </div>
                     </div>
                 </div>
@@ -342,7 +342,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. Medicare Part B covers NeuroStar TMS therapy for eligible patients when prescribed by an authorized medical provider for treatment-resistant depression. For seniors with supplemental secondary coverage, out-of-pocket costs are often near zero. Read our <a href="tms-adults.php" class="text-accent hover:underline">TMS for Adults guide</a>.
+                            Yes. Medicare Part B covers NeuroStar TMS therapy for eligible patients when prescribed by an authorized medical provider for treatment-resistant depression. For seniors with supplemental secondary coverage, out-of-pocket costs are often near zero. Read our <a href="tms-adults" class="text-accent hover:underline">TMS for Adults guide</a>.
                         </div>
                     </div>
                 </div>
@@ -398,7 +398,7 @@ $default_condition = 'Depression';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Our team routinely and successfully files formal peer-to-peer appeals and provides supplemental psychiatric documentation to overturn initial automated denials, advocating vigorously on your behalf. Learn more about our clinic on the <a href="best-tms-clinic-minnesota.php" class="text-accent hover:underline">Best TMS Clinic page</a>.
+                            Our team routinely and successfully files formal peer-to-peer appeals and provides supplemental psychiatric documentation to overturn initial automated denials, advocating vigorously on your behalf. Learn more about our clinic on the <a href="best-tms-clinic-minnesota" class="text-accent hover:underline">Best TMS Clinic page</a>.
                         </div>
                     </div>
                 </div>
@@ -419,15 +419,15 @@ $default_condition = 'Depression';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="depression.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
-                    <a href="tms-adults.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="depression" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Depression Care Guide</a>
+                    <a href="tms-adults" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adult TMS Therapy</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

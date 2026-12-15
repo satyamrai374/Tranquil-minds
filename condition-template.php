@@ -38,17 +38,17 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             '@type' => 'MedicalCondition',
             'name' => $cond['form_condition'],
             'possibleTreatment' => [
-                ['@type' => 'MedicalTherapy', 'name' => 'Psychotherapy', 'url' => 'https://tranquilmindsmentalhealth.com/psychotherapy.php'],
-                ['@type' => 'MedicalTherapy', 'name' => 'Medication Management', 'url' => 'https://tranquilmindsmentalhealth.com/medication-management.php'],
-                ['@type' => 'MedicalTherapy', 'name' => 'Transcranial Magnetic Stimulation (TMS)', 'url' => 'https://tranquilmindsmentalhealth.com/neurostar-tms.php'],
+                ['@type' => 'MedicalTherapy', 'name' => 'Psychotherapy', 'url' => 'https://tranquilmindsmentalhealth.com/psychotherapy'],
+                ['@type' => 'MedicalTherapy', 'name' => 'Medication Management', 'url' => 'https://tranquilmindsmentalhealth.com/medication-management'],
+                ['@type' => 'MedicalTherapy', 'name' => 'Transcranial Magnetic Stimulation (TMS)', 'url' => 'https://tranquilmindsmentalhealth.com/neurostar-tms'],
             ],
         ],
         [
             '@type' => 'BreadcrumbList',
             'itemListElement' => [
                 ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://tranquilmindsmentalhealth.com/'],
-                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Conditions We Treat', 'item' => 'https://tranquilmindsmentalhealth.com/conditions.php'],
-                ['@type' => 'ListItem', 'position' => 3, 'name' => $cond['form_condition'], 'item' => $current_page_url ?? 'https://tranquilmindsmentalhealth.com/conditions.php'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Conditions We Treat', 'item' => 'https://tranquilmindsmentalhealth.com/conditions'],
+                ['@type' => 'ListItem', 'position' => 3, 'name' => $cond['form_condition'], 'item' => $current_page_url ?? 'https://tranquilmindsmentalhealth.com/conditions'],
             ],
         ],
         [
@@ -260,7 +260,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                         </svg>
                     </a>
-                    <a href="about.php"
+                    <a href="about"
                         class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
                         Meet the Full Team
                     </a>
@@ -331,9 +331,9 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             <?php
             // Our three core services — shown on every condition page and interlinked.
             $core_services = [
-                ['t' => 'Neurostar® TMS', 'd' => 'A non-invasive, drug-free therapy that uses gentle magnetic pulses to reactivate the brain circuits involved in mood. FDA-cleared and highly effective.', 'tag' => 'Drug-Free · FDA-Cleared', 'icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'link' => 'neurostar-tms.php'],
-                ['t' => 'Medication Management', 'd' => 'Precise, closely monitored prescribing tailored to your biology, history, and goals — thoughtful care, never guesswork.', 'tag' => 'Personalized Psychiatry', 'icon' => 'M19 7a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h14zm-9 4h4', 'link' => 'medication-management.php'],
-                ['t' => 'Psychotherapy', 'd' => 'Compassionate, evidence-based talk therapy in a safe, judgment-free space that helps you heal the whole person.', 'tag' => 'Whole-Person Care', 'icon' => 'M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z', 'link' => 'psychotherapy.php'],
+                ['t' => 'Neurostar® TMS', 'd' => 'A non-invasive, drug-free therapy that uses gentle magnetic pulses to reactivate the brain circuits involved in mood. FDA-cleared and highly effective.', 'tag' => 'Drug-Free · FDA-Cleared', 'icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'link' => 'neurostar-tms'],
+                ['t' => 'Medication Management', 'd' => 'Precise, closely monitored prescribing tailored to your biology, history, and goals — thoughtful care, never guesswork.', 'tag' => 'Personalized Psychiatry', 'icon' => 'M19 7a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h14zm-9 4h4', 'link' => 'medication-management'],
+                ['t' => 'Psychotherapy', 'd' => 'Compassionate, evidence-based talk therapy in a safe, judgment-free space that helps you heal the whole person.', 'tag' => 'Whole-Person Care', 'icon' => 'M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z', 'link' => 'psychotherapy'],
             ];
             foreach ($core_services as $tr): ?>
                 <div
@@ -404,7 +404,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                             </div>
                         <?php endforeach; ?>
                     </div>
-                    <a href="creyos.php"
+                    <a href="creyos"
                         class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-full font-bold hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-xl transition-all duration-300">
                         Learn About Creyos Testing
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -414,7 +414,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                     </a>
                 </div>
                 <!-- RIGHT: Image -->
-                <a href="creyos.php"
+                <a href="creyos"
                     class="fade-in-section block rounded-[2rem] overflow-hidden shadow-[0_30px_70px_-24px_rgba(42,22,63,0.35)] border border-primary/8 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 group">
                     <img src="<?php echo $cond['creyos']['strip']; ?>" loading="lazy" alt="Creyos cognitive assessment platform"
                         class="w-full h-auto block group-hover:scale-[1.02] transition-transform duration-500">
@@ -519,25 +519,25 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                 <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore
                     Related Conditions &amp; Care</h3>
                 <div class="flex flex-wrap gap-2.5 mt-3">
-                    <a href="conditions.php"
+                    <a href="conditions"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">All
                         Conditions</a>
-                    <a href="depression.php"
+                    <a href="depression"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Depression</a>
-                    <a href="anxiety.php"
+                    <a href="anxiety"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Anxiety</a>
-                    <a href="ocd.php"
+                    <a href="ocd"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">OCD</a>
-                    <a href="adhd.php"
+                    <a href="adhd"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">ADHD
                         / ADD</a>
-                    <a href="insurance.php"
+                    <a href="insurance"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted
                         Insurance</a>
-                    <a href="depression-assessment.php"
+                    <a href="depression-assessment"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min
                         Self-Test</a>
-                    <a href="locations.php"
+                    <a href="locations"
                         class="px-4 py-2 rounded-full bg-[#FAFAFF] border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">68+
                         Areas Served</a>
                 </div>

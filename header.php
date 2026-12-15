@@ -13,8 +13,10 @@ if (!empty($canonical_url)) {
     $script_rel = ltrim(str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? ''), '/');
     if ($script_rel === '' || $script_rel === 'index.php') {
         $tm_canonical_url = 'https://tranquilmindsmentalhealth.com/';
+    } elseif (preg_match('/^(.*\/)?index\.php$/', $script_rel, $m_idx)) {
+        $tm_canonical_url = 'https://tranquilmindsmentalhealth.com/' . ($m_idx[1] ?? '');
     } else {
-        $tm_canonical_url = 'https://tranquilmindsmentalhealth.com/' . preg_replace('/index\.php$/', '', $script_rel);
+        $tm_canonical_url = 'https://tranquilmindsmentalhealth.com/' . preg_replace('/\.php$/', '', $script_rel);
     }
 }
 $tm_extra_head = $extra_head ?? '';
@@ -38,6 +40,13 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
         var s = c === 'granted' ? 'granted' : 'denied';
         gtag('consent', 'default', { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s, wait_for_update: 500 });
       })();
+    </script>
+    <!-- Google Tag Manager (GTM-NHT29255) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NHT29255"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
     </script>
     <?php if (isset($head_start)) { echo $head_start; } ?>
     <meta charset="UTF-8">
@@ -535,22 +544,22 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
             {
               "@type": "MedicalTherapy",
               "name": "NeuroStar® Transcranial Magnetic Stimulation (TMS)",
-              "url": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"
+              "url": "https://tranquilmindsmentalhealth.com/neurostar-tms"
             },
             {
               "@type": "MedicalTherapy",
               "name": "Psychiatric Medication Management",
-              "url": "https://tranquilmindsmentalhealth.com/medication-management.php"
+              "url": "https://tranquilmindsmentalhealth.com/medication-management"
             },
             {
               "@type": "MedicalTherapy",
               "name": "Psychotherapy",
-              "url": "https://tranquilmindsmentalhealth.com/psychotherapy.php"
+              "url": "https://tranquilmindsmentalhealth.com/psychotherapy"
             },
             {
               "@type": "MedicalTest",
               "name": "Creyos Cognitive & ADHD Assessment",
-              "url": "https://tranquilmindsmentalhealth.com/creyos.php"
+              "url": "https://tranquilmindsmentalhealth.com/creyos"
             }
           ],
           "areaServed": [
@@ -621,7 +630,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                 class="hidden lg:flex items-center gap-2 font-medium text-sm tracking-wide text-primary px-4">
 
                 <!-- Home -->
-                <li><a href="<?php echo $base_path; ?>index.php"
+                <li><a href="<?php echo $base_path ?: './'; ?>"
                         class="px-4 py-2 rounded-full hover:bg-primary/5 hover:text-accent transition-all duration-300">Home</a>
                 </li>
 
@@ -642,7 +651,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                         <div class="absolute -top-10 left-0 w-full h-10 bg-transparent"></div>
 
                         <div class="grid grid-cols-1">
-                            <a href="<?php echo $base_path; ?>about.php"
+                            <a href="<?php echo $base_path; ?>about"
                                 class="flex items-center gap-4 p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <div
                                     class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover/item:bg-accent group-hover/item:text-white transition-colors">
@@ -657,7 +666,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                     <span class="text-xs text-gray-400">Our story & mission</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>about.php#team"
+                            <a href="<?php echo $base_path; ?>about#team"
                                 class="flex items-center gap-4 p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <div
                                     class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover/item:bg-accent group-hover/item:text-white transition-colors">
@@ -697,7 +706,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                 <h4 class="px-4 text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Clinical
                                     Services</h4>
 
-                                <a href="<?php echo $base_path; ?>neurostar-tms.php"
+                                <a href="<?php echo $base_path; ?>neurostar-tms"
                                     class="group/item flex items-center justify-between p-4 rounded-3xl bg-primary/5 hover:bg-primary text-primary hover:text-white transition-all duration-300">
                                     <span class="font-semibold text-base">Neurostar® TMS</span>
                                     <svg class="w-5 h-5 opacity-0 group-hover/item:opacity-100 -translate-x-2 group-hover/item:translate-x-0 transition-all"
@@ -706,7 +715,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                             d="M9 5l7 7-7 7"></path>
                                     </svg>
                                 </a>
-                                <a href="<?php echo $base_path; ?>medication-management.php"
+                                <a href="<?php echo $base_path; ?>medication-management"
                                     class="group/item flex items-center justify-between p-4 rounded-3xl bg-transparent hover:bg-primary text-gray-600 hover:text-white transition-all duration-300">
                                     <span class="font-semibold text-base">Medication Management</span>
                                     <svg class="w-5 h-5 opacity-0 group-hover/item:opacity-100 -translate-x-2 group-hover/item:translate-x-0 transition-all"
@@ -715,7 +724,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                             d="M9 5l7 7-7 7"></path>
                                     </svg>
                                 </a>
-                                <a href="<?php echo $base_path; ?>psychotherapy.php"
+                                <a href="<?php echo $base_path; ?>psychotherapy"
                                     class="group/item flex items-center justify-between p-4 rounded-3xl bg-transparent hover:bg-primary text-gray-600 hover:text-white transition-all duration-300">
                                     <span class="font-semibold text-base">Psychotherapy</span>
                                     <svg class="w-5 h-5 opacity-0 group-hover/item:opacity-100 -translate-x-2 group-hover/item:translate-x-0 transition-all"
@@ -747,7 +756,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         health care.
                                         Non-invasive, drug-free, and effective.
                                     </p>
-                                    <a href="<?php echo $base_path; ?>neurostar-tms.php"
+                                    <a href="<?php echo $base_path; ?>neurostar-tms"
                                         class="inline-flex items-center gap-3 px-8 py-4 bg-white text-primary rounded-full font-bold hover:gap-5 transition-all duration-300">
                                         Explore Neurostar® TMS
                                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -777,7 +786,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                         <div class="absolute -top-10 left-0 w-full h-10 bg-transparent"></div>
 
                         <div class="grid grid-cols-1">
-                            <a href="<?php echo $base_path; ?>what-is-tms-therapy.php"
+                            <a href="<?php echo $base_path; ?>what-is-tms-therapy"
                                 class="flex items-center gap-4 p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover/item:bg-accent group-hover/item:text-white transition-colors">
                                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
@@ -787,7 +796,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                     <span class="text-xs text-gray-400">The science &amp; how it works</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-adolescents.php"
+                            <a href="<?php echo $base_path; ?>tms-adolescents"
                                 class="flex items-center gap-4 p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover/item:bg-accent group-hover/item:text-white transition-colors">
                                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z M12 14l6.16-3.42a12 12 0 01.84 4.42c0 1.657-3.134 3-7 3s-7-1.343-7-3a12 12 0 01.84-4.42L12 14z"></path></svg>
@@ -797,7 +806,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                     <span class="text-xs text-gray-400">Ages 15+</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-adults.php"
+                            <a href="<?php echo $base_path; ?>tms-adults"
                                 class="flex items-center gap-4 p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover/item:bg-accent group-hover/item:text-white transition-colors">
                                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
@@ -838,7 +847,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         Evidence-based treatments tailored to your unique brain and biology.
                                     </p>
                                 </div>
-                                <a href="<?php echo $base_path; ?>conditions.php" class="group/link flex items-center gap-2 text-accent font-bold text-sm">
+                                <a href="<?php echo $base_path; ?>conditions" class="group/link flex items-center gap-2 text-accent font-bold text-sm">
                                     <span
                                         class="border-b border-accent/30 group-hover/link:border-accent transition-colors">View
                                         All Conditions</span>
@@ -859,27 +868,27 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                     'label' => 'Mood Disorders',
                                     'icon'  => 'M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
                                     'items' => [
-                                        ['Depression', 'depression.php', 'Major Depressive Disorder'],
-                                        ['Treatment-Resistant Depression', 'treatment-resistant-depression.php', 'When antidepressants haven&rsquo;t worked'],
-                                        ['Bipolar Disorder', 'bipolar.php', 'Mood stabilization &amp; support'],
+                                        ['Depression', 'depression', 'Major Depressive Disorder'],
+                                        ['Treatment-Resistant Depression', 'treatment-resistant-depression', 'When antidepressants haven&rsquo;t worked'],
+                                        ['Bipolar Disorder', 'bipolar', 'Mood stabilization &amp; support'],
                                     ],
                                 ],
                                 [
                                     'label' => 'Anxiety &amp; Trauma',
                                     'icon'  => 'M13 10V3L4 14h7v7l9-11h-7z',
                                     'items' => [
-                                        ['Anxiety', 'anxiety.php', 'Generalized &amp; Social Anxiety'],
-                                        ['OCD', 'ocd.php', 'Obsessive-Compulsive Disorder'],
-                                        ['PTSD', 'ptsd.php', 'Post-Traumatic Stress recovery'],
+                                        ['Anxiety', 'anxiety', 'Generalized &amp; Social Anxiety'],
+                                        ['OCD', 'ocd', 'Obsessive-Compulsive Disorder'],
+                                        ['PTSD', 'ptsd', 'Post-Traumatic Stress recovery'],
                                     ],
                                 ],
                                 [
                                     'label' => 'Focus &amp; Wellness',
                                     'icon'  => 'M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z',
                                     'items' => [
-                                        ['ADHD / ADD', 'adhd.php', 'Focus &amp; cognitive enhancement'],
-                                        ['Adolescent Mental Health', 'adolescent-mental-health.php', 'Specialized teen &amp; family support'],
-                                        ['Sleep Disorders', 'sleep-disorders.php', 'Restoring restful sleep'],
+                                        ['ADHD / ADD', 'adhd', 'Focus &amp; cognitive enhancement'],
+                                        ['Adolescent Mental Health', 'adolescent-mental-health', 'Specialized teen &amp; family support'],
+                                        ['Sleep Disorders', 'sleep-disorders', 'Restoring restful sleep'],
                                     ],
                                 ],
                             ];
@@ -933,56 +942,56 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                         <div class="absolute -top-10 left-0 w-full h-10 bg-transparent"></div>
 
                         <div class="p-2 border-b border-primary/5 mb-1">
-                            <a href="<?php echo $base_path; ?>locations.php" class="flex items-center justify-between font-bold text-sm text-primary hover:text-accent transition-colors">
+                            <a href="<?php echo $base_path; ?>locations" class="flex items-center justify-between font-bold text-sm text-primary hover:text-accent transition-colors">
                                 <span>All Service Areas</span>
                                 <span class="text-xs text-accent">View Hub &rarr;</span>
                             </a>
                         </div>
 
                         <div class="grid grid-cols-1 divide-y divide-primary/5 max-h-[360px] overflow-y-auto">
-                            <a href="<?php echo $base_path; ?>tms-therapy-near-me.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-near-me"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">TMS Therapy Near Me</span>
                                     <span class="text-[11px] text-gray-400">Clinic finder &amp; radius guide</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-therapy-buffalo-mn.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-buffalo-mn"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">Buffalo, MN</span>
                                     <span class="text-[11px] text-gray-400">10 mins via MN-25 N</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-therapy-elk-river-mn.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-elk-river-mn"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">Elk River, MN</span>
                                     <span class="text-[11px] text-gray-400">15 mins via US-10 W</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-therapy-big-lake-mn.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-big-lake-mn"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">Big Lake, MN</span>
                                     <span class="text-[11px] text-gray-400">5 mins across river bridge</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-therapy-st-michael-albertville-mn.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-st-michael-albertville-mn"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">STMA (St. Michael &amp; Albertville)</span>
                                     <span class="text-[11px] text-gray-400">10 mins west on I-94</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-therapy-maple-grove-mn.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-maple-grove-mn"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">Maple Grove, MN</span>
                                     <span class="text-[11px] text-gray-400">20 mins west on I-94</span>
                                 </div>
                             </a>
-                            <a href="<?php echo $base_path; ?>tms-therapy-st-cloud-mn.php"
+                            <a href="<?php echo $base_path; ?>tms-therapy-st-cloud-mn"
                                 class="flex items-center justify-between p-3 rounded-xl hover:bg-primary/5 transition-colors group/item">
                                 <div>
                                     <span class="block text-sm font-bold text-primary group-hover/item:text-accent transition-colors">St. Cloud, MN</span>
@@ -1009,7 +1018,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                         <div class="absolute -top-10 left-0 w-full h-10 bg-transparent"></div>
 
                         <div class="grid grid-cols-1">
-                            <a href="<?php echo $base_path; ?>testimonials.php"
+                            <a href="<?php echo $base_path; ?>testimonials"
                                 class="flex items-center justify-between p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <span class="font-bold text-primary">Testimonials</span>
                                 <svg class="w-4 h-4 text-gray-300 group-hover/item:text-accent transition-colors"
@@ -1027,7 +1036,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         d="M9 5l7 7-7 7"></path>
                                 </svg>
                             </a>
-                            <a href="<?php echo $base_path; ?>depression-assessment.php"
+                            <a href="<?php echo $base_path; ?>depression-assessment"
                                 class="flex items-center justify-between p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <span class="font-bold text-primary">Depression Self-Test</span>
                                 <svg class="w-4 h-4 text-gray-300 group-hover/item:text-accent transition-colors"
@@ -1036,7 +1045,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         d="M9 5l7 7-7 7"></path>
                                 </svg>
                             </a>
-                            <a href="<?php echo $base_path; ?>faq.php"
+                            <a href="<?php echo $base_path; ?>faq"
                                 class="flex items-center justify-between p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <span class="font-bold text-primary">Global FAQ</span>
                                 <svg class="w-4 h-4 text-gray-300 group-hover/item:text-accent transition-colors"
@@ -1045,7 +1054,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         d="M9 5l7 7-7 7"></path>
                                 </svg>
                             </a>
-                            <a href="<?php echo $base_path; ?>creyos.php"
+                            <a href="<?php echo $base_path; ?>creyos"
                                 class="flex items-center justify-between p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <span class="font-bold text-primary">Cognitive Testing</span>
                                 <svg class="w-4 h-4 text-gray-300 group-hover/item:text-accent transition-colors"
@@ -1054,7 +1063,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                                         d="M9 5l7 7-7 7"></path>
                                 </svg>
                             </a>
-                            <a href="<?php echo $base_path; ?>insurance.php"
+                            <a href="<?php echo $base_path; ?>insurance"
                                 class="flex items-center justify-between p-4 rounded-2xl hover:bg-white/60 transition-colors group/item">
                                 <span class="font-bold text-primary">Insurance</span>
                                 <svg class="w-4 h-4 text-gray-300 group-hover/item:text-accent transition-colors"
@@ -1069,7 +1078,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
             </ul>
 
             <!-- Book Now Button -->
-            <a href="<?php echo empty($hide_contact) ? '#contact' : $base_path . 'contact.php'; ?>" id="nav-cta"
+            <a href="<?php echo empty($hide_contact) ? '#contact' : $base_path . 'contact'; ?>" id="nav-cta"
                 class="px-5 py-2.5 bg-primary text-white rounded-full font-bold hover:bg-accent transition-all text-sm duration-300 shadow-md flex items-center gap-2 ml-2 hover:scale-105 active:scale-95 whitespace-nowrap">
                 <span>Free Consult</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1097,7 +1106,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
 
             <!-- Menu Bar: brand + close. Fixed inside the overlay so it stays put while the menu scrolls. -->
             <div class="fixed top-6 left-8 right-6 z-50 flex items-center justify-between gap-4">
-                <a href="<?php echo $base_path; ?>index.php" class="flex items-center gap-2.5 group/brand">
+                <a href="<?php echo $base_path ?: './'; ?>" class="flex items-center gap-2.5 group/brand">
                     <img src="<?php echo $base_path; ?>assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health"
                         class="h-10 w-auto object-contain filter brightness-0 invert">
                     <span class="font-heading text-white text-lg tracking-wide group-hover/brand:text-accent-light transition-colors">Tranquil
@@ -1129,37 +1138,37 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
             // lists cannot drift apart.
             $nav_mobile_sections = [
                 'About' => [
-                    ['About Us', 'about.php', 'Our story &amp; mission'],
-                    ['Our Team', 'about.php#team', 'Meet the experts'],
+                    ['About Us', 'about', 'Our story &amp; mission'],
+                    ['Our Team', 'about#team', 'Meet the experts'],
                 ],
                 'Services' => [
-                    ['Neurostar&reg; TMS', 'neurostar-tms.php', ''],
-                    ['Medication Management', 'medication-management.php', ''],
-                    ['Psychotherapy', 'psychotherapy.php', ''],
+                    ['Neurostar&reg; TMS', 'neurostar-tms', ''],
+                    ['Medication Management', 'medication-management', ''],
+                    ['Psychotherapy', 'psychotherapy', ''],
                 ],
                 'TMS Therapy' => [
-                    ['What Is TMS Therapy?', 'what-is-tms-therapy.php', 'The science &amp; how it works'],
-                    ['TMS for Adolescents', 'tms-adolescents.php', 'Ages 15+'],
-                    ['TMS for Adults', 'tms-adults.php', 'Depression, anxiety &amp; OCD'],
+                    ['What Is TMS Therapy?', 'what-is-tms-therapy', 'The science &amp; how it works'],
+                    ['TMS for Adolescents', 'tms-adolescents', 'Ages 15+'],
+                    ['TMS for Adults', 'tms-adults', 'Depression, anxiety &amp; OCD'],
                 ],
                 'Locations' => [
-                    ['All Service Areas & Locations', 'locations.php', 'Master community directory'],
-                    ['TMS Therapy Near Me', 'tms-therapy-near-me.php', 'Local clinic finder & radius guide'],
-                    ['Buffalo, MN', 'tms-therapy-buffalo-mn.php', '10 mins away via MN-25 N'],
-                    ['Elk River, MN', 'tms-therapy-elk-river-mn.php', '15 mins away via US-10 W'],
-                    ['Big Lake, MN', 'tms-therapy-big-lake-mn.php', '5 mins across river bridge'],
-                    ['St. Michael & Albertville', 'tms-therapy-st-michael-albertville-mn.php', '10 mins west on I-94'],
-                    ['Maple Grove, MN', 'tms-therapy-maple-grove-mn.php', '20 mins west on I-94'],
-                    ['St. Cloud, MN', 'tms-therapy-st-cloud-mn.php', '24 mins southeast on I-94'],
+                    ['All Service Areas & Locations', 'locations', 'Master community directory'],
+                    ['TMS Therapy Near Me', 'tms-therapy-near-me', 'Local clinic finder & radius guide'],
+                    ['Buffalo, MN', 'tms-therapy-buffalo-mn', '10 mins away via MN-25 N'],
+                    ['Elk River, MN', 'tms-therapy-elk-river-mn', '15 mins away via US-10 W'],
+                    ['Big Lake, MN', 'tms-therapy-big-lake-mn', '5 mins across river bridge'],
+                    ['St. Michael & Albertville', 'tms-therapy-st-michael-albertville-mn', '10 mins west on I-94'],
+                    ['Maple Grove, MN', 'tms-therapy-maple-grove-mn', '20 mins west on I-94'],
+                    ['St. Cloud, MN', 'tms-therapy-st-cloud-mn', '24 mins southeast on I-94'],
                 ],
             ];
             $nav_mobile_resources = [
-                ['Testimonials', 'testimonials.php'],
+                ['Testimonials', 'testimonials'],
                 ['Our Blog', 'blog/'],
-                ['Depression Self-Test', 'depression-assessment.php'],
-                ['Global FAQ', 'faq.php'],
-                ['Cognitive Testing', 'creyos.php'],
-                ['Insurance', 'insurance.php'],
+                ['Depression Self-Test', 'depression-assessment'],
+                ['Global FAQ', 'faq'],
+                ['Cognitive Testing', 'creyos'],
+                ['Insurance', 'insurance'],
             ];
             $nav_delay = 100;
             $nav_next_delay = function () use (&$nav_delay) { $d = $nav_delay; $nav_delay += 60; return $d; };
@@ -1173,7 +1182,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
             <div class="flex flex-col divide-y divide-white/10 border-y border-white/10">
 
                 <!-- Home -->
-                <a href="<?php echo $base_path; ?>index.php" class="<?php echo $nav_top_class; ?>"
+                <a href="<?php echo $base_path ?: './'; ?>" class="<?php echo $nav_top_class; ?>"
                     style="transition-delay: <?php echo $nav_next_delay(); ?>ms;">Home</a>
 
                 <?php foreach ($nav_mobile_sections as $label => $items): ?>
@@ -1217,7 +1226,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
                             <?php endforeach; ?>
                         </div>
                         <?php endforeach; ?>
-                        <a href="<?php echo $base_path; ?>conditions.php"
+                        <a href="<?php echo $base_path; ?>conditions"
                             class="inline-flex items-center gap-2 text-accent font-bold text-sm hover:text-accent-light transition-colors">
                             View All Conditions
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1245,7 +1254,7 @@ $tm_og_image      = $og_image ?? 'https://tranquilmindsmentalhealth.com/assets/h
             </div>
 
             <!-- Consult CTA (mirrors the desktop pill button) -->
-            <a href="<?php echo $base_path; ?>contact.php"
+            <a href="<?php echo $base_path; ?>contact"
                 class="mobile-link opacity-0 translate-y-8 transition-all duration-300 mt-8 flex items-center justify-center gap-2 w-full py-4 bg-accent text-white rounded-full font-bold hover:bg-accent-light"
                 style="transition-delay: <?php echo $nav_next_delay(); ?>ms;">
                 Consult

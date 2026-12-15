@@ -573,7 +573,7 @@ $page_schema = '
         <div class="flex flex-wrap gap-6 justify-center max-w-6xl mx-auto">
 
             <!-- Depression -->
-            <a href="depression.php"
+            <a href="depression"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between">
                 <div>
                     <div class="h-40 md:h-48 w-full rounded-2xl overflow-hidden mb-4 relative">
@@ -603,7 +603,7 @@ $page_schema = '
             </a>
 
             <!-- Anxiety -->
-            <a href="anxiety.php"
+            <a href="anxiety"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 50ms;">
                 <div>
@@ -634,7 +634,7 @@ $page_schema = '
             </a>
 
             <!-- ADHD / ADD -->
-            <a href="adhd.php"
+            <a href="adhd"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 100ms;">
                 <div>
@@ -665,7 +665,7 @@ $page_schema = '
             </a>
 
             <!-- PTSD -->
-            <a href="ptsd.php"
+            <a href="ptsd"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 150ms;">
                 <div>
@@ -696,7 +696,7 @@ $page_schema = '
             </a>
 
             <!-- OCD -->
-            <a href="ocd.php"
+            <a href="ocd"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 200ms;">
                 <div>
@@ -727,7 +727,7 @@ $page_schema = '
             </a>
 
             <!-- Bipolar Disorder -->
-            <a href="bipolar.php"
+            <a href="bipolar"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 250ms;">
                 <div>
@@ -758,7 +758,7 @@ $page_schema = '
             </a>
 
             <!-- Sleep Disorders -->
-            <a href="sleep-disorders.php"
+            <a href="sleep-disorders"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 300ms;">
                 <div>
@@ -789,7 +789,7 @@ $page_schema = '
             </a>
 
             <!-- Chronic Pain -->
-            <a href="chronic-pain.php"
+            <a href="chronic-pain"
                 class="group border border-primary/5 fade-in-section w-[calc(50%-0.75rem)] md:w-[calc(50%-1.5rem)] lg:w-[calc(33.333%-1.5rem)] bg-white/70 backdrop-blur-md rounded-[2rem] p-4 hover:bg-white hover:shadow-2xl hover:-translate-y-2 hover:border-accent/30 transition-all duration-500 flex flex-col justify-between"
                 style="transition-delay: 350ms;">
                 <div>
@@ -1470,7 +1470,7 @@ $page_schema = '
                     Take our free, 2-minute PHQ-9 depression self-assessment. Scan the code or tap the button to begin —
                     no sign-up, no pressure.
                 </p>
-                <a href="depression-assessment.php"
+                <a href="depression-assessment"
                     class="inline-flex items-center gap-2 mt-6 px-7 py-3.5 bg-accent text-white rounded-full font-bold text-base hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_30px_rgba(140,120,190,0.5)] transition-all duration-300">
                     Take the Assessment
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1480,7 +1480,7 @@ $page_schema = '
                 </a>
             </div>
             <!-- QR Block -->
-            <a href="depression-assessment.php" class="flex-shrink-0 flex flex-col items-center group">
+            <a href="depression-assessment" class="flex-shrink-0 flex flex-col items-center group">
                 <div
                     class="bg-white rounded-2xl p-4 shadow-2xl group-hover:-translate-y-1 transition-transform duration-300">
                     <img src="assets/QR/phq-form.png" alt="QR code for the free PHQ-9 depression self-assessment"
@@ -1606,7 +1606,7 @@ $page_schema = '
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
             </a>
-            <a href="insurance.php"
+            <a href="insurance"
                 class="inline-flex items-center gap-2 px-8 py-3 bg-white border border-primary/20 text-primary rounded-full font-bold text-sm hover:border-accent hover:text-accent transition-all">
                 View Insurance &amp; Coverage Guide
             </a>
@@ -1628,7 +1628,7 @@ $page_schema = '
                         Psychiatric Care &amp; NeuroStar® TMS in Monticello, MN
                     </h2>
                     <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
-                        <strong>Tranquil Minds Mental Health</strong> is an outpatient psychiatric clinic at 154 East Broadway Street, Suite 2, Monticello, MN 55362, led by board-certified Psychiatric Nurse Practitioner <strong>Roxanne DoBrava, APRN-CNP, PMHNP-BC</strong>. We specialize in FDA-cleared <a href="neurostar-tms.php" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a> (83% response rate, 62% remission rate), personalized <a href="medication-management.php" class="text-accent font-semibold hover:underline">medication management</a>, <a href="psychotherapy.php" class="text-accent font-semibold hover:underline">psychotherapy</a>, and objective <a href="creyos.php" class="text-accent font-semibold hover:underline">Creyos cognitive testing</a> for adults and adolescents (ages 15+).
+                        <strong>Tranquil Minds Mental Health</strong> is an outpatient psychiatric clinic at 154 East Broadway Street, Suite 2, Monticello, MN 55362, led by board-certified Psychiatric Nurse Practitioner <strong>Roxanne DoBrava, APRN-CNP, PMHNP-BC</strong>. We specialize in FDA-cleared <a href="neurostar-tms" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a> (83% response rate, 62% remission rate), personalized <a href="medication-management" class="text-accent font-semibold hover:underline">medication management</a>, <a href="psychotherapy" class="text-accent font-semibold hover:underline">psychotherapy</a>, and objective <a href="creyos" class="text-accent font-semibold hover:underline">Creyos cognitive testing</a> for adults and adolescents (ages 15+).
                     </p>
                     <div class="grid sm:grid-cols-3 gap-3 text-xs text-gray-600 pt-3 border-t border-primary/10">
                         <div><strong class="text-primary block">Hours &amp; Parking:</strong> Mon–Fri 9 AM–6 PM · Free door-side parking</div>
@@ -1639,13 +1639,13 @@ $page_schema = '
                 <div class="lg:col-span-5 bg-[#FAFAFF] rounded-2xl p-6 border border-primary/8">
                     <div class="text-xs font-bold uppercase tracking-widest text-primary/60 mb-3">Quick Pathways &amp; Resources</div>
                     <div class="grid grid-cols-2 gap-2.5 text-xs font-bold">
-                        <a href="neurostar-tms.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS &rarr;</a>
-                        <a href="what-is-tms-therapy.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">What Is TMS? &rarr;</a>
-                        <a href="medication-management.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Medication Mgmt &rarr;</a>
-                        <a href="psychotherapy.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy &rarr;</a>
-                        <a href="conditions.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">All Conditions &rarr;</a>
-                        <a href="locations.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">68+ Areas Served &rarr;</a>
-                        <a href="depression-assessment.php" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test &rarr;</a>
+                        <a href="neurostar-tms" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS &rarr;</a>
+                        <a href="what-is-tms-therapy" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">What Is TMS? &rarr;</a>
+                        <a href="medication-management" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Medication Mgmt &rarr;</a>
+                        <a href="psychotherapy" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy &rarr;</a>
+                        <a href="conditions" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">All Conditions &rarr;</a>
+                        <a href="locations" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">68+ Areas Served &rarr;</a>
+                        <a href="depression-assessment" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">PHQ-9 Self-Test &rarr;</a>
                         <a href="blog/" class="px-3.5 py-2.5 bg-white rounded-xl border border-primary/10 text-primary hover:border-accent hover:text-accent transition-colors">Clinical Blog &rarr;</a>
                     </div>
                 </div>

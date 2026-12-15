@@ -18,7 +18,7 @@ $page_schema = '
     {
       "@type": "MedicalTest",
       "name": "Creyos Objective Cognitive & ADHD Assessment",
-      "url": "https://tranquilmindsmentalhealth.com/creyos.php",
+      "url": "https://tranquilmindsmentalhealth.com/creyos",
       "usesDevice": {"@type": "MedicalDevice", "name": "Creyos Digital Cognitive Assessment Platform"},
       "usedToDiagnose": ["Attention-Deficit/Hyperactivity Disorder (ADHD)", "Cognitive Impairment", "Executive Dysfunction"]
     },
@@ -26,7 +26,7 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Creyos Cognitive Testing", "item": "https://tranquilmindsmentalhealth.com/creyos.php"}
+        {"@type": "ListItem", "position": 2, "name": "Creyos Cognitive Testing", "item": "https://tranquilmindsmentalhealth.com/creyos"}
       ]
     },
     {
@@ -295,7 +295,7 @@ $page_schema = '
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 <?php
                 $uses = [
-                    ['t' => 'ADHD Assessment', 'd' => 'Objective data on attention and executive function to support an accurate ADHD diagnosis.', 'icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'link' => 'adhd.php'],
+                    ['t' => 'ADHD Assessment', 'd' => 'Objective data on attention and executive function to support an accurate ADHD diagnosis.', 'icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'link' => 'adhd'],
                     ['t' => 'Cognitive Health', 'd' => 'A clear baseline of your brain health that we can measure and monitor over time.', 'icon' => 'M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z', 'link' => '#contact'],
                     ['t' => 'Mental Health Context', 'd' => 'Insight into how mood, focus, and thinking connect — informing your whole-person care.', 'icon' => 'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z', 'link' => '#contact'],
                     ['t' => 'Progress Monitoring', 'd' => 'Re-testing over time shows real change — so we can see how well treatment is working.', 'icon' => 'M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15', 'link' => '#contact'],
@@ -396,7 +396,7 @@ $page_schema = '
                             Book with Roxanne
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                         </a>
-                        <a href="adhd.php" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
+                        <a href="adhd" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
                             Explore ADHD Care
                         </a>
                     </div>
@@ -452,11 +452,11 @@ $page_schema = '
                     <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore Related Care</h3>
                     <p class="text-sm text-gray-500 mb-4">See how Creyos cognitive data informs ADHD evaluations, medication plans, and depression care:</p>
                     <div class="flex flex-wrap gap-2.5">
-                        <a href="adhd.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">ADHD / ADD Treatment</a>
-                        <a href="medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medication Management</a>
-                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
-                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
-                        <a href="insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
+                        <a href="adhd" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">ADHD / ADD Treatment</a>
+                        <a href="medication-management" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medication Management</a>
+                        <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Therapy</a>
+                        <a href="depression-assessment" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                        <a href="insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance</a>
                     </div>
                 </div>
             </div>

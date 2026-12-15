@@ -31,7 +31,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
         [
             '@type' => 'MedicalTherapy',
             'name' => 'Transcranial Magnetic Stimulation (TMS Therapy)',
-            'url' => 'https://tranquilmindsmentalhealth.com/what-is-tms-therapy.php',
+            'url' => 'https://tranquilmindsmentalhealth.com/what-is-tms-therapy',
             'relevantSpecialty' => ['@type' => 'MedicalSpecialty', 'name' => 'Psychiatric'],
             'provider' => ['@id' => 'https://tranquilmindsmentalhealth.com/#clinic'],
         ],
@@ -39,8 +39,8 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             '@type' => 'BreadcrumbList',
             'itemListElement' => [
                 ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://tranquilmindsmentalhealth.com/'],
-                ['@type' => 'ListItem', 'position' => 2, 'name' => 'NeuroStar® TMS', 'item' => 'https://tranquilmindsmentalhealth.com/neurostar-tms.php'],
-                ['@type' => 'ListItem', 'position' => 3, 'name' => 'What Is TMS Therapy?', 'item' => 'https://tranquilmindsmentalhealth.com/what-is-tms-therapy.php'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'NeuroStar® TMS', 'item' => 'https://tranquilmindsmentalhealth.com/neurostar-tms'],
+                ['@type' => 'ListItem', 'position' => 3, 'name' => 'What Is TMS Therapy?', 'item' => 'https://tranquilmindsmentalhealth.com/what-is-tms-therapy'],
             ],
         ],
         [
@@ -414,13 +414,13 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                 <div class="mt-12 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-7 fade-in-section">
                     <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Explore TMS Programs &amp; Guides</h3>
                     <div class="flex flex-wrap gap-2.5 mt-3">
-                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Overview</a>
-                        <a href="tms-adults.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS for Adults</a>
-                        <a href="tms-adolescents.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS for Teens (15+)</a>
-                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage Guide</a>
-                        <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How NeuroStar TMS Works</a>
-                        <a href="blog/is-neurostar-tms-therapy-safe.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS Safety Profile</a>
-                        <a href="depression-assessment.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
+                        <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Overview</a>
+                        <a href="tms-adults" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS for Adults</a>
+                        <a href="tms-adolescents" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS for Teens (15+)</a>
+                        <a href="insurance-covered-tms-therapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage Guide</a>
+                        <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How NeuroStar TMS Works</a>
+                        <a href="blog/is-neurostar-tms-therapy-safe" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">TMS Safety Profile</a>
+                        <a href="depression-assessment" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">2-Min PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -444,7 +444,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4 flex-shrink-0">
                         <a href="#contact" class="px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300 text-center whitespace-nowrap">Book Free Consultation</a>
-                        <a href="neurostar-tms.php" class="px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2 whitespace-nowrap">Explore Neurostar® TMS</a>
+                        <a href="neurostar-tms" class="px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2 whitespace-nowrap">Explore Neurostar® TMS</a>
                     </div>
                 </div>
             </div>

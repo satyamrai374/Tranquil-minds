@@ -6,7 +6,7 @@ $page_description = "Is psychotherapy covered by insurance? Usually, yes. Learn 
 $hero_title       = 'Is Psychotherapy Covered by Insurance?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">What Patients Should Know.</span>';
 $hero_subtitle    = 'A clear, patient-friendly guide to how health insurance pays for talk therapy, what you can expect to pay, and how to check your mental health benefits before your first session.';
 $hero_badge       = 'November 9, 2026 · 9 min read · Psychotherapy &amp; Insurance';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 9, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 9, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -75,7 +75,7 @@ HTML;
                         <strong>Psychotherapy, often called talk therapy, is a structured, evidence-based treatment in which a licensed mental health professional helps you understand and change the thoughts, emotions, and behaviors that cause distress.</strong> Unlike a casual conversation, therapy follows a clear treatment plan with specific goals, and it uses techniques that research has shown to work. You can read a general overview on <a href="https://en.wikipedia.org/wiki/Psychotherapy" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">Wikipedia's Psychotherapy page</a>.
                     </p>
                     <p>
-                        Psychotherapy is one of the most widely used and well-studied treatments in mental health care. It can be used on its own or alongside <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a>, and it helps people of all ages, from teens to older adults.
+                        Psychotherapy is one of the most widely used and well-studied treatments in mental health care. It can be used on its own or alongside <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a>, and it helps people of all ages, from teens to older adults.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">How Psychotherapy Works</h3>
@@ -91,7 +91,7 @@ HTML;
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Conditions Psychotherapy Commonly Treats</h3>
                     <p>
-                        Psychotherapy is a first-line treatment for many conditions, including <a href="../depression.php" class="text-accent underline hover:text-accent-light">depression</a>, <a href="../anxiety.php" class="text-accent underline hover:text-accent-light">anxiety disorders</a>, <a href="../ptsd.php" class="text-accent underline hover:text-accent-light">PTSD</a>, <a href="../ocd.php" class="text-accent underline hover:text-accent-light">OCD</a>, <a href="../bipolar.php" class="text-accent underline hover:text-accent-light">bipolar disorder</a> (alongside medication), <a href="../adhd.php" class="text-accent underline hover:text-accent-light">ADHD</a>, <a href="../postpartum-depression.php" class="text-accent underline hover:text-accent-light">postpartum depression</a>, and <a href="../sleep-disorders.php" class="text-accent underline hover:text-accent-light">sleep problems</a>. Because these are recognized medical diagnoses, therapy to treat them is the kind of care insurance is designed to cover.
+                        Psychotherapy is a first-line treatment for many conditions, including <a href="../depression" class="text-accent underline hover:text-accent-light">depression</a>, <a href="../anxiety" class="text-accent underline hover:text-accent-light">anxiety disorders</a>, <a href="../ptsd" class="text-accent underline hover:text-accent-light">PTSD</a>, <a href="../ocd" class="text-accent underline hover:text-accent-light">OCD</a>, <a href="../bipolar" class="text-accent underline hover:text-accent-light">bipolar disorder</a> (alongside medication), <a href="../adhd" class="text-accent underline hover:text-accent-light">ADHD</a>, <a href="../postpartum-depression" class="text-accent underline hover:text-accent-light">postpartum depression</a>, and <a href="../sleep-disorders" class="text-accent underline hover:text-accent-light">sleep problems</a>. Because these are recognized medical diagnoses, therapy to treat them is the kind of care insurance is designed to cover.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Who Provides Psychotherapy?</h3>
@@ -216,7 +216,7 @@ HTML;
                         </table>
                     </div>
                     <p class="text-sm text-gray-500 italic mb-6">
-                        *Costs vary by plan. For a detailed look at public programs, see our guides on <a href="does-medicaid-cover-psychotherapy.php" class="text-accent underline hover:text-accent-light">whether Medicaid covers psychotherapy</a> and <a href="is-tms-therapy-covered-by-medicare.php" class="text-accent underline hover:text-accent-light">Medicare coverage for mental health treatment</a>.
+                        *Costs vary by plan. For a detailed look at public programs, see our guides on <a href="does-medicaid-cover-psychotherapy" class="text-accent underline hover:text-accent-light">whether Medicaid covers psychotherapy</a> and <a href="is-tms-therapy-covered-by-medicare" class="text-accent underline hover:text-accent-light">Medicare coverage for mental health treatment</a>.
                     </p>
 
                     <!-- Section 4 -->
@@ -268,8 +268,8 @@ HTML;
                         <div class="md:col-span-2 bg-gradient-to-br from-primary to-primary/90 p-8 md:p-10 flex flex-col justify-center gap-4 text-center relative overflow-hidden">
                             <div class="absolute top-0 right-0 w-[180px] h-[180px] bg-accent/30 rounded-full blur-[60px] pointer-events-none"></div>
                             <p class="text-white/90 text-lg font-semibold relative z-10">Ready to start therapy?</p>
-                            <a href="../contact.php" class="relative z-10 inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300">Book Free Consultation</a>
-                            <a href="../insurance.php" class="relative z-10 inline-block px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300">See Accepted Plans</a>
+                            <a href="../contact" class="relative z-10 inline-block px-7 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 transition-all duration-300">Book Free Consultation</a>
+                            <a href="../insurance" class="relative z-10 inline-block px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300">See Accepted Plans</a>
                         </div>
                     </div>
 
@@ -342,9 +342,9 @@ HTML;
                         Therapy works well on its own for many people, and it often works even better as part of a broader plan. Most insurance plans also cover:
                     </p>
                     <ul class="list-disc pl-5 mb-6 space-y-2">
-                        <li><strong>Psychiatric evaluation and <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a></strong> with a psychiatric nurse practitioner or psychiatrist.</li>
-                        <li><strong><a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar&reg; TMS therapy</a></strong> for <a href="../treatment-resistant-depression.php" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, usually with prior authorization. See our <a href="tms-cost-insurance.php" class="text-accent underline hover:text-accent-light">TMS cost with insurance guide</a>.</li>
-                        <li><strong><a href="../creyos.php" class="text-accent underline hover:text-accent-light">Cognitive testing</a></strong> when memory, attention, or focus concerns need evaluation.</li>
+                        <li><strong>Psychiatric evaluation and <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a></strong> with a psychiatric nurse practitioner or psychiatrist.</li>
+                        <li><strong><a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar&reg; TMS therapy</a></strong> for <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, usually with prior authorization. See our <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">TMS cost with insurance guide</a>.</li>
+                        <li><strong><a href="../creyos" class="text-accent underline hover:text-accent-light">Cognitive testing</a></strong> when memory, attention, or focus concerns need evaluation.</li>
                     </ul>
 
                     <!-- FAQs -->
@@ -485,7 +485,7 @@ HTML;
                         So, is psychotherapy covered by insurance? For most patients, yes. Federal parity laws, the ACA, Medicare, and Medicaid all protect access to mental health care. Your out-of-pocket cost depends on your plan's deductible, copay or coinsurance, and network, and a quick benefits check answers most questions before your first visit.
                     </p>
                     <p>
-                        At <strong>Tranquil Minds Mental Health</strong> in Monticello, MN, we make the insurance side simple so you can focus on your well-being. Learn more about our <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">psychotherapy services</a>, review our <a href="../insurance.php" class="text-accent underline hover:text-accent-light">accepted insurance plans</a>, or read answers to common questions on our <a href="../faq.php" class="text-accent underline hover:text-accent-light">FAQ page</a>.
+                        At <strong>Tranquil Minds Mental Health</strong> in Monticello, MN, we make the insurance side simple so you can focus on your well-being. Learn more about our <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy services</a>, review our <a href="../insurance" class="text-accent underline hover:text-accent-light">accepted insurance plans</a>, or read answers to common questions on our <a href="../faq" class="text-accent underline hover:text-accent-light">FAQ page</a>.
                     </p>
 
                     <div class="not-prose my-12 p-8 md:p-12 bg-gradient-to-br from-primary to-primary/90 rounded-[2rem] text-center shadow-2xl text-white relative overflow-hidden">
@@ -501,7 +501,7 @@ HTML;
                                 Book a free 15-minute consultation. We will check your insurance benefits and help you find the right care plan.
                             </p>
                             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                                <a href="../contact.php" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300 text-center">Book Free Consultation</a>
+                                <a href="../contact" class="inline-block px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-1 hover:shadow-[0_0_40px_rgba(140,120,190,0.5)] transition-all duration-300 text-center">Book Free Consultation</a>
                                 <a href="tel:+16124298280" class="inline-block px-8 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300 text-center">Call 612-429-8280</a>
                             </div>
                         </div>
@@ -515,11 +515,11 @@ HTML;
                     <div class="not-prose mt-10 p-7 bg-[#FAFAFF] border border-primary/10 rounded-3xl">
                         <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">Related Therapy &amp; Insurance Resources</h3>
                         <div class="flex flex-wrap gap-2.5 mt-3 text-xs font-bold">
-                            <a href="../psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy Services</a>
-                            <a href="does-medicaid-cover-psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Does Medicaid Cover Psychotherapy?</a>
-                            <a href="../insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
-                            <a href="../medication-management.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
-                            <a href="../neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
+                            <a href="../psychotherapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy Services</a>
+                            <a href="does-medicaid-cover-psychotherapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Does Medicaid Cover Psychotherapy?</a>
+                            <a href="../insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance Plans</a>
+                            <a href="../medication-management" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="../neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Therapy</a>
                             <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-accent-light">Book Free Consult &rarr;</a>
                         </div>
                     </div>
@@ -548,7 +548,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-09",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-09",
       "inLanguage": "en-US",
       "articleSection": "Psychotherapy & Insurance",

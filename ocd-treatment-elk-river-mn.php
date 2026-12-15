@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - OCD Treatment for Elk River MN",
-      "url": "https://tranquilmindsmentalhealth.com/ocd-treatment-elk-river-mn.php",
+      "url": "https://tranquilmindsmentalhealth.com/ocd-treatment-elk-river-mn",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -60,19 +60,19 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Elk River, MN",
-          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-elk-river-mn"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "OCD Treatment",
-          "item": "https://tranquilmindsmentalhealth.com/ocd-treatment-elk-river-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/ocd-treatment-elk-river-mn"
         }
       ]
     },
@@ -158,11 +158,11 @@ $default_condition = 'OCD';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="locations.php" class="hover:text-primary transition-colors">Locations</a>
+            <a href="locations" class="hover:text-primary transition-colors">Locations</a>
             <span>/</span>
-            <a href="tms-therapy-elk-river-mn.php" class="hover:text-primary transition-colors">Elk River, MN</a>
+            <a href="tms-therapy-elk-river-mn" class="hover:text-primary transition-colors">Elk River, MN</a>
             <span>/</span>
             <span class="text-primary font-semibold">OCD Treatment</span>
         </div>
@@ -181,7 +181,7 @@ $default_condition = 'OCD';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -204,7 +204,7 @@ $default_condition = 'OCD';
                         Obsessive-Compulsive Disorder (OCD) is often trivialized as a personality quirk about cleanliness, but for individuals in Elk River living with moderate to severe OCD, it is an exhausting mental battle. Intrusive doubts, fears of contamination, symmetry compulsions, or relentless checking rituals can consume hours of each day.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        In OCD, the <strong>cortico-striato-thalamo-cortical (CSTC)</strong> brain circuit becomes hyperactive, firing false alarm signals repeatedly. High-dose SSRIs often provide only partial relief. <strong><a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar® TMS therapy</a></strong> delivers targeted magnetic stimulation specifically calibrated to modulate these hyperactive circuits, restoring balance and significantly weakening compulsions.
+                        In OCD, the <strong>cortico-striato-thalamo-cortical (CSTC)</strong> brain circuit becomes hyperactive, firing false alarm signals repeatedly. High-dose SSRIs often provide only partial relief. <strong><a href="neurostar-tms" class="text-accent hover:underline">NeuroStar® TMS therapy</a></strong> delivers targeted magnetic stimulation specifically calibrated to modulate these hyperactive circuits, restoring balance and significantly weakening compulsions.
                     </p>
 
                     <div class="bg-white p-6 rounded-3xl border border-primary/10 shadow-sm mb-8">
@@ -213,13 +213,13 @@ $default_condition = 'OCD';
                             <div>• FDA-cleared specifically for adult OCD</div>
                             <div>• Non-drug therapy with no cognitive sedation</div>
                             <div>• Quick 15-minute commute from Elk River via US-10</div>
-                            <div>• In-network with <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline font-semibold">BCBS MN, HealthPartners, Medica &amp; UHC</a></div>
+                            <div>• In-network with <a href="insurance-covered-tms-therapy" class="text-accent hover:underline font-semibold">BCBS MN, HealthPartners, Medica &amp; UHC</a></div>
                         </div>
                     </div>
 
                     <div class="flex flex-wrap gap-4">
-                        <a href="contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Consult with our OCD Specialist</a>
-                        <a href="tms-therapy-elk-river-mn.php" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Elk River Clinic Hub &rarr;</a>
+                        <a href="contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Consult with our OCD Specialist</a>
+                        <a href="tms-therapy-elk-river-mn" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Elk River Clinic Hub &rarr;</a>
                     </div>
                 </div>
 
@@ -263,12 +263,12 @@ $default_condition = 'OCD';
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Medication Management</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">While high-dose SSRIs are standard first-line therapies, many patients experience plateaued results or heavy sedation. TMS can be safely combined with medication to break through treatment resistance.</p>
-                    <a href="medication-management.php" class="text-accent font-bold text-xs hover:underline">Psychiatric Medication Review &rarr;</a>
+                    <a href="medication-management" class="text-accent font-bold text-xs hover:underline">Psychiatric Medication Review &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">Cognitive &amp; Brain Circuit Health</h3>
                     <p class="text-gray-600 text-sm leading-relaxed mb-4">Targeted magnetic stimulation weakens compulsive urge patterns, allowing patients to engage in daily routines and therapy with vastly reduced anxiety and friction.</p>
-                    <a href="what-is-tms-therapy.php" class="text-accent font-bold text-xs hover:underline">How TMS Works &rarr;</a>
+                    <a href="what-is-tms-therapy" class="text-accent font-bold text-xs hover:underline">How TMS Works &rarr;</a>
                 </div>
             </div>
 
@@ -277,10 +277,10 @@ $default_condition = 'OCD';
                 <span class="text-xs uppercase tracking-wider text-primary/60 font-bold block mb-2">Nearby Surrounding Communities</span>
                 <p class="text-xs text-gray-500 mb-3">Providing specialized OCD and mood care across Sherburne &amp; Wright counties:</p>
                 <div class="flex flex-wrap justify-center gap-3 text-xs">
-                    <a href="tms-therapy-elk-river-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Elk River Hub</a>
-                    <a href="tms-therapy-otsego-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Otsego, MN</a>
-                    <a href="tms-therapy-rogers-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Rogers, MN</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
+                    <a href="tms-therapy-elk-river-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Elk River Hub</a>
+                    <a href="tms-therapy-otsego-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Otsego, MN</a>
+                    <a href="tms-therapy-rogers-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Rogers, MN</a>
+                    <a href="insurance-covered-tms-therapy" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
                 </div>
             </div>
         </div>
@@ -319,7 +319,7 @@ $default_condition = 'OCD';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            While depression TMS targets the left dorsolateral prefrontal cortex, the FDA-cleared OCD protocol targets the medial prefrontal cortex and anterior cingulate cortex. It also involves brief personalized symptom provocations prior to stimulation to activate the target circuitry. Read more in <a href="what-is-tms-therapy.php" class="text-accent hover:underline">What Is TMS Therapy</a>.
+                            While depression TMS targets the left dorsolateral prefrontal cortex, the FDA-cleared OCD protocol targets the medial prefrontal cortex and anterior cingulate cortex. It also involves brief personalized symptom provocations prior to stimulation to activate the target circuitry. Read more in <a href="what-is-tms-therapy" class="text-accent hover:underline">What Is TMS Therapy</a>.
                         </div>
                     </div>
                 </div>
@@ -361,7 +361,7 @@ $default_condition = 'OCD';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Elk River residents make an easy 14 to 17-minute drive west along US-10 W or MN-101 S to I-94. Daily sessions last about 19 to 20 minutes with zero downtime or sedation, allowing you to return immediately to work or home. Learn more in our <a href="tms-therapy-elk-river-mn.php" class="text-accent hover:underline">Elk River Location Guide</a>.
+                            Elk River residents make an easy 14 to 17-minute drive west along US-10 W or MN-101 S to I-94. Daily sessions last about 19 to 20 minutes with zero downtime or sedation, allowing you to return immediately to work or home. Learn more in our <a href="tms-therapy-elk-river-mn" class="text-accent hover:underline">Elk River Location Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -375,7 +375,7 @@ $default_condition = 'OCD';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes, many major Minnesota health plans—including Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Medicare—have clinical policies covering FDA-cleared TMS therapy for severe OCD. Check our full <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a>.
+                            Yes, many major Minnesota health plans—including Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Medicare—have clinical policies covering FDA-cleared TMS therapy for severe OCD. Check our full <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -389,7 +389,7 @@ $default_condition = 'OCD';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            You can schedule a complimentary 15-minute consultation through our <a href="contact.php" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our clinical team will assess your symptom history and verify insurance benefits.
+                            You can schedule a complimentary 15-minute consultation through our <a href="contact" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our clinical team will assess your symptom history and verify insurance benefits.
                         </div>
                     </div>
                 </div>
@@ -410,15 +410,15 @@ $default_condition = 'OCD';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="ocd.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">OCD Treatment Guide</a>
-                    <a href="medication-management.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Medication Management</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="ocd" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">OCD Treatment Guide</a>
+                    <a href="medication-management" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Medication Management</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

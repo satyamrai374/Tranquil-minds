@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Adolescent TMS Therapy Near Maple Grove MN",
-      "url": "https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-maple-grove-mn.php",
+      "url": "https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-maple-grove-mn",
       "telephone": "+16124298280",
       "address": {
         "@type": "PostalAddress",
@@ -61,19 +61,19 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Maple Grove, MN",
-          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-maple-grove-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/tms-therapy-maple-grove-mn"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "Adolescent TMS",
-          "item": "https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-maple-grove-mn.php"
+          "item": "https://tranquilmindsmentalhealth.com/adolescent-mental-health-tms-maple-grove-mn"
         }
       ]
     },
@@ -159,11 +159,11 @@ $default_condition = 'Adolescent Mental Health';
     <!-- Breadcrumb -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
-            <a href="locations.php" class="hover:text-primary transition-colors">Locations</a>
+            <a href="locations" class="hover:text-primary transition-colors">Locations</a>
             <span>/</span>
-            <a href="tms-therapy-maple-grove-mn.php" class="hover:text-primary transition-colors">Maple Grove, MN</a>
+            <a href="tms-therapy-maple-grove-mn" class="hover:text-primary transition-colors">Maple Grove, MN</a>
             <span>/</span>
             <span class="text-primary font-semibold">Adolescent TMS</span>
         </div>
@@ -182,7 +182,7 @@ $default_condition = 'Adolescent Mental Health';
                     </div>
                     <div class="flex flex-wrap gap-3 flex-shrink-0">
                         <a href="#contact" class="px-5 py-3 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all shadow-sm">Book Free 15-Min Consult</a>
-                        <a href="depression-assessment.php" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
+                        <a href="depression-assessment" class="px-5 py-3 rounded-full border border-primary/20 text-primary text-sm font-bold hover:bg-cream transition-all">Free PHQ-9 Self-Test</a>
                     </div>
                 </div>
             </div>
@@ -205,7 +205,7 @@ $default_condition = 'Adolescent Mental Health';
                         For parents in Maple Grove, Wayzata, Plymouth, and Osseo, watching your teenager withdraw into depression, drop their grades, and lose interest in their passions is heartbreaking. Traditional antidepressant medications carry black-box warnings for adolescents, often causing weight gain, insomnia, increased agitation, or emotional detachment.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        <strong><a href="neurostar-tms.php" class="text-accent hover:underline">NeuroStar® TMS is the first and only TMS therapy FDA-cleared for adolescents aged 15 and older with Major Depressive Disorder</a>.</strong> Because it uses focused magnetic fields—exactly like an MRI machine—it stimulates natural brain connectivity without circulating chemicals through developing organs or changing your teen's personality.
+                        <strong><a href="neurostar-tms" class="text-accent hover:underline">NeuroStar® TMS is the first and only TMS therapy FDA-cleared for adolescents aged 15 and older with Major Depressive Disorder</a>.</strong> Because it uses focused magnetic fields—exactly like an MRI machine—it stimulates natural brain connectivity without circulating chemicals through developing organs or changing your teen's personality.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-4 mb-8">
@@ -220,8 +220,8 @@ $default_condition = 'Adolescent Mental Health';
                     </div>
 
                     <div class="flex flex-wrap gap-4">
-                        <a href="contact.php" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Schedule Teen Consultation</a>
-                        <a href="tms-therapy-maple-grove-mn.php" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Maple Grove Hub &rarr;</a>
+                        <a href="contact" class="px-8 py-4 bg-accent text-white rounded-full font-bold shadow-md hover:bg-accent-light transition-all inline-block">Schedule Teen Consultation</a>
+                        <a href="tms-therapy-maple-grove-mn" class="px-8 py-4 bg-white text-primary border border-primary/20 rounded-full font-bold hover:bg-primary/5 transition-all inline-block">Maple Grove Hub &rarr;</a>
                     </div>
                 </div>
 
@@ -238,7 +238,7 @@ $default_condition = 'Adolescent Mental Health';
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-accent font-bold">✓</span>
-                                <span><a href="creyos.php" class="text-accent hover:underline">Creyos cognitive testing</a> to track memory and attention gains</span>
+                                <span><a href="creyos" class="text-accent hover:underline">Creyos cognitive testing</a> to track memory and attention gains</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <span class="text-accent font-bold">✓</span>
@@ -273,7 +273,7 @@ $default_condition = 'Adolescent Mental Health';
                         <li>• Can cause emotional detachment and apathy</li>
                         <li>• Difficult withdrawal symptoms if stopped</li>
                     </ul>
-                    <a href="medication-management.php" class="text-accent font-bold text-xs hover:underline">Adolescent Medication Review &rarr;</a>
+                    <a href="medication-management" class="text-accent font-bold text-xs hover:underline">Adolescent Medication Review &rarr;</a>
                 </div>
                 <div class="bg-[#FAFAFF] p-8 rounded-3xl border border-primary/10">
                     <h3 class="text-xl font-bold text-primary font-heading mb-3">NeuroStar® Teen TMS</h3>
@@ -283,7 +283,7 @@ $default_condition = 'Adolescent Mental Health';
                         <li>• Preserves study habits, focus, and athletic energy</li>
                         <li>• 19-minute sessions; drive or ride right home</li>
                     </ul>
-                    <a href="tms-adolescents.php" class="text-accent font-bold text-xs hover:underline">Learn About Teen TMS &rarr;</a>
+                    <a href="tms-adolescents" class="text-accent font-bold text-xs hover:underline">Learn About Teen TMS &rarr;</a>
                 </div>
             </div>
 
@@ -292,10 +292,10 @@ $default_condition = 'Adolescent Mental Health';
                 <span class="text-xs uppercase tracking-wider text-primary/60 font-bold block mb-2">Nearby Surrounding Communities</span>
                 <p class="text-xs text-gray-500 mb-3">Serving families across the Northwest Hennepin and Wright County corridor:</p>
                 <div class="flex flex-wrap justify-center gap-3 text-xs">
-                    <a href="tms-therapy-maple-grove-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Maple Grove Hub</a>
-                    <a href="tms-therapy-rogers-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Rogers, MN</a>
-                    <a href="tms-therapy-st-michael-albertville-mn.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">STMA</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
+                    <a href="tms-therapy-maple-grove-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Maple Grove Hub</a>
+                    <a href="tms-therapy-rogers-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Rogers, MN</a>
+                    <a href="tms-therapy-st-michael-albertville-mn" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">STMA</a>
+                    <a href="insurance-covered-tms-therapy" class="px-3 py-1.5 bg-white border border-primary/10 rounded-full hover:border-accent hover:text-accent transition-colors">Insurance Guide</a>
                 </div>
             </div>
         </div>
@@ -320,7 +320,7 @@ $default_condition = 'Adolescent Mental Health';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            NeuroStar TMS is FDA-cleared as a safe and effective treatment for adolescents and young adults aged 15 to 21 diagnosed with Major Depressive Disorder, offering young patients a clinically proven non-drug therapeutic alternative. Read our <a href="tms-adolescents.php" class="text-accent hover:underline">Adolescent TMS overview</a>.
+                            NeuroStar TMS is FDA-cleared as a safe and effective treatment for adolescents and young adults aged 15 to 21 diagnosed with Major Depressive Disorder, offering young patients a clinically proven non-drug therapeutic alternative. Read our <a href="tms-adolescents" class="text-accent hover:underline">Adolescent TMS overview</a>.
                         </div>
                     </div>
                 </div>
@@ -362,7 +362,7 @@ $default_condition = 'Adolescent Mental Health';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            We utilize computerized <a href="creyos.php" class="text-accent hover:underline">Creyos cognitive testing</a> to assess memory, attention, response times, and executive function. This allows parents, teens, and our clinical team to monitor quantifiable improvements in mental sharpness as depressive symptoms lift.
+                            We utilize computerized <a href="creyos" class="text-accent hover:underline">Creyos cognitive testing</a> to assess memory, attention, response times, and executive function. This allows parents, teens, and our clinical team to monitor quantifiable improvements in mental sharpness as depressive symptoms lift.
                         </div>
                     </div>
                 </div>
@@ -376,7 +376,7 @@ $default_condition = 'Adolescent Mental Health';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Parents participate in the initial psychiatric consultation, weekly progress evaluations, and safety reviews with Roxanne DoBrava, PMHNP-BC. We partner closely with families to ensure a supportive healing environment. Learn more on our <a href="about.php" class="text-accent hover:underline">About page</a>.
+                            Parents participate in the initial psychiatric consultation, weekly progress evaluations, and safety reviews with Roxanne DoBrava, PMHNP-BC. We partner closely with families to ensure a supportive healing environment. Learn more on our <a href="about" class="text-accent hover:underline">About page</a>.
                         </div>
                     </div>
                 </div>
@@ -390,7 +390,7 @@ $default_condition = 'Adolescent Mental Health';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. Following FDA clearance for ages 15+, major Minnesota insurance carriers—including Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Optum—provide coverage for eligible adolescent depression patients. See our full <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a>.
+                            Yes. Following FDA clearance for ages 15+, major Minnesota insurance carriers—including Blue Cross Blue Shield MN, HealthPartners, Medica, UnitedHealthcare, and Optum—provide coverage for eligible adolescent depression patients. See our full <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a>.
                         </div>
                     </div>
                 </div>
@@ -404,7 +404,7 @@ $default_condition = 'Adolescent Mental Health';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Parents can request a complimentary 15-minute consultation through our <a href="contact.php" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our clinical staff will review your teen's medical background and handle insurance pre-authorization directly.
+                            Parents can request a complimentary 15-minute consultation through our <a href="contact" class="text-accent hover:underline">Contact page</a> or call <a href="tel:+16124298280" class="text-accent font-semibold hover:underline">612-429-8280</a>. Our clinical staff will review your teen's medical background and handle insurance pre-authorization directly.
                         </div>
                     </div>
                 </div>
@@ -425,15 +425,15 @@ $default_condition = 'Adolescent Mental Health';
                     <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-bold hover:bg-accent transition-all flex-shrink-0">Verify Benefits Free &rarr;</a>
                 </div>
                 <div class="flex flex-wrap gap-2.5">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="what-is-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
-                    <a href="adolescent-mental-health.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adolescent Mental Health Care</a>
-                    <a href="tms-adolescents.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS for Adolescents (15+)</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
-                    <a href="blog/how-does-neurostar-tms-work.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
-                    <a href="blog/tms-cost-insurance.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
-                    <a href="locations.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="what-is-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">What Is TMS Therapy?</a>
+                    <a href="adolescent-mental-health" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Adolescent Mental Health Care</a>
+                    <a href="tms-adolescents" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS for Adolescents (15+)</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance Coverage Guide</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">2-Min Depression Screening</a>
+                    <a href="blog/how-does-neurostar-tms-work" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">How NeuroStar TMS Works</a>
+                    <a href="blog/tms-cost-insurance" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Cost &amp; Insurance</a>
+                    <a href="locations" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">All MN Service Areas</a>
                 </div>
             </div>
         </div>

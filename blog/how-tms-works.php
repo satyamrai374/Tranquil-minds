@@ -1,11 +1,11 @@
 <?php
 $default_condition = 'Depression';
 $page_title       = "How Does TMS Therapy Work? | TMS Therapy in Monticello MN";
-$page_description = "Learn how TMS therapy in Monticello, MN works for depression. See why NeuroStar TMS is an effective medication-free option from a psychiatrist in Monticello, MN.";
+$page_description = "Learn how NeuroStar® TMS therapy works for depression in Monticello, MN — a targeted, non-invasive, medication-free option for lasting relief.";
 $hero_title       = 'How Does TMS Therapy Work<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">in Monticello, MN?</span>';
 $hero_subtitle    = 'A Complete Guide to NeuroStar TMS and how it stimulates the brain to improve depression.';
 $hero_badge       = 'July 26, 2024 · TMS Therapy';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 26, 2026';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
@@ -30,9 +30,9 @@ $hero_cta2_link   = '#content';
                                 <strong>TMS therapy delivers focused, MRI-strength magnetic pulses to the left dorsolateral prefrontal cortex (DLPFC) to reawaken underactive mood circuits in the brain.</strong> Sessions take about 19–20 minutes while you sit awake in a chair, require zero sedation or medication, and let you drive home immediately.
                             </p>
                             <div class="flex flex-wrap gap-3 pt-3 border-t border-primary/10 text-xs font-bold">
-                                <a href="../neurostar-tms.php" class="text-accent hover:underline">Explore NeuroStar® TMS &rarr;</a>
-                                <a href="../depression.php" class="text-accent hover:underline">Depression Care &rarr;</a>
-                                <a href="../insurance.php" class="text-accent hover:underline">Check Insurance Coverage &rarr;</a>
+                                <a href="../neurostar-tms" class="text-accent hover:underline">Explore NeuroStar® TMS &rarr;</a>
+                                <a href="../depression" class="text-accent hover:underline">Depression Care &rarr;</a>
+                                <a href="../insurance" class="text-accent hover:underline">Check Insurance Coverage &rarr;</a>
                             </div>
                         </div>
 
@@ -244,12 +244,12 @@ $hero_cta2_link   = '#content';
                                 <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                             </div>
                             <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                                <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
-                                <a href="../what-is-tms-therapy.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">What Is TMS?</a>
-                                <a href="../treatment-resistant-depression.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Treatment-Resistant Depression</a>
-                                <a href="tms-therapy-side-effects.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
-                                <a href="tms-cost-insurance.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
-                                <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
+                                <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                                <a href="../what-is-tms-therapy" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">What Is TMS?</a>
+                                <a href="../treatment-resistant-depression" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Treatment-Resistant Depression</a>
+                                <a href="tms-therapy-side-effects" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
+                                <a href="tms-cost-insurance" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
+                                <a href="../depression-assessment" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
                             </div>
                         </div>
                 </div>
@@ -263,7 +263,7 @@ $hero_cta2_link   = '#content';
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/how-tms-works.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/how-tms-works"
       },
       "headline": "How Does TMS Therapy Work for Depression?",
       "description": "Learn how TMS therapy works for depression, who it's for, what to expect during treatment, and why NeuroStar TMS is an effective medication-free option at Tranquil Minds Mental Health in Monticello, MN.",
@@ -282,7 +282,7 @@ $hero_cta2_link   = '#content';
         }
       },
       "datePublished": "2024-07-26",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-26"
     }
     </script>
@@ -337,7 +337,7 @@ $hero_cta2_link   = '#content';
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "How Does TMS Therapy Work?", "item": "https://tranquilmindsmentalhealth.com/blog/how-tms-works.php"}
+        {"@type": "ListItem", "position": 3, "name": "How Does TMS Therapy Work?", "item": "https://tranquilmindsmentalhealth.com/blog/how-tms-works"}
       ]
     }
     </script>

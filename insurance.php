@@ -31,7 +31,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
         [
             '@type' => 'WebPage',
             'name' => 'Insurance & Coverage | Tranquil Minds Mental Health',
-            'url' => 'https://tranquilmindsmentalhealth.com/insurance.php',
+            'url' => 'https://tranquilmindsmentalhealth.com/insurance',
             'about' => ['@id' => 'https://tranquilmindsmentalhealth.com/#clinic'],
         ],
         [
@@ -42,7 +42,7 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
             '@type' => 'BreadcrumbList',
             'itemListElement' => [
                 ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://tranquilmindsmentalhealth.com/'],
-                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Insurance & Coverage', 'item' => 'https://tranquilmindsmentalhealth.com/insurance.php'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Insurance & Coverage', 'item' => 'https://tranquilmindsmentalhealth.com/insurance'],
             ],
         ],
     ],
@@ -197,11 +197,11 @@ $page_schema = '<script type="application/ld+json">' . json_encode([
                     <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">In-Depth Insurance &amp; Cost Guides</h3>
                     <p class="text-sm text-gray-500 mb-4">Explore detailed eligibility criteria, copay expectations, and prior authorization guides:</p>
                     <div class="flex flex-wrap gap-2.5">
-                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance-Covered TMS Guide</a>
-                        <a href="blog/is-tms-therapy-covered-by-medicare.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare TMS Coverage</a>
-                        <a href="blog/tms-cost-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How Much Does TMS Cost?</a>
-                        <a href="blog/is-psychotherapy-covered-by-insurance.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy Insurance Guide</a>
-                        <a href="blog/does-medicaid-cover-psychotherapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicaid Psychotherapy Benefits</a>
+                        <a href="insurance-covered-tms-therapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance-Covered TMS Guide</a>
+                        <a href="blog/is-tms-therapy-covered-by-medicare" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicare TMS Coverage</a>
+                        <a href="blog/tms-cost-insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">How Much Does TMS Cost?</a>
+                        <a href="blog/is-psychotherapy-covered-by-insurance" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Psychotherapy Insurance Guide</a>
+                        <a href="blog/does-medicaid-cover-psychotherapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Medicaid Psychotherapy Benefits</a>
                     </div>
                 </div>
             </div>

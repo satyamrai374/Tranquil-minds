@@ -1,6 +1,6 @@
 <?php
 $page_title       = "Thank You | Tranquil Minds Mental Health";
-$page_description = "Thank you for contacting Tranquil Minds Mental Health. A member of our care team will reach out within one business day to schedule your free 15-minute consultation.";
+$page_description = "Thank you for contacting Tranquil Minds Mental Health. Our care team will reach out within one business day to schedule your free 15-minute consultation.";
 $hide_contact     = true; // Thank-you page should not repeat the contact form
 
 $head_start = <<<HTML
@@ -23,6 +23,7 @@ $head_start = <<<HTML
 HTML;
 
 $extra_head = <<<HTML
+    <meta name="robots" content="noindex, nofollow">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17988087500"></script>
     <script>
@@ -71,7 +72,7 @@ HTML;
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                     Call 612-429-8280
                 </a>
-                <a href="index.php" class="inline-flex items-center gap-2 px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300">
+                <a href="./" class="inline-flex items-center gap-2 px-7 py-3.5 bg-white/10 border border-white/25 text-white rounded-full font-bold hover:bg-white/20 transition-all duration-300">
                     Back to Home
                 </a>
             </div>
@@ -130,9 +131,9 @@ HTML;
             <div class="grid sm:grid-cols-3 gap-4">
                 <?php
                 $links = [
-                    ['href' => 'what-is-tms-therapy.php', 'label' => 'How TMS Therapy Works'],
-                    ['href' => 'insurance.php',           'label' => 'Insurance &amp; Coverage'],
-                    ['href' => 'faq.php',                 'label' => 'Frequently Asked Questions'],
+                    ['href' => 'what-is-tms-therapy', 'label' => 'How TMS Therapy Works'],
+                    ['href' => 'insurance',           'label' => 'Insurance &amp; Coverage'],
+                    ['href' => 'faq',                 'label' => 'Frequently Asked Questions'],
                 ];
                 foreach ($links as $l): ?>
                 <a href="<?php echo $l['href']; ?>" class="flex items-center justify-between gap-3 px-5 py-4 rounded-2xl bg-white/5 border border-white/10 text-white/80 text-sm font-semibold hover:bg-white/10 hover:text-white transition-all duration-300">

@@ -7,13 +7,13 @@ $page_description = "Compare postpartum depression treatment options: psychother
 $hero_title       = 'Postpartum Depression<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Treatment Options.</span>';
 $hero_subtitle    = 'Compassionate pathways to maternal recovery—from therapy and carefully selected medication to drug-free NeuroStar® TMS compatible with breastfeeding.';
 $hero_badge       = 'November 3, 2026 · 8 min read · Perinatal Care';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 3, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 3, 2026';
 $hero_cta1_text   = 'Book Maternal Care Consult';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/postpartum-depression-treatment-options-tms.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -63,7 +63,7 @@ HTML;
                         Exhaustion after welcoming a baby is expected—but feeling detached, overwhelmed with guilt, unable to sleep even when the baby rests, or weighed down by intrusive worry beyond the first two weeks is <strong>not</strong> something you just have to endure.
                     </p>
                     <p>
-                        Postpartum depression (PPD) and perinatal anxiety affect roughly 1 in 7 new mothers. At Tranquil Minds Mental Health in Monticello, MN, our compassionate team supports mothers across Central Minnesota through our dedicated <a href="../postpartum-depression.php" class="text-accent underline hover:text-accent-light">Postpartum Depression care program</a>—with both in-person and convenient Telehealth appointments.
+                        Postpartum depression (PPD) and perinatal anxiety affect roughly 1 in 7 new mothers. At Tranquil Minds Mental Health in Monticello, MN, our compassionate team supports mothers across Central Minnesota through our dedicated <a href="../postpartum-depression" class="text-accent underline hover:text-accent-light">Postpartum Depression care program</a>—with both in-person and convenient Telehealth appointments.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Recognizing Baby Blues vs. Postpartum Depression</h2>
@@ -74,17 +74,17 @@ HTML;
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Three Supportive Treatment Pillars for New Mothers</h2>
                     <h3 class="text-2xl text-primary mt-8 mb-3 font-semibold">1. Maternal Psychotherapy &amp; Telehealth Support</h3>
                     <p>
-                        Individual <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">psychotherapy</a>—including Cognitive Behavioral Therapy (CBT) and interpersonal counseling—helps mothers process identity shifts, birth trauma, and perfectionism without leaving home when offered via secure Minnesota Telehealth.
+                        Individual <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy</a>—including Cognitive Behavioral Therapy (CBT) and interpersonal counseling—helps mothers process identity shifts, birth trauma, and perfectionism without leaving home when offered via secure Minnesota Telehealth.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-3 font-semibold">2. Personalized Perinatal Medication Management</h3>
                     <p>
-                        When medication is appropriate, our providers offer cautious <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a> focused on low-transfer options, sleep restoration, and close coordination with your OB/GYN or pediatrician.
+                        When medication is appropriate, our providers offer cautious <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a> focused on low-transfer options, sleep restoration, and close coordination with your OB/GYN or pediatrician.
                     </p>
 
                     <h3 class="text-2xl text-primary mt-8 mb-3 font-semibold">3. Drug-Free NeuroStar® TMS During the Postpartum Period</h3>
                     <p>
-                        For nursing mothers or women whose depression persists despite therapy or medication, <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a> targets mood circuits directly in 19-minute outpatient visits. Because no medication enters your bloodstream or breast milk, there is zero systemic infant exposure and zero "hangover" fatigue caring for your newborn.
+                        For nursing mothers or women whose depression persists despite therapy or medication, <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a> targets mood circuits directly in 19-minute outpatient visits. Because no medication enters your bloodstream or breast milk, there is zero systemic infant exposure and zero "hangover" fatigue caring for your newborn.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions About Postpartum Care</h2>
@@ -96,7 +96,7 @@ HTML;
                     <p>We offer Telehealth psychiatry and therapy sessions from your living room, and our Monticello clinic keeps TMS visits brief (~20 minutes door-to-door) with easy ground-floor access.</p>
 
                     <h3 class="text-xl font-bold text-primary mt-6 mb-2">Should I wait until my 6-week OB checkup to ask for help?</h3>
-                    <p>No. Early care speeds recovery. You can take a confidential <a href="../depression-assessment.php" class="text-accent underline hover:text-accent-light">2-minute depression screening</a> or request a same-week consultation anytime.</p>
+                    <p>No. Early care speeds recovery. You can take a confidential <a href="../depression-assessment" class="text-accent underline hover:text-accent-light">2-minute depression screening</a> or request a same-week consultation anytime.</p>
 
                     <h3 class="text-xl font-bold text-primary mt-6 mb-2">Does Minnesota insurance cover postpartum mental health visits?</h3>
                     <p>Yes. Commercial insurance plans and Medical Assistance / Medicaid cover psychiatric evaluations and psychotherapy, and cover TMS when medical necessity guidelines are met.</p>
@@ -109,11 +109,11 @@ HTML;
                             <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                         </div>
                         <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                            <a href="../postpartum-depression.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Postpartum Depression Care</a>
-                            <a href="../psychotherapy.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy</a>
-                            <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
-                            <a href="../depression-assessment.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">PHQ-9 Self-Test</a>
-                            <a href="../insurance.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
+                            <a href="../postpartum-depression" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Postpartum Depression Care</a>
+                            <a href="../psychotherapy" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Psychotherapy</a>
+                            <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                            <a href="../depression-assessment" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">PHQ-9 Self-Test</a>
+                            <a href="../insurance" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Accepted Insurance</a>
                         </div>
                     </div>
                 </div>
@@ -127,7 +127,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms"
       },
       "headline": "Postpartum Depression Treatment Options: Therapy, Medication & Non-Drug TMS Care",
       "description": "Compare postpartum depression treatment options: psychotherapy, breastfeeding-compatible medication management, and non-drug NeuroStar TMS therapy in Minnesota.",
@@ -138,7 +138,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-03",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-03",
       "inLanguage": "en-US",
       "articleSection": "Postpartum Mental Health",
@@ -216,7 +216,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "Postpartum Depression Treatment Options", "item": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms.php"}
+        {"@type": "ListItem", "position": 3, "name": "Postpartum Depression Treatment Options", "item": "https://tranquilmindsmentalhealth.com/blog/postpartum-depression-treatment-options-tms"}
       ]
     }
     </script>

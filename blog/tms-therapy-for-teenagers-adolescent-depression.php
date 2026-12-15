@@ -7,13 +7,13 @@ $page_description = "How FDA-cleared NeuroStar TMS is used for depression in tee
 $hero_title       = 'TMS Therapy for Teenagers &amp;<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Adolescent Depression.</span>';
 $hero_subtitle    = 'What parents in Minnesota need to know about FDA-cleared NeuroStar® TMS for adolescents aged 15 and older.';
 $hero_badge       = 'November 24, 2026 · 8 min read · Adolescent Care';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 24, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 24, 2026';
 $hero_cta1_text   = 'Book Parent Consult';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-for-teenagers-adolescent-depression.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -63,7 +63,7 @@ HTML;
                         Watching your teenager withdraw from friends, lose confidence in school, or struggle through persistent sadness is heartbreaking—especially when talk therapy alone isn't enough and parents feel hesitant about escalating doses of daily antidepressants.
                     </p>
                     <p>
-                        Since the FDA expanded clearance for <strong>NeuroStar® Advanced TMS Therapy</strong> to include adolescents aged 15 and older, families in Wright, Sherburne, and Hennepin counties now have a safe, targeted medical option. At Tranquil Minds Mental Health in Monticello, our <a href="../tms-adolescents.php" class="text-accent underline hover:text-accent-light">Adolescent TMS program</a> partners closely with parents, teens, and school schedules.
+                        Since the FDA expanded clearance for <strong>NeuroStar® Advanced TMS Therapy</strong> to include adolescents aged 15 and older, families in Wright, Sherburne, and Hennepin counties now have a safe, targeted medical option. At Tranquil Minds Mental Health in Monticello, our <a href="../tms-adolescents" class="text-accent underline hover:text-accent-light">Adolescent TMS program</a> partners closely with parents, teens, and school schedules.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Why Adolescent Depression Demands Careful Options</h2>
@@ -80,7 +80,7 @@ HTML;
                         <li>Family concern regarding side-effect monitoring on developing brains</li>
                     </ul>
                     <p>
-                        Explore our full <a href="../adolescent-mental-health.php" class="text-accent underline hover:text-accent-light">Adolescent Mental Health clinical overview</a> to see how <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">youth psychotherapy</a> and TMS work together.
+                        Explore our full <a href="../adolescent-mental-health" class="text-accent underline hover:text-accent-light">Adolescent Mental Health clinical overview</a> to see how <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">youth psychotherapy</a> and TMS work together.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">What Happens During a Teen TMS Appointment?</h2>
@@ -95,7 +95,7 @@ HTML;
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Insurance Coverage &amp; Scheduling for Minnesota Families</h2>
                     <p>
-                        Following FDA clearance for ages 15+, major commercial plans across Minnesota are expanding adolescent TMS access—and our team handles prior authorization paperwork on your behalf. Read our breakdown on <a href="../insurance-covered-tms-therapy.php" class="text-accent underline hover:text-accent-light">insurance-covered TMS therapy</a> or see local details on our <a href="../adolescent-tms-therapy-monticello-mn.php" class="text-accent underline hover:text-accent-light">Monticello Adolescent TMS page</a>.
+                        Following FDA clearance for ages 15+, major commercial plans across Minnesota are expanding adolescent TMS access—and our team handles prior authorization paperwork on your behalf. Read our breakdown on <a href="../insurance-covered-tms-therapy" class="text-accent underline hover:text-accent-light">insurance-covered TMS therapy</a> or see local details on our <a href="../adolescent-tms-therapy-monticello-mn" class="text-accent underline hover:text-accent-light">Monticello Adolescent TMS page</a>.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions from Parents</h2>
@@ -120,11 +120,11 @@ HTML;
                             <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                         </div>
                         <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                            <a href="../tms-adolescents.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Adolescent TMS Program</a>
-                            <a href="../adolescent-mental-health.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Teen Mental Health Care</a>
-                            <a href="is-neurostar-tms-therapy-safe.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is TMS Safe?</a>
-                            <a href="../creyos.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Creyos Teen Testing</a>
-                            <a href="../locations.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All MN Locations</a>
+                            <a href="../tms-adolescents" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Adolescent TMS Program</a>
+                            <a href="../adolescent-mental-health" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Teen Mental Health Care</a>
+                            <a href="is-neurostar-tms-therapy-safe" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Is TMS Safe?</a>
+                            <a href="../creyos" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Creyos Teen Testing</a>
+                            <a href="../locations" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All MN Locations</a>
                         </div>
                     </div>
                 </div>
@@ -138,7 +138,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression"
       },
       "headline": "TMS Therapy for Teenagers: FDA-Cleared Depression Treatment for Ages 15+",
       "description": "Learn how FDA-cleared NeuroStar TMS therapy helps teenagers (ages 15–21) overcome Major Depressive Disorder without systemic medication side effects or missing school.",
@@ -149,7 +149,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-24",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-24",
       "inLanguage": "en-US",
       "articleSection": "Adolescent Mental Health",
@@ -227,7 +227,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Teenagers (Ages 15+)", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression.php"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy for Teenagers (Ages 15+)", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-for-teenagers-adolescent-depression"}
       ]
     }
     </script>

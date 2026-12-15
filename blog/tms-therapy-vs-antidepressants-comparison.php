@@ -7,13 +7,13 @@ $page_description = "Compare TMS therapy vs. antidepressants side by side: remis
 $hero_title       = 'TMS Therapy vs.<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Antidepressants.</span>';
 $hero_subtitle    = 'An evidence-based comparison of remission rates, daily side effects, safety, and long-term outcomes for adults with depression.';
 $hero_badge       = 'November 12, 2026 · 8 min read · TMS vs. Medication';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about.php#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 12, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Nov 12, 2026';
 $hero_cta1_text   = 'Compare Options Free';
 $hero_cta1_link   = '#contact';
 $hero_cta2_text   = 'Read Guide';
 $hero_cta2_link   = '#content';
 
-$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php';
+$canonical_url = 'https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison';
 $og_image      = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-vs-antidepressants-comparison.png';
 $extra_head = <<<HTML
     <link rel="canonical" href="{$canonical_url}">
@@ -60,10 +60,10 @@ HTML;
                     </div>
 
                     <p class="lead text-xl text-primary font-medium mb-6">
-                        When your first or second antidepressant doesn't resolve depression, deciding whether to sample yet another prescription or step into <a href="../neurostar-tms.php" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a> is one of the biggest decisions in mental health care.
+                        When your first or second antidepressant doesn't resolve depression, deciding whether to sample yet another prescription or step into <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a> is one of the biggest decisions in mental health care.
                     </p>
                     <p>
-                        Both antidepressants and TMS have clear roles in treating <a href="../depression.php" class="text-accent underline hover:text-accent-light">Major Depressive Disorder</a>. Here is a transparent clinical breakdown of how they compare across effectiveness, side effects, cost, and convenience.
+                        Both antidepressants and TMS have clear roles in treating <a href="../depression" class="text-accent underline hover:text-accent-light">Major Depressive Disorder</a>. Here is a transparent clinical breakdown of how they compare across effectiveness, side effects, cost, and convenience.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Head-to-Head Comparison: TMS vs. Antidepressants</h2>
@@ -108,17 +108,17 @@ HTML;
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">When Antidepressants Make Sense First</h2>
                     <p>
-                        For a first-ever episode of depression or mild-to-moderate symptoms, oral antidepressants alongside <a href="../psychotherapy.php" class="text-accent underline hover:text-accent-light">psychotherapy</a> remain an accessible, effective starting point—as outlined in the <a href="https://www.psychiatry.org/patients-families/depression/what-is-depression" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">American Psychiatric Association (APA) overview on depression treatment</a>. Carefully tailored <a href="../medication-management.php" class="text-accent underline hover:text-accent-light">medication management</a> can restore sleep and energy within weeks for many individuals.
+                        For a first-ever episode of depression or mild-to-moderate symptoms, oral antidepressants alongside <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy</a> remain an accessible, effective starting point—as outlined in the <a href="https://www.psychiatry.org/patients-families/depression/what-is-depression" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">American Psychiatric Association (APA) overview on depression treatment</a>. Carefully tailored <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a> can restore sleep and energy within weeks for many individuals.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">When Switching to TMS Offers Clear Advantages</h2>
                     <ul class="list-disc pl-5 mb-6 space-y-2">
                         <li>Two or more antidepressant trials provided partial or zero relief.</li>
                         <li>Medication side effects (such as emotional numbness, weight gain, or fatigue) outweigh the benefit.</li>
-                        <li>You prefer a non-systemic treatment compatible with <a href="../insurance-covered-tms-therapy.php" class="text-accent underline hover:text-accent-light">Minnesota insurance coverage</a>.</li>
+                        <li>You prefer a non-systemic treatment compatible with <a href="../insurance-covered-tms-therapy" class="text-accent underline hover:text-accent-light">Minnesota insurance coverage</a>.</li>
                     </ul>
                     <p>
-                        Curious whether your medication history already qualifies you for covered TMS? Review <a href="tms-cost-insurance.php" class="text-accent underline hover:text-accent-light">our TMS insurance cost guide</a> or try our <a href="../depression-assessment.php" class="text-accent underline hover:text-accent-light">free PHQ-9 screening</a>.
+                        Curious whether your medication history already qualifies you for covered TMS? Review <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">our TMS insurance cost guide</a> or try our <a href="../depression-assessment" class="text-accent underline hover:text-accent-light">free PHQ-9 screening</a>.
                     </p>
 
                     <h2 class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions: TMS vs. Antidepressants</h2>
@@ -143,11 +143,11 @@ HTML;
                             <a href="tel:+16124298280" class="inline-block px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-accent transition-all duration-300">Call 612-429-8280</a>
                         </div>
                         <div class="pt-5 border-t border-primary/10 flex flex-wrap gap-2.5 text-xs font-bold">
-                            <a href="../neurostar-tms.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
-                            <a href="../medication-management.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
-                            <a href="how-tms-works.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">How TMS Works</a>
-                            <a href="is-neurostar-tms-therapy-safe.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Safety</a>
-                            <a href="../best-tms-clinic-minnesota.php" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Best TMS Clinic MN</a>
+                            <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS</a>
+                            <a href="../medication-management" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Medication Management</a>
+                            <a href="how-tms-works" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">How TMS Works</a>
+                            <a href="is-neurostar-tms-therapy-safe" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS Safety</a>
+                            <a href="../best-tms-clinic-minnesota" class="px-3.5 py-1.5 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">Best TMS Clinic MN</a>
                         </div>
                     </div>
                 </div>
@@ -161,7 +161,7 @@ HTML;
       "@type": "BlogPosting",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php"
+        "@id": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison"
       },
       "headline": "TMS Therapy vs. Antidepressants: Comparing Effectiveness, Side Effects & Remission",
       "description": "Compare TMS therapy vs. antidepressants side by side: remission rates, systemic side effects, treatment timeline, insurance coverage, and who benefits most.",
@@ -172,7 +172,7 @@ HTML;
         "height": 752
       },
       "datePublished": "2026-11-12",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about.php#team"},
+      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
       "dateModified": "2026-11-12",
       "inLanguage": "en-US",
       "articleSection": "TMS Therapy",
@@ -250,7 +250,7 @@ HTML;
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
         {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-        {"@type": "ListItem", "position": 3, "name": "TMS Therapy vs. Antidepressants", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison.php"}
+        {"@type": "ListItem", "position": 3, "name": "TMS Therapy vs. Antidepressants", "item": "https://tranquilmindsmentalhealth.com/blog/tms-therapy-vs-antidepressants-comparison"}
       ]
     }
     </script>

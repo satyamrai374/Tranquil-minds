@@ -17,14 +17,14 @@ $page_schema = '
     {
       "@type": "CollectionPage",
       "name": "Mental Health Conditions Treated at Tranquil Minds",
-      "url": "https://tranquilmindsmentalhealth.com/conditions.php",
+      "url": "https://tranquilmindsmentalhealth.com/conditions",
       "about": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Conditions We Treat", "item": "https://tranquilmindsmentalhealth.com/conditions.php"}
+        {"@type": "ListItem", "position": 2, "name": "Conditions We Treat", "item": "https://tranquilmindsmentalhealth.com/conditions"}
       ]
     },
     {
@@ -66,18 +66,18 @@ $page_schema = '
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <?php
                 $conditions = [
-                    ['t' => 'Depression', 'cat' => 'Mood', 'd' => 'From treatment-resistant depression to everyday lows — relief through TMS, medication management, and therapy.', 'link' => 'depression.php', 'img' => 'assets/home/depression.png'],
-                    ['t' => 'Anxiety', 'cat' => 'Anxiety', 'd' => 'Quiet persistent worry, panic, and social anxiety with evidence-based, personalized care.', 'link' => 'anxiety.php', 'img' => 'assets/home/anxiety.png'],
-                    ['t' => 'ADHD / ADD', 'cat' => 'Focus &amp; Neuro', 'd' => 'Accurate diagnosis with objective Creyos testing, plus tailored plans for children, teens, and adults.', 'link' => 'adhd.php', 'img' => 'assets/home/adhd.png'],
-                    ['t' => 'PTSD', 'cat' => 'Trauma', 'd' => 'Compassionate, trauma-informed care to process the past and reclaim a sense of safety — at your pace.', 'link' => 'ptsd.php', 'img' => 'assets/home/ptsd.png'],
-                    ['t' => 'OCD', 'cat' => 'Anxiety', 'd' => 'Break the obsessive-compulsive cycle with ERP therapy and FDA-cleared Neurostar® TMS for OCD.', 'link' => 'ocd.php', 'img' => 'assets/home/ocd.png'],
-                    ['t' => 'Bipolar Disorder', 'cat' => 'Mood', 'd' => 'Careful, consistent psychiatric care to smooth the highs and lows and build lasting stability.', 'link' => 'bipolar.php', 'img' => 'assets/home/bipolar.png'],
-                    ['t' => 'Sleep Disorders', 'cat' => 'Wellness', 'd' => 'Restore restful sleep by treating the root cause — from anxiety and mood to daily habits.', 'link' => 'sleep-disorders.php', 'img' => 'assets/home/sleep-disorders.png'],
-                    ['t' => 'Chronic Pain', 'cat' => 'Wellness', 'd' => 'Whole-person support for the mind-body connection, working alongside your medical team.', 'link' => 'chronic-pain.php', 'img' => 'assets/home/chronic-pain.png'],
-                    ['t' => 'Treatment-Resistant Depression', 'cat' => 'Mood', 'd' => 'When antidepressants haven’t worked, advanced options like Neurostar® TMS offer new hope.', 'link' => 'treatment-resistant-depression.php', 'img' => 'assets/home/treatment-resistant-depression.png'],
-                    ['t' => 'Postpartum Depression', 'cat' => 'Perinatal', 'd' => 'Compassionate, judgment-free care for new and expecting parents facing depression or anxiety.', 'link' => 'postpartum-depression.php', 'img' => 'assets/home/postpartum-depression.png'],
-                    ['t' => 'Adolescent Mental Health', 'cat' => 'Teens', 'd' => 'Specialized, age-appropriate support for teens who are struggling — with families involved.', 'link' => 'adolescent-mental-health.php', 'img' => 'assets/home/adolescent-mental-health.png'],
-                    ['t' => 'Smoking Cessation', 'cat' => 'Wellness', 'd' => 'Quit for good with proven medication and real behavioral and mood support — not willpower alone.', 'link' => 'smoking-cessation.php', 'img' => 'assets/home/smoking-cessation.png'],
+                    ['t' => 'Depression', 'cat' => 'Mood', 'd' => 'From treatment-resistant depression to everyday lows — relief through TMS, medication management, and therapy.', 'link' => 'depression', 'img' => 'assets/home/depression.png'],
+                    ['t' => 'Anxiety', 'cat' => 'Anxiety', 'd' => 'Quiet persistent worry, panic, and social anxiety with evidence-based, personalized care.', 'link' => 'anxiety', 'img' => 'assets/home/anxiety.png'],
+                    ['t' => 'ADHD / ADD', 'cat' => 'Focus &amp; Neuro', 'd' => 'Accurate diagnosis with objective Creyos testing, plus tailored plans for children, teens, and adults.', 'link' => 'adhd', 'img' => 'assets/home/adhd.png'],
+                    ['t' => 'PTSD', 'cat' => 'Trauma', 'd' => 'Compassionate, trauma-informed care to process the past and reclaim a sense of safety — at your pace.', 'link' => 'ptsd', 'img' => 'assets/home/ptsd.png'],
+                    ['t' => 'OCD', 'cat' => 'Anxiety', 'd' => 'Break the obsessive-compulsive cycle with ERP therapy and FDA-cleared Neurostar® TMS for OCD.', 'link' => 'ocd', 'img' => 'assets/home/ocd.png'],
+                    ['t' => 'Bipolar Disorder', 'cat' => 'Mood', 'd' => 'Careful, consistent psychiatric care to smooth the highs and lows and build lasting stability.', 'link' => 'bipolar', 'img' => 'assets/home/bipolar.png'],
+                    ['t' => 'Sleep Disorders', 'cat' => 'Wellness', 'd' => 'Restore restful sleep by treating the root cause — from anxiety and mood to daily habits.', 'link' => 'sleep-disorders', 'img' => 'assets/home/sleep-disorders.png'],
+                    ['t' => 'Chronic Pain', 'cat' => 'Wellness', 'd' => 'Whole-person support for the mind-body connection, working alongside your medical team.', 'link' => 'chronic-pain', 'img' => 'assets/home/chronic-pain.png'],
+                    ['t' => 'Treatment-Resistant Depression', 'cat' => 'Mood', 'd' => 'When antidepressants haven’t worked, advanced options like Neurostar® TMS offer new hope.', 'link' => 'treatment-resistant-depression', 'img' => 'assets/home/treatment-resistant-depression.png'],
+                    ['t' => 'Postpartum Depression', 'cat' => 'Perinatal', 'd' => 'Compassionate, judgment-free care for new and expecting parents facing depression or anxiety.', 'link' => 'postpartum-depression', 'img' => 'assets/home/postpartum-depression.png'],
+                    ['t' => 'Adolescent Mental Health', 'cat' => 'Teens', 'd' => 'Specialized, age-appropriate support for teens who are struggling — with families involved.', 'link' => 'adolescent-mental-health', 'img' => 'assets/home/adolescent-mental-health.png'],
+                    ['t' => 'Smoking Cessation', 'cat' => 'Wellness', 'd' => 'Quit for good with proven medication and real behavioral and mood support — not willpower alone.', 'link' => 'smoking-cessation', 'img' => 'assets/home/smoking-cessation.png'],
                 ];
                 foreach ($conditions as $c): ?>
                 <a href="<?php echo $c['link']; ?>" class="group bg-white border border-primary/8 rounded-[2rem] overflow-hidden shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
@@ -108,11 +108,11 @@ $page_schema = '
                     </p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-3">
-                    <a href="depression-assessment.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Take 2-Min PHQ-9 Self-Test &rarr;</a>
-                    <a href="creyos.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD &amp; Cognitive Testing &rarr;</a>
-                    <a href="insurance.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance Plans &rarr;</a>
-                    <a href="locations.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">68+ Minnesota Areas Served &rarr;</a>
-                    <a href="faq.php" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Read Full FAQ &rarr;</a>
+                    <a href="depression-assessment" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Take 2-Min PHQ-9 Self-Test &rarr;</a>
+                    <a href="creyos" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Creyos ADHD &amp; Cognitive Testing &rarr;</a>
+                    <a href="insurance" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Accepted Insurance Plans &rarr;</a>
+                    <a href="locations" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">68+ Minnesota Areas Served &rarr;</a>
+                    <a href="faq" class="px-5 py-2.5 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Read Full FAQ &rarr;</a>
                 </div>
             </div>
         </div>
@@ -141,9 +141,9 @@ $page_schema = '
                 <?php
                 // Our three core services — interlinked.
                 $treatments = [
-                    ['t' => 'Neurostar® TMS', 'd' => 'Non-invasive, drug-free magnetic therapy — FDA-cleared for depression and OCD.', 'icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'link' => 'neurostar-tms.php'],
-                    ['t' => 'Medication Management', 'd' => 'Precise, closely monitored prescribing tailored to your biology and goals.', 'icon' => 'M19 7a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h14zm-9 4h4', 'link' => 'medication-management.php'],
-                    ['t' => 'Psychotherapy', 'd' => 'Compassionate, evidence-based talk therapy that heals the whole person.', 'icon' => 'M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z', 'link' => 'psychotherapy.php'],
+                    ['t' => 'Neurostar® TMS', 'd' => 'Non-invasive, drug-free magnetic therapy — FDA-cleared for depression and OCD.', 'icon' => 'M13 10V3L4 14h7v7l9-11h-7z', 'link' => 'neurostar-tms'],
+                    ['t' => 'Medication Management', 'd' => 'Precise, closely monitored prescribing tailored to your biology and goals.', 'icon' => 'M19 7a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h14zm-9 4h4', 'link' => 'medication-management'],
+                    ['t' => 'Psychotherapy', 'd' => 'Compassionate, evidence-based talk therapy that heals the whole person.', 'icon' => 'M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z', 'link' => 'psychotherapy'],
                 ];
                 foreach ($treatments as $tr): ?>
                 <a href="<?php echo $tr['link']; ?>" class="bg-[#FAFAFF] rounded-[1.5rem] p-7 border border-primary/8 hover:bg-white hover:shadow-lg hover:border-accent/30 hover:-translate-y-1 transition-all duration-300 group flex flex-col">

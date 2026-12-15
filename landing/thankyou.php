@@ -25,6 +25,13 @@ $page_description = "Thank you for your interest in Neurostar® TMS therapy. A c
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
     </script>
+    <!-- Google Tag Manager (GTM-NHT29255) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NHT29255"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
 
     <!-- Clarity Code -->
     <script type="text/javascript">
@@ -39,6 +46,8 @@ $page_description = "Thank you for your interest in Neurostar® TMS therapy. A c
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $page_title; ?></title>
     <meta name="description" content="<?php echo $page_description; ?>">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://tranquilmindsmentalhealth.com/landing/thankyou">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/logo/Tranquil-logo.png">
     <link rel="shortcut icon" type="image/png" href="assets/logo/Tranquil-logo.png">
@@ -106,7 +115,7 @@ $page_description = "Thank you for your interest in Neurostar® TMS therapy. A c
     <header class="w-full bg-[#0B0612] border-b border-white/10 py-4">
         <div class="container mx-auto px-6 flex items-center justify-between">
             <!-- Brand Logo & Text -->
-            <a href="index.php" class="flex items-center gap-1.5 md:gap-3 group">
+            <a href="./" class="flex items-center gap-1.5 md:gap-3 group">
                 <img src="assets/logo/Tranquil-logo.png" alt="Tranquil Minds Mental Health Logo" class="h-8 md:h-12 w-auto object-contain filter brightness-0 invert" width="1060" height="913">
                 <span class="font-heading text-white font-bold text-base md:text-2xl tracking-tight leading-none group-hover:text-purple-300 transition-colors">Tranquil Minds</span>
             </a>
@@ -139,7 +148,7 @@ $page_description = "Thank you for your interest in Neurostar® TMS therapy. A c
                 Thank you for reaching out to Tranquil Minds Mental Health. A clinical coordinator will review your information and call you at the phone number provided within 24 hours to schedule your free Neurostar® TMS consultation.
             </p>
             <!-- CTA Button -->
-            <a href="index.php" class="inline-block w-full py-4 bg-primary hover:bg-primary/95 text-white font-bold rounded-xl shadow-lg shadow-primary/15 transition-all text-base text-center">
+            <a href="./" class="inline-block w-full py-4 bg-primary hover:bg-primary/95 text-white font-bold rounded-xl shadow-lg shadow-primary/15 transition-all text-base text-center">
                 Return to Landing Page
             </a>
         </div>
@@ -169,7 +178,7 @@ $page_description = "Thank you for your interest in Neurostar® TMS therapy. A c
                 </div>
                 <!-- Action -->
                 <div class="text-center md:text-right">
-                    <a href="index.php" class="inline-block px-6 py-2.5 bg-primary hover:bg-primary/95 text-white font-bold rounded-full transition-all text-xs shadow-md">
+                    <a href="./" class="inline-block px-6 py-2.5 bg-primary hover:bg-primary/95 text-white font-bold rounded-full transition-all text-xs shadow-md">
                         Return Home
                     </a>
                 </div>

@@ -1,10 +1,10 @@
 <?php
-$page_title = "TMS Clinic SEO: Why Organic Search is Your Most Valuable Patient Channel | Tranquil Minds";
+$page_title = "TMS Clinic SEO: Organic Search Growth | Tranquil Minds";
 $page_description = "Learn why SEO and organic search are the most valuable patient acquisition channels for your TMS clinic. Maximize your reach and build topical authority.";
 $hero_title = 'TMS Clinic<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">SEO</span>';
 $hero_subtitle = 'Why Organic Search is Your Most Valuable Patient Channel.';
 $hero_badge = 'August 7, 2026 &middot; Practice Growth';
-$hero_byline      = 'Written by the <a href="../about.php" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Updated Nov 26, 2026';
+$hero_byline      = 'Written by the <a href="../about" class="underline decoration-white/40 underline-offset-4 hover:text-white">Tranquil Minds Mental Health</a> team · Updated Nov 26, 2026';
 $hero_cta1_text = 'Book a Free Consultation';
 $hero_cta1_link = '#contact';
 $hero_cta2_text = 'Read Guide';
@@ -108,16 +108,16 @@ $hero_cta2_link = '#content';
                     <h3 class="text-lg font-bold text-primary mb-2" style="font-family: 'Bauhaus Soft', cursive;">
                         Explore More Clinical &amp; Growth Resources</h3>
                     <div class="flex flex-wrap gap-2.5 text-xs font-bold mb-5 mt-3">
-                        <a href="how-to-get-more-patients.php"
+                        <a href="how-to-get-more-patients"
                             class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">10
                             Patient Growth Strategies</a>
-                        <a href="../neurostar-tms.php"
+                        <a href="../neurostar-tms"
                             class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">NeuroStar®
                             TMS Therapy</a>
-                        <a href="../tms-therapy-near-me.php"
+                        <a href="../tms-therapy-near-me"
                             class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">TMS
                             Therapy Near Me</a>
-                        <a href="index.php"
+                        <a href="./"
                             class="px-4 py-2 rounded-full bg-white border border-primary/10 text-primary hover:text-accent">All
                             Blog Articles</a>
                     </div>
@@ -137,7 +137,7 @@ $hero_cta2_link = '#content';
       "@graph": [
         {
           "@type": "BlogPosting",
-          "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo.php"},
+          "mainEntityOfPage": {"@type": "WebPage", "@id": "https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo"},
           "headline": "TMS Clinic SEO: Why Organic Search is Your Most Valuable Patient Channel",
           "description": "Learn why SEO and organic search are the most valuable patient acquisition channels for your TMS clinic. Maximize your reach and build topical authority.",
           "image": "https://tranquilmindsmentalhealth.com/assets/blog/tms_clinic_seo.png",
@@ -151,7 +151,7 @@ $hero_cta2_link = '#content';
           "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
             {"@type": "ListItem", "position": 2, "name": "Blog & Resources", "item": "https://tranquilmindsmentalhealth.com/blog/"},
-            {"@type": "ListItem", "position": 3, "name": "TMS Clinic SEO", "item": "https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo.php"}
+            {"@type": "ListItem", "position": 3, "name": "TMS Clinic SEO", "item": "https://tranquilmindsmentalhealth.com/blog/tms-clinic-seo"}
           ]
         }
       ]

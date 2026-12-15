@@ -59,7 +59,7 @@ if (empty($hide_contact)): ?>
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M5 13l4 4L19 7"></path>
                             </svg>
-                            <span class="text-primary/80 text-lg">Discuss practical matters like <a href="<?php echo $base_path; ?>insurance.php" class="text-accent font-semibold underline decoration-accent/40 hover:decoration-accent">insurance</a> and
+                            <span class="text-primary/80 text-lg">Discuss practical matters like <a href="<?php echo $base_path; ?>insurance" class="text-accent font-semibold underline decoration-accent/40 hover:decoration-accent">insurance</a> and
                                 scheduling</span>
                         </li>
                     </ul>
@@ -81,7 +81,7 @@ if (empty($hide_contact)): ?>
                                     612-429-8280
                                 </a>
                             </div>
-                            <a href="<?php echo $base_path; ?>depression-assessment.php" class="text-xs font-bold text-accent hover:text-primary transition-colors underline underline-offset-4">
+                            <a href="<?php echo $base_path; ?>depression-assessment" class="text-xs font-bold text-accent hover:text-primary transition-colors underline underline-offset-4">
                                 Take 2-Min Self-Test &rarr;
                             </a>
                         </div>
@@ -215,10 +215,10 @@ if (empty($hide_contact)): ?>
 
                         <!-- Links -->
                         <div class="flex justify-center gap-4 text-xs text-gray-400 mt-4">
-                            <a href="<?php echo $base_path; ?>privacy-policy.php"
+                            <a href="<?php echo $base_path; ?>privacy-policy"
                                 class="hover:text-accent transition-colors underline decoration-gray-300 hover:decoration-accent">Privacy
                                 Policy</a>
-                            <a href="<?php echo $base_path; ?>terms-of-service.php"
+                            <a href="<?php echo $base_path; ?>terms-of-service"
                                 class="hover:text-accent transition-colors underline decoration-gray-300 hover:decoration-accent">Terms
                                 of Service</a>
                         </div>
@@ -321,40 +321,40 @@ if (empty($hide_contact)): ?>
                             <div class="space-y-2.5">
                                 <h4 class="text-[10px] font-bold text-accent uppercase tracking-widest mb-2 opacity-80">
                                     Explore</h4>
-                                <a href="<?php echo $base_path; ?>about.php"
+                                <a href="<?php echo $base_path; ?>about"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">About
                                     Us</a>
-                                <a href="<?php echo $base_path; ?>about.php#team"
+                                <a href="<?php echo $base_path; ?>about#team"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Our
                                     Team</a>
-                                <a href="<?php echo $base_path; ?>testimonials.php"
+                                <a href="<?php echo $base_path; ?>testimonials"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Testimonials</a>
-                                <a href="<?php echo $base_path; ?>faq.php"
+                                <a href="<?php echo $base_path; ?>faq"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">FAQ</a>
                                 <a href="<?php echo $base_path; ?>blog/"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Blog</a>
-                                <a href="<?php echo $base_path; ?>careers.php"
+                                <a href="<?php echo $base_path; ?>careers"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Careers</a>
                             </div>
                             <div class="space-y-2.5">
                                 <h4 class="text-[10px] font-bold text-accent uppercase tracking-widest mb-2 opacity-80">
                                     Clinical</h4>
-                                 <a href="<?php echo $base_path; ?>neurostar-tms.php"
+                                 <a href="<?php echo $base_path; ?>neurostar-tms"
                                      class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Neurostar®
                                      TMS</a>
-                                <a href="<?php echo $base_path; ?>what-is-tms-therapy.php"
+                                <a href="<?php echo $base_path; ?>what-is-tms-therapy"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">What Is TMS?</a>
                                 <a href="<?php echo $base_path; ?>psychiatry/"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Psychiatry</a>
-                                <a href="<?php echo $base_path; ?>medication-management.php"
+                                <a href="<?php echo $base_path; ?>medication-management"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Medication Management</a>
-                                <a href="<?php echo $base_path; ?>psychotherapy.php"
+                                <a href="<?php echo $base_path; ?>psychotherapy"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Psychotherapy</a>
-                                <a href="<?php echo $base_path; ?>creyos.php"
+                                <a href="<?php echo $base_path; ?>creyos"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Creyos Testing</a>
-                                <a href="<?php echo $base_path; ?>conditions.php"
+                                <a href="<?php echo $base_path; ?>conditions"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Conditions</a>
-                                <a href="<?php echo $base_path; ?>insurance.php"
+                                <a href="<?php echo $base_path; ?>insurance"
                                     class="block text-sm text-gray-400 hover:text-white hover:translate-x-1 transition-all">Insurance</a>
                             </div>
                         </div>
@@ -432,80 +432,80 @@ if (empty($hide_contact)): ?>
                 <div class="mt-10 pt-8 border-t border-white/5">
                     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
                         <span class="text-[11px] font-bold text-accent uppercase tracking-widest">Regional Service Areas &amp; Hyperlocal TMS Hubs:</span>
-                        <a href="<?php echo $base_path; ?>locations.php" class="text-xs text-accent-light hover:text-white transition-colors flex items-center gap-1 font-semibold">
+                        <a href="<?php echo $base_path; ?>locations" class="text-xs text-accent-light hover:text-white transition-colors flex items-center gap-1 font-semibold">
                             <span>Explore Full 68+ Community Directory</span> &rarr;
                         </a>
                     </div>
                     <div class="flex flex-wrap gap-x-3 gap-y-2 text-xs text-white/40 leading-relaxed">
-                        <a href="<?php echo $base_path; ?>tms-therapy-monticello-mn.php" class="text-white/70 hover:text-accent-light transition-colors font-medium">Monticello (HQ)</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-monticello-mn" class="text-white/70 hover:text-accent-light transition-colors font-medium">Monticello (HQ)</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-near-me.php" class="hover:text-accent-light transition-colors">TMS Near Me</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-near-me" class="hover:text-accent-light transition-colors">TMS Near Me</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-buffalo-mn.php" class="hover:text-accent-light transition-colors">Buffalo</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-buffalo-mn" class="hover:text-accent-light transition-colors">Buffalo</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-st-michael-albertville-mn.php" class="hover:text-accent-light transition-colors">St. Michael &amp; Albertville</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-st-michael-albertville-mn" class="hover:text-accent-light transition-colors">St. Michael &amp; Albertville</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-albertville-mn.php" class="hover:text-accent-light transition-colors">Albertville</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-albertville-mn" class="hover:text-accent-light transition-colors">Albertville</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-delano-mn.php" class="hover:text-accent-light transition-colors">Delano</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-delano-mn" class="hover:text-accent-light transition-colors">Delano</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-annandale-mn.php" class="hover:text-accent-light transition-colors">Annandale</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-annandale-mn" class="hover:text-accent-light transition-colors">Annandale</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-maple-lake-mn.php" class="hover:text-accent-light transition-colors">Maple Lake</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-maple-lake-mn" class="hover:text-accent-light transition-colors">Maple Lake</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-clearwater-mn.php" class="hover:text-accent-light transition-colors">Clearwater</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-clearwater-mn" class="hover:text-accent-light transition-colors">Clearwater</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-elk-river-mn.php" class="hover:text-accent-light transition-colors">Elk River</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-elk-river-mn" class="hover:text-accent-light transition-colors">Elk River</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-big-lake-mn.php" class="hover:text-accent-light transition-colors">Big Lake</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-big-lake-mn" class="hover:text-accent-light transition-colors">Big Lake</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-becker-mn.php" class="hover:text-accent-light transition-colors">Becker</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-becker-mn" class="hover:text-accent-light transition-colors">Becker</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-zimmerman-mn.php" class="hover:text-accent-light transition-colors">Zimmerman</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-zimmerman-mn" class="hover:text-accent-light transition-colors">Zimmerman</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-princeton-mn.php" class="hover:text-accent-light transition-colors">Princeton</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-princeton-mn" class="hover:text-accent-light transition-colors">Princeton</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-st-cloud-mn.php" class="hover:text-accent-light transition-colors">St. Cloud</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-st-cloud-mn" class="hover:text-accent-light transition-colors">St. Cloud</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-sartell-mn.php" class="hover:text-accent-light transition-colors">Sartell</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-sartell-mn" class="hover:text-accent-light transition-colors">Sartell</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-sauk-rapids-mn.php" class="hover:text-accent-light transition-colors">Sauk Rapids</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-sauk-rapids-mn" class="hover:text-accent-light transition-colors">Sauk Rapids</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-waite-park-mn.php" class="hover:text-accent-light transition-colors">Waite Park</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-waite-park-mn" class="hover:text-accent-light transition-colors">Waite Park</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-maple-grove-mn.php" class="hover:text-accent-light transition-colors">Maple Grove</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-maple-grove-mn" class="hover:text-accent-light transition-colors">Maple Grove</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-plymouth-mn.php" class="hover:text-accent-light transition-colors">Plymouth</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-plymouth-mn" class="hover:text-accent-light transition-colors">Plymouth</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-rogers-mn.php" class="hover:text-accent-light transition-colors">Rogers</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-rogers-mn" class="hover:text-accent-light transition-colors">Rogers</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-otsego-mn.php" class="hover:text-accent-light transition-colors">Otsego</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-otsego-mn" class="hover:text-accent-light transition-colors">Otsego</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-dayton-mn.php" class="hover:text-accent-light transition-colors">Dayton</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-dayton-mn" class="hover:text-accent-light transition-colors">Dayton</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-ramsey-mn.php" class="hover:text-accent-light transition-colors">Ramsey</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-ramsey-mn" class="hover:text-accent-light transition-colors">Ramsey</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-anoka-mn.php" class="hover:text-accent-light transition-colors">Anoka</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-anoka-mn" class="hover:text-accent-light transition-colors">Anoka</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-champlin-mn.php" class="hover:text-accent-light transition-colors">Champlin</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-champlin-mn" class="hover:text-accent-light transition-colors">Champlin</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-wayzata-mn.php" class="hover:text-accent-light transition-colors">Wayzata</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-wayzata-mn" class="hover:text-accent-light transition-colors">Wayzata</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>tms-therapy-minnetonka-mn.php" class="hover:text-accent-light transition-colors">Minnetonka</a>
+                        <a href="<?php echo $base_path; ?>tms-therapy-minnetonka-mn" class="hover:text-accent-light transition-colors">Minnetonka</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>best-tms-clinic-minnesota.php" class="hover:text-accent-light transition-colors">Best TMS Clinic MN</a>
+                        <a href="<?php echo $base_path; ?>best-tms-clinic-minnesota" class="hover:text-accent-light transition-colors">Best TMS Clinic MN</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>insurance-covered-tms-therapy.php" class="hover:text-accent-light transition-colors">Insurance Covered TMS</a>
+                        <a href="<?php echo $base_path; ?>insurance-covered-tms-therapy" class="hover:text-accent-light transition-colors">Insurance Covered TMS</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>neurostar-tms-provider-near-me.php" class="hover:text-accent-light transition-colors">NeuroStar Provider Near Me</a>
+                        <a href="<?php echo $base_path; ?>neurostar-tms-provider-near-me" class="hover:text-accent-light transition-colors">NeuroStar Provider Near Me</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>depression-tms-therapy-maple-grove-mn.php" class="hover:text-accent-light transition-colors">Depression TMS</a>
+                        <a href="<?php echo $base_path; ?>depression-tms-therapy-maple-grove-mn" class="hover:text-accent-light transition-colors">Depression TMS</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>anxiety-treatment-elk-river-mn.php" class="hover:text-accent-light transition-colors">Anxiety Treatment</a>
+                        <a href="<?php echo $base_path; ?>anxiety-treatment-elk-river-mn" class="hover:text-accent-light transition-colors">Anxiety Treatment</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>ocd-treatment-st-cloud-mn.php" class="hover:text-accent-light transition-colors">OCD Care</a>
+                        <a href="<?php echo $base_path; ?>ocd-treatment-st-cloud-mn" class="hover:text-accent-light transition-colors">OCD Care</a>
                         <span>&bull;</span>
-                        <a href="<?php echo $base_path; ?>adolescent-mental-health-tms-maple-grove-mn.php" class="hover:text-accent-light transition-colors">Adolescent TMS (15+)</a>
+                        <a href="<?php echo $base_path; ?>adolescent-mental-health-tms-maple-grove-mn" class="hover:text-accent-light transition-colors">Adolescent TMS (15+)</a>
                     </div>
                 </div>
 
@@ -515,9 +515,9 @@ if (empty($hide_contact)): ?>
                     <div>&copy; 2026 Tranquil Minds Mental Health Inc.</div>
                     <a href="https://tmslist.com/clinic/tranquil-minds-mental-health-monticello-mn/" title="Tranquil Minds Mental Health on TMS List" style="display:inline-block;line-height:0"><img src="https://tmslist.com/badge/tranquil-minds-mental-health-monticello-mn.svg?layout=pill" width="180" height="40" alt="Tranquil Minds Mental Health is listed on TMS List" loading="lazy" style="border:0;max-width:100%;height:auto"></a>
                     <div class="flex gap-6">
-                        <a href="<?php echo $base_path; ?>privacy-policy.php" class="hover:text-white transition-colors">Privacy</a>
-                        <a href="<?php echo $base_path; ?>terms-of-service.php" class="hover:text-white transition-colors">Terms</a>
-                        <a href="<?php echo $base_path; ?>accessibility-statement.php" class="hover:text-white transition-colors">Accessibility</a>
+                        <a href="<?php echo $base_path; ?>privacy-policy" class="hover:text-white transition-colors">Privacy</a>
+                        <a href="<?php echo $base_path; ?>terms-of-service" class="hover:text-white transition-colors">Terms</a>
+                        <a href="<?php echo $base_path; ?>accessibility-statement" class="hover:text-white transition-colors">Accessibility</a>
                         <a href="#" onclick="return tmOpenCookieSettings()" class="hover:text-white transition-colors">Cookies</a>
                     </div>
                 </div>

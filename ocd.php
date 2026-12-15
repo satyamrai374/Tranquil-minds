@@ -2,7 +2,7 @@
 $cond = [
     'form_condition'   => 'OCD',
     'page_title'       => 'OCD Treatment Monticello MN | OCD Therapy Near Me',
-    'page_description' => 'Specialized OCD treatment near me in Monticello, MN. Exposure and Response Prevention (ERP) therapy, FDA-cleared Neurostar® TMS for OCD, and medication management to break the cycle.',
+    'page_description' => 'Specialized OCD treatment in Monticello, MN — Exposure and Response Prevention (ERP) therapy, FDA-cleared NeuroStar® TMS for OCD, and medication care.',
     'hero_title'       => 'OCD Treatment in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>',
     'hero_subtitle'    => 'OCD is far more than “being neat” — and it is highly treatable. At Tranquil Minds, we use specialized, evidence-based care to help you take back control.',
     'hero_badge'       => 'Conditions We Treat · OCD',
@@ -12,7 +12,7 @@ $cond = [
         'heading'    => 'TMS therapy for OCD in Monticello, MN',
         'paras'      => [
             'OCD traps the mind in a loop: distressing intrusive thoughts (obsessions) drive repetitive behaviors (compulsions) meant to relieve the anxiety. It can be exhausting, isolating, and far more than being tidy.',
-            'OCD is highly treatable. With specialized, evidence-based care, including <a href="neurostar-tms.php" class="text-accent hover:underline font-medium">Neurostar TMS therapy</a> and <a href="medication-management.php" class="text-accent hover:underline font-medium">medication management</a>, the cycle can be interrupted — and you can take back the time and freedom it steals.',
+            'OCD is highly treatable. With specialized, evidence-based care, including <a href="neurostar-tms" class="text-accent hover:underline font-medium">Neurostar TMS therapy</a> and <a href="medication-management" class="text-accent hover:underline font-medium">medication management</a>, the cycle can be interrupted — and you can take back the time and freedom it steals.',
         ],
         'points'     => [
             'A recognized medical condition — not a personality quirk',

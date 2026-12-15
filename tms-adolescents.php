@@ -8,7 +8,7 @@ $page_schema = '
     {
       "@type": "MedicalTherapy",
       "name": "NeuroStar® TMS Therapy for Adolescents (Ages 15-21)",
-      "url": "https://tranquilmindsmentalhealth.com/tms-adolescents.php",
+      "url": "https://tranquilmindsmentalhealth.com/tms-adolescents",
       "recognizingAuthority": {"@type": "Organization", "name": "U.S. Food and Drug Administration (FDA)"},
       "relevantSpecialty": {"@type": "MedicalSpecialty", "name": "Psychiatric"},
       "indication": ["Adolescent Major Depressive Disorder (Ages 15-21)"],
@@ -18,8 +18,8 @@ $page_schema = '
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms.php"},
-        {"@type": "ListItem", "position": 3, "name": "TMS for Adolescents", "item": "https://tranquilmindsmentalhealth.com/tms-adolescents.php"}
+        {"@type": "ListItem", "position": 2, "name": "NeuroStar® TMS", "item": "https://tranquilmindsmentalhealth.com/neurostar-tms"},
+        {"@type": "ListItem", "position": 3, "name": "TMS for Adolescents", "item": "https://tranquilmindsmentalhealth.com/tms-adolescents"}
       ]
     },
     {
@@ -287,7 +287,7 @@ $hero_cta2_link   = '#how';
             </div>
 
             <div class="text-center mt-10 fade-in-section">
-                <a href="adolescent-mental-health.php" class="inline-flex items-center gap-2 text-accent font-bold text-base hover:text-primary transition-colors">
+                <a href="adolescent-mental-health" class="inline-flex items-center gap-2 text-accent font-bold text-base hover:text-primary transition-colors">
                     Explore our full adolescent mental-health care
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                 </a>
@@ -331,11 +331,11 @@ $hero_cta2_link   = '#how';
                 <div class="mt-10 bg-[#FAFAFF] border border-primary/10 rounded-3xl p-6 fade-in-section">
                     <div class="text-xs font-bold uppercase tracking-widest text-primary/60 mb-3">Related Teen Care &amp; Guides</div>
                     <div class="flex flex-wrap gap-2.5">
-                        <a href="adolescent-mental-health.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Adolescent Mental Health</a>
-                        <a href="neurostar-tms.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Overview</a>
-                        <a href="blog/is-neurostar-tms-therapy-safe.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Adolescent TMS Safety</a>
-                        <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage</a>
-                        <a href="adolescent-tms-therapy-monticello-mn.php" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Monticello Teen TMS</a>
+                        <a href="adolescent-mental-health" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Adolescent Mental Health</a>
+                        <a href="neurostar-tms" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">NeuroStar® TMS Overview</a>
+                        <a href="blog/is-neurostar-tms-therapy-safe" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Adolescent TMS Safety</a>
+                        <a href="insurance-covered-tms-therapy" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Insurance Coverage</a>
+                        <a href="adolescent-tms-therapy-monticello-mn" class="px-4 py-2 rounded-full bg-white border border-primary/10 text-xs font-bold text-primary hover:border-accent hover:text-accent transition-colors">Monticello Teen TMS</a>
                     </div>
                 </div>
             </div>

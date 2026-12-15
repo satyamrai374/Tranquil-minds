@@ -5,7 +5,7 @@ $cond = [
         'text'  => 'Creyos offers a gentle, objective way to measure how you’re really doing cognitively — supporting complete, compassionate postpartum care.',
         'strip' => 'landing/assets/creyos/Banner%202%20-%20v1.png',
     ],
-    'page_title'       => 'Postpartum Depression Treatment Monticello MN | Psychiatrist Near Me',
+    'page_title'       => 'Postpartum Depression Care Monticello MN | Psychiatrist Near Me',
     'page_description' => 'Compassionate postpartum depression treatment in Monticello, MN. A psychiatrist in Monticello, MN offering sensitive, judgment-free care for new parents.',
     'hero_title'       => 'Postpartum Depression Treatment in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>',
     'hero_subtitle'    => 'The arrival of a baby can bring unexpected darkness. Postpartum depression is common, real, and very treatable — and you deserve support.',

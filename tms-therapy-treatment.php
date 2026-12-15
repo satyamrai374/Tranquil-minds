@@ -215,10 +215,10 @@ HTML;
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 <?php
                 $treats = [
-                    ['t' => 'Depression (MDD)', 'd' => 'For adults with major depressive disorder — especially when antidepressants haven’t brought relief.', 'link' => 'depression.php', 'img' => 'assets/home/depression.png'],
-                    ['t' => 'Anxious Depression', 'd' => 'FDA-cleared for adults whose depression comes with co-occurring anxiety.', 'link' => 'anxiety.php', 'img' => 'assets/home/anxiety.png'],
-                    ['t' => 'OCD', 'd' => 'FDA-cleared as a treatment for obsessive-compulsive disorder in adults.', 'link' => 'ocd.php', 'img' => 'assets/home/ocd.png', 'pos' => 'center 30%'],
-                    ['t' => 'Adolescent Depression', 'd' => 'FDA-cleared as an add-on therapy for depression in adolescents ages 15–21.', 'link' => 'adolescent-mental-health.php', 'img' => 'assets/home/adolescent-mental-health.png'],
+                    ['t' => 'Depression (MDD)', 'd' => 'For adults with major depressive disorder — especially when antidepressants haven’t brought relief.', 'link' => 'depression', 'img' => 'assets/home/depression.png'],
+                    ['t' => 'Anxious Depression', 'd' => 'FDA-cleared for adults whose depression comes with co-occurring anxiety.', 'link' => 'anxiety', 'img' => 'assets/home/anxiety.png'],
+                    ['t' => 'OCD', 'd' => 'FDA-cleared as a treatment for obsessive-compulsive disorder in adults.', 'link' => 'ocd', 'img' => 'assets/home/ocd.png', 'pos' => 'center 30%'],
+                    ['t' => 'Adolescent Depression', 'd' => 'FDA-cleared as an add-on therapy for depression in adolescents ages 15–21.', 'link' => 'adolescent-mental-health', 'img' => 'assets/home/adolescent-mental-health.png'],
                 ];
                 foreach ($treats as $t): ?>
                 <a href="<?php echo $t['link']; ?>" class="group bg-white rounded-[1.5rem] overflow-hidden border border-primary/8 shadow-sm hover:shadow-xl hover:border-accent/30 hover:-translate-y-1 transition-all duration-300 flex flex-col">
@@ -420,7 +420,7 @@ HTML;
                             Book with Roxanne
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                         </a>
-                        <a href="about.php" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
+                        <a href="about" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white border border-primary/15 text-primary rounded-full font-bold hover:border-primary/40 transition-all duration-300">
                             Meet the Full Team
                         </a>
                     </div>

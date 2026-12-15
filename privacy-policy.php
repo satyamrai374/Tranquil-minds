@@ -9,14 +9,14 @@ $page_schema      = '
     {
       "@type": "WebPage",
       "name": "Privacy Policy | Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/privacy-policy.php",
+      "url": "https://tranquilmindsmentalhealth.com/privacy-policy",
       "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://tranquilmindsmentalhealth.com/privacy-policy.php"}
+        {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://tranquilmindsmentalhealth.com/privacy-policy"}
       ]
     }
   ]

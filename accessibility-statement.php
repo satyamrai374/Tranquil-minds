@@ -9,14 +9,14 @@ $page_schema      = '
     {
       "@type": "WebPage",
       "name": "Accessibility Statement | Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/accessibility-statement.php",
+      "url": "https://tranquilmindsmentalhealth.com/accessibility-statement",
       "isPartOf": {"@id": "https://tranquilmindsmentalhealth.com/#website"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Accessibility Statement", "item": "https://tranquilmindsmentalhealth.com/accessibility-statement.php"}
+        {"@type": "ListItem", "position": 2, "name": "Accessibility Statement", "item": "https://tranquilmindsmentalhealth.com/accessibility-statement"}
       ]
     }
   ]

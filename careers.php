@@ -7,7 +7,7 @@ $hero_badge       = 'Careers';
 $hero_cta1_text   = 'Apply Now';
 $hero_cta1_link   = '#apply';
 $hero_cta2_text   = 'Meet the Team';
-$hero_cta2_link   = 'about.php#team';
+$hero_cta2_link   = 'about#team';
 $hide_contact     = true; // Careers page has its own application form — hide the footer contact form
 $page_schema = '
 <script type="application/ld+json">
@@ -17,14 +17,14 @@ $page_schema = '
     {
       "@type": "WebPage",
       "name": "Careers at Tranquil Minds Mental Health",
-      "url": "https://tranquilmindsmentalhealth.com/careers.php",
+      "url": "https://tranquilmindsmentalhealth.com/careers",
       "about": {"@id": "https://tranquilmindsmentalhealth.com/#clinic"}
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tranquilmindsmentalhealth.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Careers", "item": "https://tranquilmindsmentalhealth.com/careers.php"}
+        {"@type": "ListItem", "position": 2, "name": "Careers", "item": "https://tranquilmindsmentalhealth.com/careers"}
       ]
     }
   ]

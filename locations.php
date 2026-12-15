@@ -8,7 +8,7 @@ $page_schema = '
       "@type": "MedicalClinic",
       "image": "https://tranquilmindsmentalhealth.com/assets/clinic.png",
       "name": "Tranquil Minds Mental Health - Locations & Service Areas",
-      "url": "https://tranquilmindsmentalhealth.com/locations.php",
+      "url": "https://tranquilmindsmentalhealth.com/locations",
       "logo": "https://tranquilmindsmentalhealth.com/assets/logo/Tranquil-logo.png",
       "description": "Comprehensive mental wellness clinic and certified NeuroStar TMS provider serving Monticello, Buffalo, Elk River, Big Lake, St. Michael, Maple Grove, St. Cloud, and communities across Wright, Sherburne, Hennepin, and Stearns counties.",
       "telephone": "+16124298280",
@@ -60,7 +60,7 @@ $page_schema = '
           "@type": "ListItem",
           "position": 2,
           "name": "Service Areas & Locations",
-          "item": "https://tranquilmindsmentalhealth.com/locations.php"
+          "item": "https://tranquilmindsmentalhealth.com/locations"
         }
       ]
     },
@@ -146,7 +146,7 @@ $hero_cta2_link   = '#contact';
     <!-- ===== BREADCRUMB ===== -->
     <div class="bg-[#FAFAFF] border-b border-primary/5 py-3">
         <div class="container mx-auto px-6 text-xs text-gray-500 flex items-center gap-2">
-            <a href="index.php" class="hover:text-primary transition-colors">Home</a>
+            <a href="./" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
             <span class="text-primary font-semibold">Service Areas &amp; Locations</span>
         </div>
@@ -188,10 +188,10 @@ $hero_cta2_link   = '#contact';
                         A Serene Sanctuary in the Heart of Monticello, MN
                     </h2>
                     <p class="text-gray-600 text-lg leading-relaxed mb-6 font-light">
-                        Tranquil Minds Mental Health was founded to give Central Minnesota residents an alternative to congested hospital systems and sterile clinical environments. Nestled conveniently on Broadway Street in downtown Monticello, our modern boutique clinic provides peaceful, non-assembly-line psychiatric care. We specialize in <a href="neurostar-tms.php" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a>, <a href="medication-management.php" class="text-accent font-semibold hover:underline">medication management</a>, and <a href="psychotherapy.php" class="text-accent font-semibold hover:underline">psychotherapy</a>.
+                        Tranquil Minds Mental Health was founded to give Central Minnesota residents an alternative to congested hospital systems and sterile clinical environments. Nestled conveniently on Broadway Street in downtown Monticello, our modern boutique clinic provides peaceful, non-assembly-line psychiatric care. We specialize in <a href="neurostar-tms" class="text-accent font-semibold hover:underline">NeuroStar® TMS therapy</a>, <a href="medication-management" class="text-accent font-semibold hover:underline">medication management</a>, and <a href="psychotherapy" class="text-accent font-semibold hover:underline">psychotherapy</a>.
                     </p>
                     <p class="text-gray-600 text-base leading-relaxed mb-8">
-                        Whether you are traveling from just across the Mississippi River in <a href="tms-therapy-big-lake-mn.php" class="text-primary font-bold hover:text-accent transition-colors">Big Lake</a> or commuting along I-94 from <a href="tms-therapy-buffalo-mn.php" class="text-primary font-bold hover:text-accent transition-colors">Buffalo</a>, <a href="tms-therapy-st-michael-albertville-mn.php" class="text-primary font-bold hover:text-accent transition-colors">St. Michael &amp; Albertville</a>, or <a href="tms-therapy-maple-grove-mn.php" class="text-primary font-bold hover:text-accent transition-colors">Maple Grove</a>, our doors are open with zero waitlists, free on-site parking, and a caring team dedicated solely to your healing. Explore our <a href="tms-therapy-near-me.php" class="text-accent font-semibold hover:underline">TMS clinic locator guide</a> to check travel distances.
+                        Whether you are traveling from just across the Mississippi River in <a href="tms-therapy-big-lake-mn" class="text-primary font-bold hover:text-accent transition-colors">Big Lake</a> or commuting along I-94 from <a href="tms-therapy-buffalo-mn" class="text-primary font-bold hover:text-accent transition-colors">Buffalo</a>, <a href="tms-therapy-st-michael-albertville-mn" class="text-primary font-bold hover:text-accent transition-colors">St. Michael &amp; Albertville</a>, or <a href="tms-therapy-maple-grove-mn" class="text-primary font-bold hover:text-accent transition-colors">Maple Grove</a>, our doors are open with zero waitlists, free on-site parking, and a caring team dedicated solely to your healing. Explore our <a href="tms-therapy-near-me" class="text-accent font-semibold hover:underline">TMS clinic locator guide</a> to check travel distances.
                     </p>
 
                     <div class="grid sm:grid-cols-3 gap-4 mb-8">
@@ -205,7 +205,7 @@ $hero_cta2_link   = '#contact';
                         </div>
                         <div class="bg-white p-5 rounded-2xl border border-primary/10 shadow-sm">
                             <div class="text-accent font-bold text-2xl mb-1" style="font-family: 'Bauhaus Soft', cursive;">100% In-Network</div>
-                            <div class="text-xs text-gray-500 uppercase tracking-wider"><a href="insurance-covered-tms-therapy.php" class="hover:underline">MN Insurance &amp; Medicare</a></div>
+                            <div class="text-xs text-gray-500 uppercase tracking-wider"><a href="insurance-covered-tms-therapy" class="hover:underline">MN Insurance &amp; Medicare</a></div>
                         </div>
                     </div>
 
@@ -247,21 +247,21 @@ $hero_cta2_link   = '#contact';
                     Conveniently Close to Home
                 </h2>
                 <p class="text-gray-600 text-lg">
-                    NeuroStar® TMS sessions take only 19 minutes once daily. Because you remain fully awake with no sedation, patients easily fit appointments into morning routines or lunch hours. Learn <a href="what-is-tms-therapy.php" class="text-accent font-semibold hover:underline">what TMS therapy is</a> and how it gently awakens dormant mood circuits.
+                    NeuroStar® TMS sessions take only 19 minutes once daily. Because you remain fully awake with no sedation, patients easily fit appointments into morning routines or lunch hours. Learn <a href="what-is-tms-therapy" class="text-accent font-semibold hover:underline">what TMS therapy is</a> and how it gently awakens dormant mood circuits.
                 </p>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 fade-in-section">
                 <?php
                 $commutes = [
-                    ['city' => 'Big Lake, MN', 'time' => '4 - 6 mins', 'dist' => '3 miles', 'route' => 'MN-25 S across the river bridge', 'link' => 'tms-therapy-big-lake-mn.php'],
-                    ['city' => 'Buffalo, MN', 'time' => '10 - 13 mins', 'dist' => '10 miles', 'route' => 'Direct North on MN-25 N', 'link' => 'tms-therapy-buffalo-mn.php'],
-                    ['city' => 'Albertville / STMA', 'time' => '9 - 12 mins', 'dist' => '9 miles', 'route' => 'Direct West on I-94 W (Exit 193)', 'link' => 'tms-therapy-st-michael-albertville-mn.php'],
-                    ['city' => 'Becker, MN', 'time' => '8 - 11 mins', 'dist' => '8 miles', 'route' => 'US-10 E to MN-25 S', 'link' => 'tms-therapy-becker-mn.php'],
-                    ['city' => 'Otsego, MN', 'time' => '12 - 15 mins', 'dist' => '12 miles', 'route' => 'County Rd 39 or I-94 W', 'link' => 'tms-therapy-otsego-mn.php'],
-                    ['city' => 'Elk River, MN', 'time' => '14 - 17 mins', 'dist' => '15 miles', 'route' => 'US-10 W or MN-101 to I-94', 'link' => 'tms-therapy-elk-river-mn.php'],
-                    ['city' => 'Rogers, MN', 'time' => '15 - 18 mins', 'dist' => '16 miles', 'route' => 'I-94 W straight into Monticello', 'link' => 'tms-therapy-rogers-mn.php'],
-                    ['city' => 'Maple Grove, MN', 'time' => '20 - 24 mins', 'dist' => '24 miles', 'route' => 'I-94 W (Reverse traffic commute)', 'link' => 'tms-therapy-maple-grove-mn.php'],
+                    ['city' => 'Big Lake, MN', 'time' => '4 - 6 mins', 'dist' => '3 miles', 'route' => 'MN-25 S across the river bridge', 'link' => 'tms-therapy-big-lake-mn'],
+                    ['city' => 'Buffalo, MN', 'time' => '10 - 13 mins', 'dist' => '10 miles', 'route' => 'Direct North on MN-25 N', 'link' => 'tms-therapy-buffalo-mn'],
+                    ['city' => 'Albertville / STMA', 'time' => '9 - 12 mins', 'dist' => '9 miles', 'route' => 'Direct West on I-94 W (Exit 193)', 'link' => 'tms-therapy-st-michael-albertville-mn'],
+                    ['city' => 'Becker, MN', 'time' => '8 - 11 mins', 'dist' => '8 miles', 'route' => 'US-10 E to MN-25 S', 'link' => 'tms-therapy-becker-mn'],
+                    ['city' => 'Otsego, MN', 'time' => '12 - 15 mins', 'dist' => '12 miles', 'route' => 'County Rd 39 or I-94 W', 'link' => 'tms-therapy-otsego-mn'],
+                    ['city' => 'Elk River, MN', 'time' => '14 - 17 mins', 'dist' => '15 miles', 'route' => 'US-10 W or MN-101 to I-94', 'link' => 'tms-therapy-elk-river-mn'],
+                    ['city' => 'Rogers, MN', 'time' => '15 - 18 mins', 'dist' => '16 miles', 'route' => 'I-94 W straight into Monticello', 'link' => 'tms-therapy-rogers-mn'],
+                    ['city' => 'Maple Grove, MN', 'time' => '20 - 24 mins', 'dist' => '24 miles', 'route' => 'I-94 W (Reverse traffic commute)', 'link' => 'tms-therapy-maple-grove-mn'],
                 ];
                 foreach ($commutes as $c): ?>
                 <a href="<?php echo $c['link']; ?>" class="group bg-[#FAFAFF] hover:bg-primary p-6 rounded-3xl border border-primary/10 hover:border-transparent transition-all duration-300 hover:shadow-xl hover:-translate-y-1 block">
@@ -296,7 +296,7 @@ $hero_cta2_link   = '#contact';
                     Explore Hyperlocal &amp; Targeted Pages
                 </h2>
                 <p class="text-white/70 text-lg">
-                    Discover specialized care guides, verified driving routes to our Monticello clinic, insurance coverage matrices, and condition-specific TMS treatments across 68+ Central Minnesota communities and search hubs. Check why we are rated among the <a href="best-tms-clinic-minnesota.php" class="text-accent-light underline">best TMS clinics in Minnesota</a>.
+                    Discover specialized care guides, verified driving routes to our Monticello clinic, insurance coverage matrices, and condition-specific TMS treatments across 68+ Central Minnesota communities and search hubs. Check why we are rated among the <a href="best-tms-clinic-minnesota" class="text-accent-light underline">best TMS clinics in Minnesota</a>.
                 </p>
             </div>
 
@@ -314,12 +314,12 @@ $hero_cta2_link   = '#contact';
                     <h3 class="text-2xl font-bold mb-3 font-heading text-white">Monticello Clinic</h3>
                     <p class="text-white/60 text-xs mb-5">Specialized psychiatric suites and complete TMS programs located right at 154 E Broadway.</p>
                     <ul class="space-y-2.5">
-                        <li><a href="tms-therapy-monticello-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Monticello, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="depression-tms-therapy-monticello-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="anxiety-treatment-monticello-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="ocd-treatment-monticello-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="treatment-resistant-depression-monticello-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Treatment-Resistant Depression Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="adolescent-tms-therapy-monticello-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Adolescent TMS Monticello (15+)</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-monticello-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Monticello, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="depression-tms-therapy-monticello-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="anxiety-treatment-monticello-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="ocd-treatment-monticello-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="treatment-resistant-depression-monticello-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Treatment-Resistant Depression Monticello</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="adolescent-tms-therapy-monticello-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Adolescent TMS Monticello (15+)</span> <span class="text-white/40">&rarr;</span></a></li>
                     </ul>
                 </div>
 
@@ -334,18 +334,18 @@ $hero_cta2_link   = '#contact';
                     <h3 class="text-2xl font-bold mb-3 font-heading text-white">Wright County Towns</h3>
                     <p class="text-white/60 text-xs mb-5">Fast access via MN-25, MN-55, and I-94 with free parking and zero hospital waitlists.</p>
                     <ul class="space-y-2 max-h-[300px] overflow-y-auto pr-1">
-                        <li><a href="tms-therapy-buffalo-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Buffalo, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-st-michael-albertville-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS St. Michael &amp; Albertville</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-albertville-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Albertville, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-delano-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Delano, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-annandale-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Annandale, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-maple-lake-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Maple Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-clearwater-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Clearwater, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-rockford-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Rockford, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-hanover-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Hanover, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-montrose-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Montrose, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-howard-lake-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Howard Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-cokato-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Cokato, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-buffalo-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Buffalo, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-st-michael-albertville-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS St. Michael &amp; Albertville</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-albertville-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Albertville, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-delano-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Delano, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-annandale-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Annandale, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-maple-lake-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Maple Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-clearwater-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Clearwater, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-rockford-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Rockford, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-hanover-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Hanover, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-montrose-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Montrose, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-howard-lake-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Howard Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-cokato-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Cokato, MN</span> <span class="text-white/40">&rarr;</span></a></li>
                     </ul>
                 </div>
 
@@ -360,20 +360,20 @@ $hero_cta2_link   = '#contact';
                     <h3 class="text-2xl font-bold mb-3 font-heading text-white">Sherburne &amp; Stearns</h3>
                     <p class="text-white/60 text-xs mb-5">Serving US-10, MN-25, and MN-23 communities seeking outpatient, non-invasive neuromodulation.</p>
                     <ul class="space-y-2 max-h-[300px] overflow-y-auto pr-1">
-                        <li><a href="tms-therapy-elk-river-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Elk River, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-big-lake-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Big Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-becker-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Becker, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-zimmerman-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Zimmerman, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-princeton-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Princeton, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-clear-lake-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Clear Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-st-cloud-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy St. Cloud, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-sartell-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Sartell, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-sauk-rapids-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Sauk Rapids, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-waite-park-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Waite Park, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-st-joseph-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy St. Joseph, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-cold-spring-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Cold Spring, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-ramsey-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Ramsey, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-anoka-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Anoka, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-elk-river-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Elk River, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-big-lake-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Big Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-becker-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Becker, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-zimmerman-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Zimmerman, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-princeton-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Princeton, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-clear-lake-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Clear Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-st-cloud-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy St. Cloud, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-sartell-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Sartell, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-sauk-rapids-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Sauk Rapids, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-waite-park-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Waite Park, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-st-joseph-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy St. Joseph, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-cold-spring-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Cold Spring, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-ramsey-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Ramsey, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-anoka-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Anoka, MN</span> <span class="text-white/40">&rarr;</span></a></li>
                     </ul>
                 </div>
 
@@ -388,21 +388,21 @@ $hero_cta2_link   = '#contact';
                     <h3 class="text-2xl font-bold mb-3 font-heading text-white">West Hennepin &amp; Metro</h3>
                     <p class="text-white/60 text-xs mb-5">Reverse-commute convenience along I-94 and US-12 away from congested Twin Cities traffic.</p>
                     <ul class="space-y-2 max-h-[300px] overflow-y-auto pr-1">
-                        <li><a href="tms-therapy-maple-grove-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Maple Grove, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-rogers-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Rogers, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-otsego-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Otsego, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-dayton-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Dayton, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-plymouth-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Plymouth, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-osseo-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Osseo, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-corcoran-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Corcoran, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-greenfield-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Greenfield, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-medina-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Medina, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-wayzata-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Wayzata, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-long-lake-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Long Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-minnetonka-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Minnetonka, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-mound-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Mound, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-champlin-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Champlin, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="tms-therapy-coon-rapids-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Coon Rapids, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-maple-grove-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Maple Grove, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-rogers-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Rogers, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-otsego-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Otsego, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-dayton-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Dayton, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-plymouth-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Plymouth, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-osseo-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Osseo, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-corcoran-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Corcoran, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-greenfield-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Greenfield, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-medina-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Medina, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-wayzata-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Wayzata, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-long-lake-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Long Lake, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-minnetonka-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Minnetonka, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-mound-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Mound, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-champlin-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Champlin, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-coon-rapids-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TMS Therapy Coon Rapids, MN</span> <span class="text-white/40">&rarr;</span></a></li>
                     </ul>
                 </div>
 
@@ -417,23 +417,23 @@ $hero_cta2_link   = '#contact';
                     <h3 class="text-2xl font-bold mb-3 font-heading text-white">Condition Centers</h3>
                     <p class="text-white/60 text-xs mb-5">FDA-cleared protocols for Depression, Anxiety, OCD, TRD, and Adolescent Mental Health.</p>
                     <ul class="space-y-2 max-h-[300px] overflow-y-auto pr-1">
-                        <li><a href="depression-tms-therapy-buffalo-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Buffalo, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="depression-tms-therapy-maple-grove-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="depression-tms-therapy-elk-river-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Elk River</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="depression-tms-therapy-st-cloud-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS St. Cloud</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="depression-tms-therapy-rogers-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Rogers, MN</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="anxiety-tms-treatment-big-lake-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety TMS Care Big Lake</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="anxiety-treatment-maple-grove-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="anxiety-treatment-elk-river-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Elk River</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="anxiety-treatment-st-cloud-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment St. Cloud</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="anxiety-treatment-otsego-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Otsego</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="ocd-treatment-elk-river-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment Elk River</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="ocd-treatment-maple-grove-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="ocd-treatment-st-cloud-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment St. Cloud</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="treatment-resistant-depression-st-michael-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TRD Treatment St. Michael</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="treatment-resistant-depression-maple-grove-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TRD Treatment Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="adolescent-mental-health-tms-maple-grove-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Teen TMS Maple Grove (15+)</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="adolescent-mental-health-tms-st-michael-mn.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Adolescent TMS St. Michael (15+)</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="depression-tms-therapy-buffalo-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Buffalo, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="depression-tms-therapy-maple-grove-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="depression-tms-therapy-elk-river-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Elk River</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="depression-tms-therapy-st-cloud-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS St. Cloud</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="depression-tms-therapy-rogers-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Depression TMS Rogers, MN</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="anxiety-tms-treatment-big-lake-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety TMS Care Big Lake</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="anxiety-treatment-maple-grove-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="anxiety-treatment-elk-river-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Elk River</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="anxiety-treatment-st-cloud-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment St. Cloud</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="anxiety-treatment-otsego-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Anxiety Treatment Otsego</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="ocd-treatment-elk-river-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment Elk River</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="ocd-treatment-maple-grove-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="ocd-treatment-st-cloud-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>OCD Treatment St. Cloud</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="treatment-resistant-depression-st-michael-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TRD Treatment St. Michael</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="treatment-resistant-depression-maple-grove-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>TRD Treatment Maple Grove</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="adolescent-mental-health-tms-maple-grove-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Teen TMS Maple Grove (15+)</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="adolescent-mental-health-tms-st-michael-mn" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-1 border-b border-white/5 transition-colors"><span>Adolescent TMS St. Michael (15+)</span> <span class="text-white/40">&rarr;</span></a></li>
                     </ul>
                 </div>
 
@@ -448,10 +448,10 @@ $hero_cta2_link   = '#contact';
                     <h3 class="text-2xl font-bold mb-3 font-heading text-white">Targeted Search Hubs</h3>
                     <p class="text-white/60 text-xs mb-5">In-depth clinical explanations, technology comparisons, and insurance qualification guides.</p>
                     <ul class="space-y-3">
-                        <li><a href="tms-therapy-near-me.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>TMS Therapy Near Me &bull; Travel Matrix</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="best-tms-clinic-minnesota.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>Best TMS Clinic in Minnesota &bull; Comparison</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="insurance-covered-tms-therapy.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>Insurance-Covered TMS &bull; BCBS, HealthPartners, Medicare</span> <span class="text-white/40">&rarr;</span></a></li>
-                        <li><a href="neurostar-tms-provider-near-me.php" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>NeuroStar® Provider Near Me &bull; Contact Coil Technology</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="tms-therapy-near-me" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>TMS Therapy Near Me &bull; Travel Matrix</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="best-tms-clinic-minnesota" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>Best TMS Clinic in Minnesota &bull; Comparison</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="insurance-covered-tms-therapy" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>Insurance-Covered TMS &bull; BCBS, HealthPartners, Medicare</span> <span class="text-white/40">&rarr;</span></a></li>
+                        <li><a href="neurostar-tms-provider-near-me" class="text-white/80 hover:text-accent-light text-xs flex items-center justify-between py-2 border-b border-white/5 transition-colors"><span>NeuroStar® Provider Near Me &bull; Contact Coil Technology</span> <span class="text-white/40">&rarr;</span></a></li>
                     </ul>
                     <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between">
                         <span class="text-xs text-white/50">Need assistance checking coverage?</span>
@@ -481,7 +481,7 @@ $hero_cta2_link   = '#contact';
                             Personalized Provider Relationships
                         </h3>
                         <p class="text-sm leading-relaxed mb-4">
-                            At Tranquil Minds, you are treated directly by founder Roxanne DoBrava, APRN-CNP, PMHNP-BC, rather than rotated through different medical residents or hospital shifts. Read more on our <a href="about.php" class="text-accent font-semibold hover:underline">About Us page</a>.
+                            At Tranquil Minds, you are treated directly by founder Roxanne DoBrava, APRN-CNP, PMHNP-BC, rather than rotated through different medical residents or hospital shifts. Read more on our <a href="about" class="text-accent font-semibold hover:underline">About Us page</a>.
                         </p>
                     </div>
                     <div>
@@ -499,7 +499,7 @@ $hero_cta2_link   = '#contact';
                             Objective Cognitive Progress
                         </h3>
                         <p class="text-sm leading-relaxed mb-4">
-                            We incorporate <a href="creyos.php" class="text-accent font-semibold hover:underline">Creyos cognitive health assessments</a> alongside clinical ratings so you can quantitatively see your memory, attention, and mood circuits improving.
+                            We incorporate <a href="creyos" class="text-accent font-semibold hover:underline">Creyos cognitive health assessments</a> alongside clinical ratings so you can quantitatively see your memory, attention, and mood circuits improving.
                         </p>
                     </div>
                     <div>
@@ -535,7 +535,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Tranquil Minds serves communities throughout Wright, Sherburne, Hennepin, and Stearns counties, including Monticello, <a href="tms-therapy-buffalo-mn.php" class="text-accent hover:underline">Buffalo</a>, <a href="tms-therapy-elk-river-mn.php" class="text-accent hover:underline">Elk River</a>, <a href="tms-therapy-big-lake-mn.php" class="text-accent hover:underline">Big Lake</a>, <a href="tms-therapy-st-michael-albertville-mn.php" class="text-accent hover:underline">St. Michael &amp; Albertville</a>, <a href="tms-therapy-otsego-mn.php" class="text-accent hover:underline">Otsego</a>, <a href="tms-therapy-maple-grove-mn.php" class="text-accent hover:underline">Maple Grove</a>, <a href="tms-therapy-rogers-mn.php" class="text-accent hover:underline">Rogers</a>, <a href="tms-therapy-becker-mn.php" class="text-accent hover:underline">Becker</a>, and <a href="tms-therapy-st-cloud-mn.php" class="text-accent hover:underline">St. Cloud</a>.
+                            Tranquil Minds serves communities throughout Wright, Sherburne, Hennepin, and Stearns counties, including Monticello, <a href="tms-therapy-buffalo-mn" class="text-accent hover:underline">Buffalo</a>, <a href="tms-therapy-elk-river-mn" class="text-accent hover:underline">Elk River</a>, <a href="tms-therapy-big-lake-mn" class="text-accent hover:underline">Big Lake</a>, <a href="tms-therapy-st-michael-albertville-mn" class="text-accent hover:underline">St. Michael &amp; Albertville</a>, <a href="tms-therapy-otsego-mn" class="text-accent hover:underline">Otsego</a>, <a href="tms-therapy-maple-grove-mn" class="text-accent hover:underline">Maple Grove</a>, <a href="tms-therapy-rogers-mn" class="text-accent hover:underline">Rogers</a>, <a href="tms-therapy-becker-mn" class="text-accent hover:underline">Becker</a>, and <a href="tms-therapy-st-cloud-mn" class="text-accent hover:underline">St. Cloud</a>.
                         </div>
                     </div>
                 </div>
@@ -549,7 +549,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Our clinic is located at 154 East Broadway Street, Suite 2, Monticello, MN 55362. We are situated directly off I-94 and MN-25 with free ground-level parking right outside our entrance. You can find detailed driving maps on our <a href="contact.php" class="text-accent hover:underline">Contact page</a>.
+                            Our clinic is located at 154 East Broadway Street, Suite 2, Monticello, MN 55362. We are situated directly off I-94 and MN-25 with free ground-level parking right outside our entrance. You can find detailed driving maps on our <a href="contact" class="text-accent hover:underline">Contact page</a>.
                         </div>
                     </div>
                 </div>
@@ -563,7 +563,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            A standard NeuroStar TMS session lasts just 19 minutes. Because there is zero sedation or grogginess, most patients spend less than 30 minutes total at our clinic from arrival to departure, making it easy to fit into workdays or lunch breaks. Learn more on our <a href="what-is-tms-therapy.php" class="text-accent hover:underline">What Is TMS Therapy guide</a>.
+                            A standard NeuroStar TMS session lasts just 19 minutes. Because there is zero sedation or grogginess, most patients spend less than 30 minutes total at our clinic from arrival to departure, making it easy to fit into workdays or lunch breaks. Learn more on our <a href="what-is-tms-therapy" class="text-accent hover:underline">What Is TMS Therapy guide</a>.
                         </div>
                     </div>
                 </div>
@@ -591,7 +591,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes. NeuroStar TMS therapy is covered by all major health insurance plans in Minnesota including Blue Cross Blue Shield of Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Optum, Cigna, and Aetna for qualifying patients. Check our <a href="insurance-covered-tms-therapy.php" class="text-accent hover:underline">Insurance Guide</a> for full pre-authorization details.
+                            Yes. NeuroStar TMS therapy is covered by all major health insurance plans in Minnesota including Blue Cross Blue Shield of Minnesota, HealthPartners, Medica, UnitedHealthcare, Medicare, Optum, Cigna, and Aetna for qualifying patients. Check our <a href="insurance-covered-tms-therapy" class="text-accent hover:underline">Insurance Guide</a> for full pre-authorization details.
                         </div>
                     </div>
                 </div>
@@ -605,7 +605,7 @@ $hero_cta2_link   = '#contact';
                     </button>
                     <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
                         <div class="pb-6 text-gray-600 leading-relaxed text-base">
-                            Yes, absolutely. Unlike ECT or sedating medications, TMS has no systemic cognitive effects. Patients remain fully alert and can immediately drive home or return to work or school. Read our <a href="tms-adults.php" class="text-accent hover:underline">TMS for Adults guide</a> for treatment insights.
+                            Yes, absolutely. Unlike ECT or sedating medications, TMS has no systemic cognitive effects. Patients remain fully alert and can immediately drive home or return to work or school. Read our <a href="tms-adults" class="text-accent hover:underline">TMS for Adults guide</a> for treatment insights.
                         </div>
                     </div>
                 </div>
@@ -635,14 +635,14 @@ $hero_cta2_link   = '#contact';
                 <h3 class="text-2xl text-primary mt-1 mb-4" style="font-family: 'Bauhaus Soft', cursive;">Start Your Care Journey Across Central Minnesota</h3>
                 <p class="text-gray-600 text-sm mb-6">Compare treatment modalities, verify Minnesota insurance coverage, or take a confidential 2-minute depression screening before your consultation.</p>
                 <div class="flex flex-wrap gap-3">
-                    <a href="neurostar-tms.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
-                    <a href="medication-management.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Medication Management</a>
-                    <a href="psychotherapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Individual Psychotherapy</a>
-                    <a href="creyos.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Creyos ADHD &amp; Cognitive Testing</a>
-                    <a href="best-tms-clinic-minnesota.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Best TMS Clinic in Minnesota</a>
-                    <a href="tms-therapy-near-me.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Therapy Near Me</a>
-                    <a href="insurance-covered-tms-therapy.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance-Covered TMS</a>
-                    <a href="depression-assessment.php" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Free PHQ-9 Depression Self-Test</a>
+                    <a href="neurostar-tms" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">NeuroStar® TMS Therapy</a>
+                    <a href="medication-management" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Medication Management</a>
+                    <a href="psychotherapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Individual Psychotherapy</a>
+                    <a href="creyos" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Creyos ADHD &amp; Cognitive Testing</a>
+                    <a href="best-tms-clinic-minnesota" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Best TMS Clinic in Minnesota</a>
+                    <a href="tms-therapy-near-me" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">TMS Therapy Near Me</a>
+                    <a href="insurance-covered-tms-therapy" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Insurance-Covered TMS</a>
+                    <a href="depression-assessment" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Free PHQ-9 Depression Self-Test</a>
                     <a href="blog/" class="px-4 py-2 bg-white rounded-full border border-primary/15 text-sm font-semibold text-primary hover:border-accent hover:text-accent transition-all">Mental Health Resource Blog</a>
                 </div>
             </div>

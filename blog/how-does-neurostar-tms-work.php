@@ -1,17 +1,19 @@
 <?php
 $default_condition = 'Depression';
-$base_path        = '../';
-$hide_contact     = false;
-$page_title       = "How Does NeuroStar TMS Work? Benefits & Treatment Explained";
-$page_description = "Discover how NeuroStar TMS works to treat depression with targeted magnetic pulses—no medication, sedation, or downtime. Care at Tranquil Minds in Monticello.";
-$hero_title       = 'How Does NeuroStar TMS Work?<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Benefits &amp; Treatment Explained.</span>';
-$hero_subtitle    = 'A clinical guide to how NeuroStar® TMS uses targeted magnetic pulses to stimulate underactive brain pathways to relieve depression without medication, systemic side effects, or downtime.';
-$hero_badge       = 'October 19, 2026 · 9 min read · TMS Therapy';
-$hero_byline      = 'Written and medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Oct 19, 2026';
-$hero_cta1_text   = 'Book a Free Consultation';
-$hero_cta1_link   = '#contact';
-$hero_cta2_text   = 'Explore How It Works';
-$hero_cta2_link   = '#content';
+$base_path         = '../';
+$hide_contact      = false;
+$page_title        = "How Does NeuroStar TMS Work? Process and Treatment";
+$page_description  = "How does NeuroStar TMS work? Learn how NeuroStar TMS therapy stimulates targeted brain circuits, plus the treatment process, session time, and side effects.";
+$og_type           = 'article';
+$og_image          = 'https://tranquilmindsmentalhealth.com/assets/blog/how-does-neurostar-tms-work.png';
+$hero_title        = 'How Does NeuroStar TMS Work?';
+$hero_subtitle     = 'A clinical look at NeuroStar® TMS technology—how precision magnetic pulses stimulate mood-regulating circuits, the treatment process, session schedule, and safety profile.';
+$hero_badge        = 'Updated Dec 16, 2026 · NeuroStar® TMS Technology';
+$hero_byline       = 'Written and medically reviewed by <a href="../about#team" class="underline decoration-white/40 underline-offset-4 hover:text-white">Roxanne DoBrava, APRN-CNP, PMHNP-BC</a> · Updated Dec 16, 2026';
+$hero_cta1_text    = 'Book a Free Consultation';
+$hero_cta1_link    = '#contact';
+$hero_cta2_text    = 'Explore the Process';
+$hero_cta2_link    = '#content';
 ?>
 <?php include __DIR__ . '/../header.php'; ?>
 <?php include __DIR__ . '/../hero-service.php'; ?>
@@ -20,128 +22,96 @@ $hero_cta2_link   = '#content';
     <section id="content" class="py-10 bg-white relative overflow-hidden">
         <div class="w-full relative z-10 text-center">
             <!-- Featured Hero Thumbnail Image -->
-            <img src="../assets/blog/how-does-neurostar-tms-work.png" alt="Young patient receiving NeuroStar TMS therapy with magnetic coil positioned on left forehead at Tranquil Minds Mental Health" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[450px] object-cover mb-10 rounded-3xl shadow-md" width="1024" height="541">
-            
+            <img src="../assets/blog/how-does-neurostar-tms-work.png" alt="Patient receiving NeuroStar TMS therapy with the precision magnetic coil positioned on the left forehead" class="w-full max-w-5xl mx-auto h-[350px] sm:h-[450px] object-cover mb-10 rounded-3xl shadow-md" width="1024" height="541">
+
             <div class="w-full px-4 md:px-12 lg:px-20 text-left">
                 <div class="prose prose-lg max-w-none text-gray-600">
 
-                    <!-- Quick Answer / AEO Snapshot Callout (Targeting Featured Snippets & AI Overviews) -->
+                    <!-- Quick Answer / AEO Snapshot Callout -->
                     <div class="not-prose my-8 p-6 sm:p-8 bg-[#FAFAFF] border-2 border-primary/20 rounded-3xl shadow-sm">
                         <div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest mb-2">
                             <span class="w-2.5 h-2.5 rounded-full bg-accent animate-pulse"></span>
-                            Quick Answer for Patients &amp; Families
+                            Quick Answer: NeuroStar® Technology
                         </div>
                         <h2 class="text-2xl sm:text-3xl text-primary font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">How Does NeuroStar TMS Work?</h2>
                         <p class="text-gray-700 text-lg leading-relaxed mb-4">
-                            <strong>NeuroStar® TMS (Transcranial Magnetic Stimulation) works by delivering focused, MRI-strength magnetic pulses to stimulate underactive nerve cells in the left dorsolateral prefrontal cortex (DLPFC)—the mood-regulating center of the brain.</strong> These targeted pulses awaken dormant neural circuits, stimulate the natural release of neurotransmitters (serotonin, dopamine, and norepinephrine), and promote neuroplasticity. Unlike oral antidepressants, NeuroStar TMS is non-systemic, non-invasive, and requires zero anesthesia, sedation, or downtime.
+                            <strong>NeuroStar® TMS works by delivering focused, MRI-strength pulsed magnetic fields through a precision coil positioned over the left dorsolateral prefrontal cortex (DLPFC)—a brain region involved in mood regulation.</strong> Those magnetic pulses generate gentle electrical currents in targeted cortical neurons, activating underactive circuits and supporting neurotransmitter signaling without surgery, sedation, or systemic medication.
                         </p>
                         <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 pt-4 border-t border-primary/10 text-sm text-gray-700">
-                            <div><strong>Target Region:</strong> Left Dorsolateral Prefrontal Cortex (DLPFC)</div>
-                            <div><strong>Session Length:</strong> ~19 minutes (fully awake in clinic chair)</div>
-                            <div><strong>Systemic Effects:</strong> Zero weight gain, sexual dysfunction, or sedation</div>
-                            <div><strong>Real-World Efficacy:</strong> 83% of patients experience significant improvement</div>
+                            <div><strong>Precision Tech:</strong> Patented Contact Sensing™ 3D coil feedback</div>
+                            <div><strong>Session Length:</strong> As little as 19 minutes (awake in chair)</div>
+                            <div><strong>Standard Course:</strong> 36 outpatient sessions over ~6 weeks + taper</div>
+                            <div><strong>Systemic Impact:</strong> Non-drug, non-sedating, drive right home</div>
                         </div>
                     </div>
 
-                    <!-- Lead Paragraph -->
+                    <!-- Direct-Explanation Lead -->
                     <p class="lead text-xl text-primary font-medium mb-6">
-                        When first-line antidepressant medications cause difficult side effects—or fail to provide relief—patients are often left searching for answers. If you are exploring non-drug treatments for depression, understanding <strong>how does NeuroStar TMS work</strong> can empower you to make informed decisions about your mental healthcare.
+                        <strong>How does NeuroStar TMS work?</strong> NeuroStar® Advanced Therapy uses targeted, non-invasive magnetic pulses—similar in strength to an MRI—to stimulate underactive nerve cells in the mood-regulating areas of the brain, helping restore healthy neural communication when antidepressants have not provided enough relief.
                     </p>
                     <p>
-                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, Minnesota, we provide <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® Advanced Therapy</a>. As an FDA-cleared psychiatric medical technology, NeuroStar TMS treats <a href="../depression" class="text-accent underline hover:text-accent-light">Major Depressive Disorder</a>, anxious depression, adolescent depression, and <a href="../ocd" class="text-accent underline hover:text-accent-light">OCD</a> directly at the neurological source.
+                        While our general overview on <a href="how-tms-works" class="text-accent underline hover:text-accent-light">how TMS therapy works for depression</a> introduces transcranial magnetic stimulation broadly, this guide focuses specifically on the <strong>NeuroStar® TMS system</strong>: how its proprietary coil and Contact Sensing™ technology deliver accurate pulses, what the <strong>NeuroStar TMS treatment process</strong> looks like before, during, and after care, typical session schedules, possible side effects, and patient eligibility.
                     </p>
                     <p>
-                        In this guide, we break down the physics and biology of magnetic stimulation, provide a clear walkthrough of a treatment session, contrast TMS with oral antidepressants, and review what to expect during care.
+                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, MN, we use FDA-cleared <a href="../neurostar-tms" class="text-accent underline hover:text-accent-light">NeuroStar® TMS therapy</a> as part of comprehensive, psychiatrist-guided depression and OCD care.
                     </p>
 
                     <!-- Navigation / Table of Contents Box -->
                     <div class="not-prose my-8 p-6 bg-primary/5 border border-primary/10 rounded-2xl">
-                        <h3 class="text-lg font-bold text-primary mb-3">In This Clinical Guide:</h3>
+                        <h2 class="text-lg font-bold text-primary mb-3" style="font-family: 'Bauhaus Soft', cursive;">In This NeuroStar® Guide</h2>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm text-gray-700">
-                            <li><a href="#depression-brain-biology" class="hover:text-accent transition-colors">&rarr; Depression and the Underactive Brain</a></li>
-                            <li><a href="#science-of-magnetic-pulses" class="hover:text-accent transition-colors">&rarr; The Science of Magnetic Pulses &amp; Induction</a></li>
-                            <li><a href="#neuroplasticity" class="hover:text-accent transition-colors">&rarr; Neuroplasticity: Rewiring Neural Pathways</a></li>
-                            <li><a href="#step-by-step-session" class="hover:text-accent transition-colors">&rarr; Step-by-Step: Inside a Treatment Session</a></li>
-                            <li><a href="#treatment-timeline" class="hover:text-accent transition-colors">&rarr; Treatment Protocol &amp; Results Timeline</a></li>
-                            <li><a href="#tms-vs-antidepressants" class="hover:text-accent transition-colors">&rarr; NeuroStar TMS vs. Medications &amp; ECT</a></li>
-                            <li><a href="#clinical-benefits" class="hover:text-accent transition-colors">&rarr; Proven Clinical Benefits &amp; Real-World Outcomes</a></li>
-                            <li><a href="#candidacy" class="hover:text-accent transition-colors">&rarr; Who Qualifies for NeuroStar TMS?</a></li>
-                            <li><a href="#care-and-support" class="hover:text-accent transition-colors">&rarr; Comprehensive Care &amp; Clinical Support</a></li>
-                            <li><a href="#conclusion" class="hover:text-accent transition-colors">&rarr; Conclusion: Reclaiming Mental Wellness</a></li>
+                            <li><a href="#neurostar-technology" class="hover:text-accent transition-colors">&rarr; NeuroStar Technology &amp; Magnetic Stimulation</a></li>
+                            <li><a href="#before-during-after" class="hover:text-accent transition-colors">&rarr; Before, During &amp; After NeuroStar Treatment</a></li>
+                            <li><a href="#session-schedule" class="hover:text-accent transition-colors">&rarr; Session Duration &amp; Treatment Schedule</a></li>
+                            <li><a href="#side-effects" class="hover:text-accent transition-colors">&rarr; Possible Side Effects &amp; Safety Profile</a></li>
+                            <li><a href="#patient-eligibility" class="hover:text-accent transition-colors">&rarr; Patient Eligibility &amp; Contraindications</a></li>
+                            <li><a href="#tranquil-minds-neurostar" class="hover:text-accent transition-colors">&rarr; NeuroStar TMS at Tranquil Minds</a></li>
                             <li><a href="#frequently-asked-questions" class="hover:text-accent transition-colors">&rarr; Frequently Asked Questions (FAQs)</a></li>
                         </ul>
                     </div>
 
-                    <!-- Section 1: Depression & Brain Biology -->
-                    <h2 id="depression-brain-biology" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Depression and the Underactive Brain: The Neurological Root</h2>
+                    <!-- Section 1: Technology & Brain Stimulation -->
+                    <h2 id="neurostar-technology" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">NeuroStar® Technology: How Magnetic Pulses Stimulate Targeted Brain Areas</h2>
                     <p>
-                        Clinical depression is a biological condition involving disruptions in electrical signaling, structural connectivity, and blood flow in specific regions of the brain.
+                        In <a href="../depression" class="text-accent underline hover:text-accent-light">Major Depressive Disorder (MDD)</a>, neuroimaging research shows reduced electrical activity and metabolic signaling in the <strong>left dorsolateral prefrontal cortex (DLPFC)</strong>—an area that regulates mood, motivation, executive focus, and emotional communication with deeper limbic regions.
                     </p>
                     <p>
-                        Functional neuroimaging studies consistently demonstrate that individuals with depression experience hypometabolism (underactivity) in the <strong>left dorsolateral prefrontal cortex (DLPFC)</strong>. This region oversees critical cognitive and emotional functions:
-                    </p>
-                    <ul class="list-disc pl-6 mb-6 space-y-2">
-                        <li><strong>Mood regulation:</strong> Modulating emotional responses to stress and sadness.</li>
-                        <li><strong>Executive functioning:</strong> Mental focus, decision-making, and motivation.</li>
-                        <li><strong>Inhibiting negative rumination:</strong> Dampening intrusive feelings of guilt or hopelessness.</li>
-                    </ul>
-                    <p>
-                        When the left DLPFC becomes underactive, communication with deeper emotional centers—such as the amygdala and hippocampus—slows down. Rather than flooding the entire body with synthetic drugs, NeuroStar TMS directly stimulates this dormant region using focused magnetic energy. Learn more on our <a href="../what-is-tms-therapy" class="text-accent underline hover:text-accent-light">What Is TMS Therapy page</a>.
-                    </p>
-
-                    <!-- Section 2: The Science of Magnetic Pulses -->
-                    <h2 id="science-of-magnetic-pulses" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">The Physics &amp; Neuroscience: How Magnetic Pulses Awaken Neurons</h2>
-                    <p>
-                        The core principle behind TMS is <strong>electromagnetic induction</strong>, first discovered by Michael Faraday. For an authoritative clinical overview of the science, explore <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">Transcranial Magnetic Stimulation on Wikipedia</a>.
-                    </p>
-                    <p>
-                        NeuroStar Advanced Therapy applies this principle through a precise three-step mechanism:
+                        <strong>NeuroStar TMS for depression</strong> applies <strong>electromagnetic induction</strong> (<a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">the physics behind TMS</a>) to stimulate that exact cortical target without affecting the rest of the body:
                     </p>
 
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8 not-prose">
                         <div class="bg-[#FAFAFF] border border-primary/10 p-6 rounded-2xl shadow-sm">
                             <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold mb-4">1</div>
-                            <h3 class="text-lg font-bold text-primary mb-2">Magnetic Pulse Generation</h3>
+                            <h3 class="text-lg font-bold text-primary mb-2">Focused MRI-Strength Pulses</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                The NeuroStar coil produces brief, pulsed magnetic fields equivalent in strength to an MRI machine (approx. 1.5 to 2.0 Tesla).
+                                The cushioned NeuroStar figure-eight coil generates brief, pulsed magnetic fields comparable in strength to an MRI machine, directed solely at the treatment target.
                             </p>
                         </div>
                         <div class="bg-[#FAFAFF] border border-primary/10 p-6 rounded-2xl shadow-sm">
                             <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold mb-4">2</div>
-                            <h3 class="text-lg font-bold text-primary mb-2">Painless Penetration</h3>
+                            <h3 class="text-lg font-bold text-primary mb-2">Cortical Neuron Activation</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                Magnetic fields pass painlessly through the scalp and skull without resistance, reaching 2–3 centimeters into the cortical tissue.
+                                Magnetic waves pass cleanly through the scalp and skull 2–3 cm into the cortex, inducing tiny electrical currents that depolarize underactive neurons and support neurotransmitter release.
                             </p>
                         </div>
                         <div class="bg-[#FAFAFF] border border-primary/10 p-6 rounded-2xl shadow-sm">
                             <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold mb-4">3</div>
-                            <h3 class="text-lg font-bold text-primary mb-2">Micro-Current Activation</h3>
+                            <h3 class="text-lg font-bold text-primary mb-2">Cumulative Neuroplasticity</h3>
                             <p class="text-sm text-gray-600 leading-relaxed">
-                                Magnetic energy induces tiny micro-currents that depolarize cortical neurons, stimulating natural releases of serotonin, dopamine, and norepinephrine.
+                                Repeated daily sessions build Long-Term Potentiation (LTP), gradually strengthening neural connections across mood networks rather than offering only a single-dose effect.
                             </p>
                         </div>
                     </div>
 
+                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">What Sets the NeuroStar® System Apart</h3>
                     <p>
-                        By activating these neurons, TMS prompts the brain to produce and circulate its own neurochemicals naturally. Read our in-depth safety review: <a href="is-neurostar-tms-therapy-safe" class="text-accent underline hover:text-accent-light">Is NeuroStar TMS Therapy Safe?</a>.
-                    </p>
-
-                    <!-- Section 3: Neuroplasticity -->
-                    <h2 id="neuroplasticity" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Neuroplasticity: How Repeated TMS Sessions Rewire the Brain</h2>
-                    <p>
-                        While individual pulses activate neurons in the moment, lasting recovery relies on <strong>neuroplasticity</strong>—the brain's capacity to remodel its neural pathways. Learn more about <a href="https://en.wikipedia.org/wiki/Neuroplasticity" target="_blank" rel="noopener noreferrer" class="text-accent underline hover:text-accent-light">neuroplasticity mechanisms on Wikipedia</a>.
-                    </p>
-                    <p>
-                        Through a process known as <strong>Long-Term Potentiation (LTP)</strong>, repetitive stimulation over 36 treatment sessions leads to:
+                        Unlike generic or older magnetic stimulators, the NeuroStar platform incorporates purpose-built engineering to keep dosing consistent across every visit:
                     </p>
                     <ul class="list-disc pl-6 mb-6 space-y-2">
-                        <li><strong>Dendritic Growth:</strong> Neurons sprout new dendritic spines, enhancing synaptic communication.</li>
-                        <li><strong>Pathway Strengthening:</strong> Sluggish communication circuits become faster and more responsive.</li>
-                        <li><strong>Limbic Rebalancing:</strong> The stimulated prefrontal cortex sends stabilizing downstream signals to emotional centers, reducing anxiety and cortisol surges.</li>
+                        <li><strong>Patented Contact Sensing™ Technology:</strong> Provides real-time 3D feedback to the clinician and alerts the team if head movement interrupts full coil-to-scalp contact—helping ensure the prescribed dose reaches the intended target throughout the session.</li>
+                        <li><strong>Precision Coil Positioning &amp; SenStar® Connect:</strong> Uses individualized motor-threshold mapping coordinates stored in the system so subsequent sessions align repeatably to your exact anatomy.</li>
+                        <li><strong>TrakStar® Outcomes Tracking:</strong> Integrates standardized symptom assessments (such as PHQ-9 scores) into NeuroStar's clinical tracking platform so your care team can monitor response week by week.</li>
                     </ul>
-                    <p>
-                        This neuroplastic remodeling explains why the clinical benefits of NeuroStar TMS often endure for months or years after completing a treatment course.
-                    </p>
 
                     <!-- Mid-Content Callout CTA Card -->
                     <div class="not-prose my-12 p-8 bg-gradient-to-br from-primary to-primary/95 rounded-3xl text-center shadow-xl text-white relative overflow-hidden">
@@ -149,13 +119,13 @@ $hero_cta2_link   = '#content';
                         <div class="absolute bottom-0 left-0 w-[200px] h-[200px] bg-accent-light/10 rounded-full blur-[60px] pointer-events-none"></div>
                         <div class="relative z-10 max-w-2xl mx-auto">
                             <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-accent-light text-xs font-bold uppercase tracking-widest mb-3">
-                                Free 15-Minute Consultation
+                                Personalized Psychiatric Review
                             </span>
                             <h3 class="text-2xl sm:text-3xl text-white font-bold mb-3" style="font-family: 'Bauhaus Soft', cursive;">
-                                See How NeuroStar TMS Can Help You
+                                Wondering If NeuroStar® TMS Fits Your Needs?
                             </h3>
                             <p class="text-white/80 mb-6 text-base sm:text-lg leading-relaxed">
-                                Our psychiatric team at Tranquil Minds in Monticello, MN will assess your symptoms, verify insurance coverage, and map out your personalized path forward.
+                                Schedule a consultation with Tranquil Minds Mental Health in Monticello, MN to review your depression history, safety screening, and insurance coverage.
                             </p>
                             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                                 <a href="../contact" class="px-8 py-3.5 bg-accent text-white rounded-full font-bold hover:bg-accent-light hover:-translate-y-0.5 hover:shadow-[0_0_30px_rgba(140,120,190,0.5)] transition-all duration-300">
@@ -169,324 +139,231 @@ $hero_cta2_link   = '#content';
                         </div>
                     </div>
 
-                    <!-- Section 4: Step-by-Step Walkthrough -->
-                    <h2 id="step-by-step-session" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Step-by-Step: What Happens During a NeuroStar TMS Session?</h2>
+                    <!-- Section 2: Before, During, and After Treatment -->
+                    <h2 id="before-during-after" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">The NeuroStar TMS Treatment Process: Before, During &amp; After</h2>
                     <p>
-                        Knowing what to expect during your visits provides peace of mind. Here is a step-by-step overview of each appointment:
+                        Understanding the full <strong>NeuroStar TMS treatment process</strong>—from your first psychiatric consultation through your final taper visit—takes the uncertainty out of starting brain-directed care.
                     </p>
 
-                    <div class="space-y-4 my-8 not-prose">
-                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-6 flex gap-5 items-start">
-                            <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center font-bold text-base flex-shrink-0">1</div>
-                            <div>
-                                <h3 class="text-lg font-bold text-primary mb-1">Mapping &amp; Motor Threshold Determination</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed">
-                                    During your initial visit, our clinician measures your motor threshold—the exact magnetic dose required to trigger a slight twitch in your thumb. This customizes treatment intensity to your specific head anatomy.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-6 flex gap-5 items-start">
-                            <div class="w-10 h-10 rounded-xl bg-accent text-white flex items-center justify-center font-bold text-base flex-shrink-0">2</div>
-                            <div>
-                                <h3 class="text-lg font-bold text-primary mb-1">Comfortable Seating &amp; Coil Positioning</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed">
-                                    You sit comfortably in an ergonomic treatment chair with earplugs to protect against clicking sounds. Our certified technician positions the patented SenStar® coil against your left forehead.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-6 flex gap-5 items-start">
-                            <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center font-bold text-base flex-shrink-0">3</div>
-                            <div>
-                                <h3 class="text-lg font-bold text-primary mb-1">19-Minute Magnetic Pulse Delivery</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed">
-                                    Pulses are delivered in brief intervals over approximately 19 minutes. You will feel a light tapping sensation on the scalp. You can chat with our team, read, listen to music, or watch videos.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-6 flex gap-5 items-start">
-                            <div class="w-10 h-10 rounded-xl bg-accent text-white flex items-center justify-center font-bold text-base flex-shrink-0">4</div>
-                            <div>
-                                <h3 class="text-lg font-bold text-primary mb-1">Immediate Return to Daily Life</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed">
-                                    Because TMS involves no sedation or cognitive impairment, you can immediately drive home, return to work, or continue your daily schedule without restriction.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Section 5: Timeline & Protocol -->
-                    <h2 id="treatment-timeline" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Treatment Protocol &amp; When You Feel Results</h2>
+                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Before Treatment: Evaluation, Safety Screening &amp; Brain Mapping</h3>
                     <p>
-                        A standard course of NeuroStar TMS consists of <strong>36 sessions</strong> administered over 9 weeks:
+                        Before your first therapeutic session, you complete a <a href="../psychiatry/" class="text-accent underline hover:text-accent-light">psychiatric evaluation</a> and safety review confirming your diagnosis, prior treatment history, and absence of metallic implants near the head. Next comes your initial <strong>motor threshold mapping appointment</strong>:
                     </p>
                     <ul class="list-disc pl-6 mb-6 space-y-2">
-                        <li><strong>Acute Phase:</strong> 1 session per day, 5 days per week for 6 weeks (30 sessions).</li>
-                        <li><strong>Taper Phase:</strong> 6 sessions gradually spaced over the subsequent 3 weeks.</li>
+                        <li>You sit comfortably in the NeuroStar chair—no fasting, IVs, or anesthesia required.</li>
+                        <li>The clinician briefly pulses the motor cortex until your thumb shows a gentle, involuntary twitch, determining your personalized <strong>motor threshold</strong> (minimum energy needed to activate cortical neurons).</li>
+                        <li>Using those anatomical measurements, the system calculates and saves the exact coil position and pulse intensity for your left DLPFC target.</li>
                     </ul>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6 not-prose">
-                        <div class="p-5 bg-[#FAFAFF] border border-primary/10 rounded-2xl">
-                            <h4 class="font-bold text-primary mb-1">Weeks 1–2: Initial Adaptation</h4>
-                            <p class="text-sm text-gray-600">The scalp acclimates to magnetic pulses. Patients often report early improvements in nighttime sleep and physical calm.</p>
+                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">During Treatment: Inside a NeuroStar TMS Session</h3>
+                    <div class="space-y-4 my-6 not-prose">
+                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-5 flex gap-4 items-start">
+                            <div class="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center font-bold text-sm flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="text-base font-bold text-primary mb-1">Comfortable Setup &amp; Hearing Protection</h4>
+                                <p class="text-gray-600 text-sm leading-relaxed">You recline in an ergonomic treatment chair and wear earplugs to soften the clicking sound of the magnetic coil. Contact Sensing™ verifies flush positioning on your left forehead.</p>
+                            </div>
                         </div>
-                        <div class="p-5 bg-[#FAFAFF] border border-primary/10 rounded-2xl">
-                            <h4 class="font-bold text-primary mb-1">Weeks 3–4: "Lifting of the Fog"</h4>
-                            <p class="text-sm text-gray-600">Noticeable mood shifts begin. Family members frequently observe greater social engagement, spontaneous smiles, and brighter energy.</p>
+                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-5 flex gap-4 items-start">
+                            <div class="w-9 h-9 rounded-xl bg-accent text-white flex items-center justify-center font-bold text-sm flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="text-base font-bold text-primary mb-1">Targeted Magnetic Pulses</h4>
+                                <p class="text-gray-600 text-sm leading-relaxed">The NeuroStar device delivers brief bursts of magnetic pulses followed by short pauses. You stay fully awake and can read, listen to music, watch TV, or chat with your technician.</p>
+                            </div>
                         </div>
-                        <div class="p-5 bg-[#FAFAFF] border border-primary/10 rounded-2xl">
-                            <h4 class="font-bold text-primary mb-1">Weeks 5–6: Clinical Response</h4>
-                            <p class="text-sm text-gray-600">Standard depression assessment scores (PHQ-9) show marked reductions, and cognitive clarity continues to sharpen.</p>
-                        </div>
-                        <div class="p-5 bg-[#FAFAFF] border border-primary/10 rounded-2xl">
-                            <h4 class="font-bold text-primary mb-1">Weeks 7–9: Long-Term Stabilization</h4>
-                            <p class="text-sm text-gray-600">During the taper, newly established neural pathways consolidate into lasting emotional resilience.</p>
-                        </div>
-                    </div>
-
-                    <!-- Section 6: TMS vs Antidepressants vs ECT -->
-                    <h2 id="tms-vs-antidepressants" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">NeuroStar TMS vs. Oral Antidepressants vs. ECT</h2>
-                    <p>
-                        Comparing TMS with oral medications and Electroconvulsive Therapy illustrates why so many patients choose non-systemic neuromodulation:
-                    </p>
-
-                    <div class="overflow-x-auto my-8 not-prose">
-                        <table class="w-full text-left border-collapse bg-[#FAFAFF] rounded-2xl overflow-hidden border border-primary/10">
-                            <thead>
-                                <tr class="bg-primary text-white">
-                                    <th class="p-4 font-bold text-sm">Feature</th>
-                                    <th class="p-4 font-bold text-sm bg-accent">NeuroStar® TMS</th>
-                                    <th class="p-4 font-bold text-sm">Antidepressant Meds</th>
-                                    <th class="p-4 font-bold text-sm">ECT Therapy</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-primary/10 text-sm text-gray-700">
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Method</td>
-                                    <td class="p-4 bg-accent/5 font-semibold text-accent">Pulsed magnetic fields</td>
-                                    <td class="p-4">Daily oral pharmaceuticals</td>
-                                    <td class="p-4">Electrically induced seizure</td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Target Area</td>
-                                    <td class="p-4 bg-accent/5 font-semibold text-accent">Precise (Left DLPFC)</td>
-                                    <td class="p-4">Global (Circulates in body)</td>
-                                    <td class="p-4">Whole-brain stimulation</td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Anesthesia?</td>
-                                    <td class="p-4 bg-accent/5 font-bold text-emerald-600">No (Awake &amp; alert)</td>
-                                    <td class="p-4 text-emerald-600">No</td>
-                                    <td class="p-4 text-rose-600 font-bold">Yes (General anesthesia)</td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Weight Gain Risk</td>
-                                    <td class="p-4 bg-accent/5 font-bold text-emerald-600">Zero</td>
-                                    <td class="p-4 text-rose-600">Common</td>
-                                    <td class="p-4">Minimal</td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Sexual Side Effects</td>
-                                    <td class="p-4 bg-accent/5 font-bold text-emerald-600">Zero</td>
-                                    <td class="p-4 text-rose-600">Frequent (30%–70%)</td>
-                                    <td class="p-4">Low</td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Memory Loss</td>
-                                    <td class="p-4 bg-accent/5 font-bold text-emerald-600">Zero (Cognition improves)</td>
-                                    <td class="p-4">Brain fog risk</td>
-                                    <td class="p-4 text-rose-600 font-bold">Significant amnesia risk</td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-primary">Driving Afterward</td>
-                                    <td class="p-4 bg-accent/5 font-bold text-emerald-600">Drive immediately</td>
-                                    <td class="p-4">Allowed unless sedated</td>
-                                    <td class="p-4 text-rose-600">Driver required</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <p>
-                        For patients managing <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a>, avoiding systemic side effects while receiving proven brain-directed care is a decisive benefit. Review our guide: <a href="tms-therapy-side-effects" class="text-accent underline hover:text-accent-light">Common Side Effects of TMS Therapy</a>.
-                    </p>
-
-                    <!-- Section 7: Proven Clinical Benefits -->
-                    <h2 id="clinical-benefits" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Proven Clinical Benefits &amp; Real-World Outcomes</h2>
-                    <p>
-                        NeuroStar Advanced Therapy is backed by extensive real-world clinical data. In the <strong>NeuroStar Outcomes Registry</strong>, which evaluated more than 6,000 real-world depression patients across the United States:
-                    </p>
-
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8 not-prose">
-                        <div class="bg-primary text-white p-6 rounded-2xl text-center shadow-md">
-                            <div class="text-4xl font-black text-accent-light mb-1">83%</div>
-                            <h4 class="text-base font-bold mb-1">Response Rate</h4>
-                            <p class="text-white/80 text-xs sm:text-sm">Experienced significant clinical improvement in depressive symptoms.</p>
-                        </div>
-                        <div class="bg-primary text-white p-6 rounded-2xl text-center shadow-md">
-                            <div class="text-4xl font-black text-accent-light mb-1">62%</div>
-                            <h4 class="text-base font-bold mb-1">Remission Rate</h4>
-                            <p class="text-white/80 text-xs sm:text-sm">Achieved complete remission, returning to non-depressed diagnostic levels.</p>
-                        </div>
-                        <div class="bg-primary text-white p-6 rounded-2xl text-center shadow-md">
-                            <div class="text-4xl font-black text-accent-light mb-1">6.1M+</div>
-                            <h4 class="text-base font-bold mb-1">Sessions Delivered</h4>
-                            <p class="text-white/80 text-xs sm:text-sm">Demonstrated outstanding long-term tolerability and safety nationwide.</p>
+                        <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-5 flex gap-4 items-start">
+                            <div class="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center font-bold text-sm flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="text-base font-bold text-primary mb-1">Mild Scalp Tapping Sensation</h4>
+                                <p class="text-gray-600 text-sm leading-relaxed">During pulse bursts, you feel a rhythmic tapping sensation on the scalp. Comfort settings can be adjusted gradually during early sessions as your scalp acclimates.</p>
+                            </div>
                         </div>
                     </div>
 
+                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">After Treatment: Immediate Recovery &amp; Ongoing Monitoring</h3>
                     <p>
-                        Importantly, 68% of responders maintain their positive clinical outcomes at one-year follow-up, confirming the enduring power of targeted neuroplasticity.
+                        Because NeuroStar TMS is non-sedating and does not impair memory or coordination, there is zero recovery room time. You can drive yourself home, head straight back to work or classes, and resume normal meals and activities immediately. Your clinical team checks your <a href="../depression-assessment" class="text-accent underline hover:text-accent-light">PHQ-9 symptom scores</a> periodically to track progress over the course.
                     </p>
 
-                    <!-- Section 8: Candidacy -->
-                    <h2 id="candidacy" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Who Qualifies for NeuroStar TMS Therapy?</h2>
+                    <!-- Section 3: Session Duration & Schedule -->
+                    <h2 id="session-schedule" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Session Duration &amp; Treatment Schedule</h2>
                     <p>
-                        NeuroStar TMS is FDA-cleared for multiple psychiatric applications:
+                        <strong>NeuroStar TMS sessions</strong> are designed to fit into a busy work or school week:
                     </p>
                     <ul class="list-disc pl-6 mb-6 space-y-2">
-                        <li><strong>Adult Major Depression:</strong> Adults who have not found adequate relief from prior antidepressant trials. Read our <a href="../tms-adults" class="text-accent underline hover:text-accent-light">TMS for Adults page</a>.</li>
-                        <li><strong>Adolescent Depression (Ages 15–21):</strong> In 2024, the FDA cleared NeuroStar as the first and only TMS therapy for adolescent depression. Learn more on our <a href="../tms-adolescents" class="text-accent underline hover:text-accent-light">TMS for Adolescents page</a> and <a href="../adolescent-mental-health" class="text-accent underline hover:text-accent-light">Adolescent Mental Health Services</a>.</li>
-                        <li><strong>Anxious Depression:</strong> Adults suffering from depression co-occurring with persistent anxiety.</li>
-                        <li><strong>Obsessive-Compulsive Disorder (OCD):</strong> Adjunctive treatment for refractory OCD symptoms. Read our detailed analysis: <a href="is-ocd-a-disability" class="text-accent underline hover:text-accent-light">Is OCD a Disability?</a>.</li>
+                        <li><strong>Individual session length:</strong> Standard NeuroStar treatment protocols typically take <strong>19 to 37 minutes</strong> (many patients complete pulse delivery in as little as <strong>19 minutes</strong>, with newer TouchStar™ Theta Burst protocols taking around 3 minutes when clinically selected). Your initial mapping visit takes slightly longer—usually about 45–60 minutes.</li>
+                        <li><strong>Typical course schedule:</strong> A standard acute course consists of <strong>36 outpatient sessions</strong>, usually delivered <strong>5 days per week (Monday–Friday) for 6 weeks</strong> (30 sessions), followed by a 6-session taper over the next 3 weeks as directed by your clinician.</li>
+                        <li><strong>When patients notice changes:</strong> Individual responses vary, and TMS does not work identically for everyone; however, patients who respond often notice early shifts in sleep, energy, or focus around weeks 2 to 4, with fuller mood improvements building toward weeks 4 to 6.</li>
                     </ul>
 
-                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Safety Contraindications</h3>
+                    <!-- Section 4: Possible Side Effects & Safety Profile -->
+                    <h2 id="side-effects" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Possible Side Effects &amp; Safety Profile</h2>
                     <p>
-                        Because TMS relies on strong magnetic fields, candidates must be free of ferromagnetic metals implanted within 30 centimeters (12 inches) of the head coil. Non-candidates include individuals with metallic aneurysm clips, cochlear implants, or deep brain stimulators. Dental fillings, crowns, and orthodontic braces are non-ferromagnetic and 100% safe.
+                        Because NeuroStar TMS targets only cortical brain tissue and never circulates through the bloodstream, it avoids systemic antidepressant side effects such as weight gain, sexual dysfunction, dry mouth, nausea, or sedation. For full safety details, see our dedicated <a href="is-neurostar-tms-therapy-safe" class="text-accent underline hover:text-accent-light">NeuroStar TMS safety review</a> and <a href="tms-therapy-side-effects" class="text-accent underline hover:text-accent-light">TMS side effects guide</a>.
+                    </p>
+                    <ul class="list-disc pl-6 mb-6 space-y-2">
+                        <li><strong>Most common side effect:</strong> Temporary, mild-to-moderate discomfort, tingling, or tapping tenderness on the scalp at the treatment site during sessions—typically easing after the first week or two.</li>
+                        <li><strong>Other occasional effects:</strong> Mild tension headache, facial muscle twitching during pulses, eye discomfort, or toothache (all usually transient; earplugs are always worn to protect hearing).</li>
+                        <li><strong>Tolerability:</strong> In clinical use, fewer than 5% of patients discontinue NeuroStar TMS due to side effects.</li>
+                        <li><strong>Rare risk:</strong> As with any form of TMS, there is a rare risk of seizure (reported in less than 0.1% of patients in clinical data), which is why thorough medical screening is performed beforehand.</li>
+                    </ul>
+
+                    <!-- Section 5: Patient Eligibility & Contraindications -->
+                    <h2 id="patient-eligibility" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Patient Eligibility &amp; Safety Contraindications</h2>
+                    <p>
+                        NeuroStar Advanced Therapy has received FDA clearances across specific psychiatric populations, subject to individual clinical evaluation and medical-necessity criteria:
+                    </p>
+                    <ul class="list-disc pl-6 mb-6 space-y-2">
+                        <li><strong>Adults with Major Depressive Disorder (MDD):</strong> Particularly adults with <a href="../treatment-resistant-depression" class="text-accent underline hover:text-accent-light">treatment-resistant depression</a> who have not achieved adequate relief or experienced intolerable side effects from antidepressant medications. See <a href="../tms-adults" class="text-accent underline hover:text-accent-light">TMS for Adults</a>.</li>
+                        <li><strong>Adolescents Ages 15–21:</strong> FDA-cleared as an adjunct treatment for MDD in adolescents ages 15 to 21. See <a href="../tms-adolescents" class="text-accent underline hover:text-accent-light">TMS for Adolescents</a>.</li>
+                        <li><strong>Anxious Depression:</strong> FDA-cleared for adults with MDD accompanied by significant anxiety symptoms.</li>
+                        <li><strong>Obsessive-Compulsive Disorder (OCD):</strong> FDA-cleared as an adjunct treatment for adult <a href="../ocd" class="text-accent underline hover:text-accent-light">OCD</a>.</li>
+                    </ul>
+
+                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Who Should Not Receive NeuroStar TMS (Contraindications)</h3>
+                    <p>
+                        Because the NeuroStar coil produces MRI-strength pulsed magnetic fields, TMS <strong>must not be used</strong> in patients who have non-removable conductive, ferromagnetic, or magnetically sensitive metal implants in or within 30 centimeters (about 12 inches) of the head—such as cochlear implants, aneurysm clips or coils, deep brain stimulators, vagus nerve stimulators, cranial stents, or shrapnel/bullet fragments. Special caution or evaluation is also required for implanted physiological devices such as pacemakers or ICDs. Standard dental fillings, crowns, and braces are generally safe and unaffected.
                     </p>
 
-                    <!-- Section 9: Care & Clinical Support (No clinic name/location directly in heading) -->
-                    <h2 id="care-and-support" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Comprehensive Psychiatric Care &amp; Clinical Support</h2>
+                    <!-- Section 6: NeuroStar TMS at Tranquil Minds Mental Health -->
+                    <h2 id="tranquil-minds-neurostar" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">NeuroStar® TMS at Tranquil Minds Mental Health</h2>
                     <p>
-                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a>, our team brings doctor-led, compassionate mental health care to patients across Wright County and central Minnesota—including Monticello, Buffalo, Big Lake, Becker, St. Cloud, Albertville, and Otsego.
+                        At <a href="../about" class="text-accent underline hover:text-accent-light">Tranquil Minds Mental Health</a> in Monticello, MN, we combine FDA-cleared NeuroStar® technology with calm, individualized psychiatric care for patients across Wright County, Central Minnesota, and the northwest Twin Cities metro.
                     </p>
-                    <p>
-                        In addition to NeuroStar TMS, our clinic provides <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a>, <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy</a>, and objective <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a> to measure mental clarity throughout recovery.
-                    </p>
-                    <p>
-                        Most major health plans in Minnesota—including Blue Cross Blue Shield, HealthPartners, UCare, Medica, Optum, and Medicare—cover NeuroStar TMS. Check our insurance guides: <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">How Much Does TMS Cost With Insurance?</a> and <a href="is-tms-therapy-covered-by-medicare" class="text-accent underline hover:text-accent-light">Is TMS Covered by Medicare?</a>.
-                    </p>
+                    <div class="bg-[#FAFAFF] border border-primary/10 rounded-2xl p-6 my-8">
+                        <ul class="list-none space-y-4 m-0 p-0">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
+                                <div>
+                                    <strong class="text-primary text-lg block mb-1">Clinician-Led Mapping &amp; Ongoing Monitoring</strong>
+                                    Every NeuroStar treatment plan starts with a thorough <a href="../psychiatry/" class="text-accent underline hover:text-accent-light">psychiatric evaluation</a>, safety check, and personalized motor-threshold mapping—with regular progress reviews throughout your 36-session course.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
+                                <div>
+                                    <strong class="text-primary text-lg block mb-1">Integrated Care Options Under One Roof</strong>
+                                    When helpful, NeuroStar TMS can be coordinated smoothly with <a href="../medication-management" class="text-accent underline hover:text-accent-light">medication management</a>, <a href="../psychotherapy" class="text-accent underline hover:text-accent-light">psychotherapy</a>, and <a href="../creyos" class="text-accent underline hover:text-accent-light">Creyos cognitive testing</a>.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center text-accent flex-shrink-0 mt-1">&#10003;</span>
+                                <div>
+                                    <strong class="text-primary text-lg block mb-1">Upfront Insurance &amp; Medicare Verification</strong>
+                                    Our team verifies your benefits and handles prior authorizations before you begin. Explore our guides on <a href="tms-cost-insurance" class="text-accent underline hover:text-accent-light">TMS cost with insurance</a> and <a href="is-tms-therapy-covered-by-medicare" class="text-accent underline hover:text-accent-light">Medicare TMS coverage</a>.
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="mt-6 pt-5 border-t border-primary/10 flex flex-wrap items-center justify-between gap-4">
+                            <p class="text-sm text-gray-600 m-0">Want to find out if you are a candidate for NeuroStar® TMS in Monticello, MN?</p>
+                            <a href="../contact" class="inline-block px-7 py-3 bg-primary text-white rounded-full font-bold text-sm hover:bg-accent transition-all duration-300">Schedule a Free Consultation &rarr;</a>
+                        </div>
+                    </div>
 
-
-                    <!-- Conclusion Section (Above FAQs) -->
-                    <h2 id="conclusion" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Conclusion: A Proven, Medication-Free Path to Mental Wellness</h2>
-                    <p>
-                        Clinical depression should not require enduring debilitating medication side effects or feeling disconnected from your life. For individuals who have struggled to find relief through traditional oral antidepressants, <strong>NeuroStar TMS offers an evidence-based, biologically targeted medical alternative</strong> that reactivates dormant brain pathways directly at their neurological root.
-                    </p>
-                    <p>
-                        With over 6.1 million successful treatments delivered, an 83% clinical response rate, zero systemic side effects, and zero downtime, NeuroStar TMS therapy allows you to reclaim your cognitive clarity, emotional stability, and daily energy.
-                    </p>
-                    <p>
-                        If you or someone you care about is ready to explore non-pharmacological depression relief, our team is here to support every step of your healing journey.
-                    </p>
-
-                    <!-- Section 10: FAQs (8 Comprehensive AEO/SEO FAQs) -->
-                    <h2 id="frequently-asked-questions" class="text-3xl text-primary mt-14 mb-8 text-center" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions About How NeuroStar TMS Works</h2>
+                    <!-- Section 7: FAQs (8 FAQs matching FAQPage schema) -->
+                    <h2 id="frequently-asked-questions" class="text-3xl text-primary mt-14 mb-8 text-center" style="font-family: 'Bauhaus Soft', cursive;">Frequently Asked Questions About NeuroStar® TMS</h2>
                     <div class="space-y-4 mb-10 max-w-4xl mx-auto not-prose">
                         <!-- FAQ 1 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Does NeuroStar TMS hurt or cause pain?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">How does NeuroStar TMS stimulate the brain without surgery?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">No, NeuroStar TMS is not painful for most patients. People typically describe it as a light, rhythmic tapping on the scalp, like a woodpecker or finger tap. Any mild scalp tenderness resolves within the first one to two weeks as your scalp adapts.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">NeuroStar uses electromagnetic induction—delivering focused, MRI-strength pulsed magnetic fields through a coil resting gently on the left forehead. Those magnetic pulses pass painlessly through the scalp and skull to create tiny electrical currents in the left dorsolateral prefrontal cortex (DLPFC), activating underactive mood circuits.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 2 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">How quickly does NeuroStar TMS start working?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">How long does each NeuroStar TMS session take?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">Because TMS works through cumulative neuroplasticity, most patients begin seeing meaningful mood improvements between weeks 3 and 4 (sessions 15–20). Early signs often include better sleep, increased morning energy, and easier mental focus.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">Standard NeuroStar TMS sessions typically last about 19 to 37 minutes (with standard pulse protocols taking as little as 19 minutes, and shorter theta-burst options when clinically selected). Your first brain-mapping session usually takes 45 to 60 minutes.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 3 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Can I drive myself to and from my TMS sessions?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">Does NeuroStar TMS hurt?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">Yes, absolutely. Because NeuroStar TMS requires no anesthesia, sedation, or sedating medications, your motor skills and cognitive abilities remain unimpaired. You can drive yourself to our Monticello clinic, complete your session, and return to your day immediately.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">Most patients do not find NeuroStar TMS painful. It feels like a rhythmic tapping or tingling sensation on the scalp during pulse bursts. Mild scalp tenderness or headache during the first week is the most common side effect and typically fades as you adapt.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 4 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Are the results of NeuroStar TMS permanent?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">How many NeuroStar TMS sessions are in a full treatment course?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">NeuroStar TMS produces enduring neuroplastic improvements. Follow-up research indicates that 68% of responders maintain their clinical relief at 12 months. If mild symptoms return later, a brief maintenance series quickly restores full clinical benefits.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">A standard NeuroStar course is 36 outpatient sessions—typically 5 weekday visits per week for 6 weeks (30 sessions), followed by 6 tapered sessions over the subsequent 3 weeks as guided by your clinician.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 5 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Do I have to stop taking my antidepressant medications during TMS?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">Can I drive myself home and return to work after a session?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">No. NeuroStar TMS can be safely combined with your existing psychiatric medications. Once clinical remission is achieved, our psychiatric provider can evaluate whether a careful, supervised taper is suitable for you.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">Yes. Because NeuroStar TMS requires no anesthesia or sedation and causes no cognitive impairment, you stay completely awake during treatment and can immediately drive yourself home, return to work, or attend school.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 6 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Does NeuroStar TMS cause memory loss or personality changes?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">What is NeuroStar Contact Sensing™ and why does it matter?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">No. Unlike ECT, NeuroStar TMS does not cause seizures or memory loss. Clinical trials confirm that cognitive functions—such as executive concentration, working memory, and mental processing speed—frequently improve as depressive symptoms resolve.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">Contact Sensing™ is NeuroStar's patented 3D feedback system that monitors full coil-to-head contact in real time. If you shift slightly during a session, it alerts your technician immediately so the coil can be re-aligned and your full prescribed magnetic dose reaches the intended target.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 7 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Is NeuroStar TMS safe for adolescents and teenagers?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">Do I have to stop my antidepressants during NeuroStar TMS?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">Yes. In March 2024, the FDA cleared NeuroStar TMS as the first and only TMS therapy for adolescent depression (ages 15 to 21). It offers young adults a safe, drug-free option that avoids antidepressant side effects and black-box warnings.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">No. NeuroStar TMS can be delivered safely alongside your current psychiatric medications without drug-to-drug interactions. Your psychiatric provider will review your medications with you and discuss any future adjustments based on your clinical progress.</p>
                             </div>
                         </details>
 
                         <!-- FAQ 8 -->
                         <details class="group bg-[#FAFAFF] border border-primary/8 rounded-2xl overflow-hidden hover:border-accent/30 transition-colors">
                             <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none">
-                                <span class="text-primary font-bold text-base md:text-lg">Is NeuroStar TMS covered by health insurance in Minnesota?</span>
+                                <span class="text-primary font-bold text-base md:text-lg">Who is not eligible for NeuroStar TMS therapy?</span>
                                 <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-open:rotate-45 transition-transform duration-300">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
                                 </span>
                             </summary>
                             <div class="px-6 pb-6 -mt-1">
-                                <p class="text-gray-500 text-base leading-relaxed">Yes. Most major Minnesota insurance providers—including Blue Cross Blue Shield, HealthPartners, UCare, Medica, Optum, and Medicare—cover NeuroStar TMS for treatment-resistant depression. Tranquil Minds handles all benefit verifications and prior authorizations for you.</p>
+                                <p class="text-gray-500 text-base leading-relaxed">Patients with non-removable conductive or ferromagnetic metal implants within 30 cm of the coil—such as cochlear implants, aneurysm clips or coils, deep brain stimulators, or vagus nerve stimulators—cannot receive TMS. Pacemakers or ICDs also require careful safety evaluation. Standard dental fillings, crowns, and braces are safe.</p>
                             </div>
                         </details>
                     </div>
@@ -506,13 +383,13 @@ $hero_cta2_link   = '#content';
                     <div class="max-w-2xl">
                         <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white/80 text-[11px] font-bold uppercase tracking-widest mb-4">
                             <span class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
-                            Medication-Free Depression Recovery
+                            NeuroStar® Advanced Therapy in Monticello, MN
                         </div>
                         <h2 class="text-3xl md:text-4xl text-white mb-3 leading-tight" style="font-family: 'Bauhaus Soft', cursive;">
-                            Awaken Your Mind. Reclaim Your Life.
+                            Explore Non-Drug Depression Relief
                         </h2>
                         <p class="text-white/80 text-base md:text-lg">
-                            You don't have to navigate depression or medication side effects alone. Schedule a free, no-obligation consultation with our psychiatric team in Monticello, MN to learn how NeuroStar TMS can help you feel like yourself again.
+                            Schedule a free consultation with our psychiatric team in Monticello, MN to see whether NeuroStar® TMS therapy fits your treatment goals and verify your insurance coverage.
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4 flex-shrink-0">
@@ -525,13 +402,16 @@ $hero_cta2_link   = '#content';
                 </div>
             </div>
             <div class="max-w-7xl mx-auto mt-8 bg-white border border-primary/10 rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
-                <span class="text-xs font-bold uppercase tracking-widest text-primary/60">Related Guides &amp; Care:</span>
+                <span class="text-xs font-bold uppercase tracking-widest text-primary/60">Related TMS &amp; Clinical Guides:</span>
                 <div class="flex flex-wrap gap-2.5 text-xs font-bold">
                     <a href="../neurostar-tms" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar® TMS Overview</a>
-                    <a href="is-neurostar-tms-therapy-safe" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Safety Profile</a>
+                    <a href="../what-is-tms-therapy" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">What Is TMS Therapy?</a>
+                    <a href="how-tms-works" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">How TMS Works for Depression</a>
+                    <a href="is-neurostar-tms-therapy-safe" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">NeuroStar Safety Profile</a>
                     <a href="tms-therapy-side-effects" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Side Effects</a>
-                    <a href="tms-cost-insurance" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS Cost &amp; Insurance</a>
-                    <a href="../depression-assessment" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">2-Min PHQ-9 Self-Test</a>
+                    <a href="tms-therapy-for-treatment-resistant-depression" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">TMS for TRD</a>
+                    <a href="../depression" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">Depression Treatment</a>
+                    <a href="../psychiatry/" class="px-3.5 py-1.5 rounded-full bg-[#FAFAFF] border border-primary/10 text-primary hover:text-accent">Psychiatric Evaluation</a>
                 </div>
             </div>
         </div>
@@ -547,27 +427,40 @@ $hero_cta2_link   = '#content';
         "@type": "WebPage",
         "@id": "https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work"
       },
-      "headline": "How Does NeuroStar TMS Work? Benefits & Treatment Explained",
-      "description": "Discover how NeuroStar TMS works to treat depression with targeted magnetic pulses—no medication, sedation, or downtime. Care at Tranquil Minds in Monticello.",
-      "image": "https://tranquilmindsmentalhealth.com/assets/blog/how-does-neurostar-tms-work.png",
+      "headline": "How Does NeuroStar TMS Work? Process and Treatment",
+      "description": "How does NeuroStar TMS work? Learn how NeuroStar TMS therapy stimulates targeted brain circuits, plus the treatment process, session time, and side effects.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://tranquilmindsmentalhealth.com/assets/blog/how-does-neurostar-tms-work.png",
+        "width": 1024,
+        "height": 541
+      },
       "datePublished": "2026-10-19",
-      "reviewedBy": {"@type": "Person", "name": "Roxanne DoBrava", "honorificSuffix": "APRN-CNP, PMHNP-BC", "jobTitle": "Psychiatric Mental Health Nurse Practitioner", "url": "https://tranquilmindsmentalhealth.com/about#team"},
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "articleSection": "NeuroStar TMS Technology",
       "author": {
         "@type": "Person",
         "name": "Roxanne DoBrava, APRN-CNP, PMHNP-BC",
-        "url": "https://tranquilmindsmentalhealth.com/about",
+        "url": "https://tranquilmindsmentalhealth.com/about#team",
         "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
         "worksFor": {
           "@type": "MedicalOrganization",
           "name": "Tranquil Minds Mental Health",
-          "url": "https://tranquilmindsmentalhealth.com"
+          "url": "https://tranquilmindsmentalhealth.com/"
         }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Roxanne DoBrava",
+        "honorificSuffix": "APRN-CNP, PMHNP-BC",
+        "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
+        "url": "https://tranquilmindsmentalhealth.com/about#team"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Tranquil Minds Mental Health",
-        "url": "https://tranquilmindsmentalhealth.com",
+        "url": "https://tranquilmindsmentalhealth.com/",
         "logo": {
           "@type": "ImageObject",
           "url": "https://tranquilmindsmentalhealth.com/assets/logo/Tranquil-logo.png"
@@ -592,17 +485,13 @@ $hero_cta2_link   = '#content';
       ],
       "keywords": [
         "how does neurostar tms work",
-        "neurostar tms mechanism of action",
+        "neurostar tms therapy",
+        "neurostar tms treatment process",
         "neurostar tms for depression",
-        "how does tms therapy stimulate the brain",
+        "neurostar tms sessions",
+        "neurostar contact sensing",
         "dorsolateral prefrontal cortex tms",
-        "targeted magnetic pulses depression",
-        "tms therapy in Monticello MN",
-        "neurostar advanced therapy benefits",
-        "tms vs antidepressants",
-        "how long does it take for neurostar tms to work",
-        "is neurostar tms permanent",
-        "who qualifies for neurostar tms"
+        "neurostar tms monticello mn"
       ]
     }
     </script>
@@ -615,66 +504,66 @@ $hero_cta2_link   = '#content';
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does NeuroStar TMS hurt or cause pain?",
+          "name": "How does NeuroStar TMS stimulate the brain without surgery?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, NeuroStar TMS is not painful for most patients. People typically describe it as a light, rhythmic tapping on the scalp, like a woodpecker or finger tap. Any mild scalp tenderness resolves within the first one to two weeks as your scalp adapts."
+            "text": "NeuroStar uses electromagnetic induction—delivering focused, MRI-strength pulsed magnetic fields through a coil resting gently on the left forehead. Those magnetic pulses pass painlessly through the scalp and skull to create tiny electrical currents in the left dorsolateral prefrontal cortex (DLPFC), activating underactive mood circuits."
           }
         },
         {
           "@type": "Question",
-          "name": "How quickly does NeuroStar TMS start working?",
+          "name": "How long does each NeuroStar TMS session take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because TMS works through cumulative neuroplasticity, most patients begin seeing meaningful mood improvements between weeks 3 and 4 (sessions 15–20). Early signs often include better sleep, increased morning energy, and easier mental focus."
+            "text": "Standard NeuroStar TMS sessions typically last about 19 to 37 minutes (with standard pulse protocols taking as little as 19 minutes, and shorter theta-burst options when clinically selected). Your first brain-mapping session usually takes 45 to 60 minutes."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I drive myself to and from my TMS sessions?",
+          "name": "Does NeuroStar TMS hurt?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, absolutely. Because NeuroStar TMS requires no anesthesia, sedation, or sedating medications, your motor skills and cognitive abilities remain unimpaired. You can drive yourself to our Monticello clinic, complete your session, and return to your day immediately."
+            "text": "Most patients do not find NeuroStar TMS painful. It feels like a rhythmic tapping or tingling sensation on the scalp during pulse bursts. Mild scalp tenderness or headache during the first week is the most common side effect and typically fades as you adapt."
           }
         },
         {
           "@type": "Question",
-          "name": "Are the results of NeuroStar TMS permanent?",
+          "name": "How many NeuroStar TMS sessions are in a full treatment course?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "NeuroStar TMS produces enduring neuroplastic improvements. Follow-up research indicates that 68% of responders maintain their clinical relief at 12 months. If mild symptoms return later, a brief maintenance series quickly restores full clinical benefits."
+            "text": "A standard NeuroStar course is 36 outpatient sessions—typically 5 weekday visits per week for 6 weeks (30 sessions), followed by 6 tapered sessions over the subsequent 3 weeks as guided by your clinician."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I have to stop taking my antidepressant medications during TMS?",
+          "name": "Can I drive myself home and return to work after a session?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. NeuroStar TMS can be safely combined with your existing psychiatric medications. Once clinical remission is achieved, our psychiatric provider can evaluate whether a careful, supervised taper is suitable for you."
+            "text": "Yes. Because NeuroStar TMS requires no anesthesia or sedation and causes no cognitive impairment, you stay completely awake during treatment and can immediately drive yourself home, return to work, or attend school."
           }
         },
         {
           "@type": "Question",
-          "name": "Does NeuroStar TMS cause memory loss or personality changes?",
+          "name": "What is NeuroStar Contact Sensing™ and why does it matter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Unlike ECT, NeuroStar TMS does not cause seizures or memory loss. Clinical trials confirm that cognitive functions—such as executive concentration, working memory, and mental processing speed—frequently improve as depressive symptoms resolve."
+            "text": "Contact Sensing™ is NeuroStar's patented 3D feedback system that monitors full coil-to-head contact in real time. If you shift slightly during a session, it alerts your technician immediately so the coil can be re-aligned and your full prescribed magnetic dose reaches the intended target."
           }
         },
         {
           "@type": "Question",
-          "name": "Is NeuroStar TMS safe for adolescents and teenagers?",
+          "name": "Do I have to stop my antidepressants during NeuroStar TMS?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. In March 2024, the FDA cleared NeuroStar TMS as the first and only TMS therapy for adolescent depression (ages 15 to 21). It offers young adults a safe, drug-free option that avoids antidepressant side effects and black-box warnings."
+            "text": "No. NeuroStar TMS can be delivered safely alongside your current psychiatric medications without drug-to-drug interactions. Your psychiatric provider will review your medications with you and discuss any future adjustments based on your clinical progress."
           }
         },
         {
           "@type": "Question",
-          "name": "Is NeuroStar TMS covered by health insurance in Minnesota?",
+          "name": "Who is not eligible for NeuroStar TMS therapy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Most major Minnesota insurance providers—including Blue Cross Blue Shield, HealthPartners, UCare, Medica, Optum, and Medicare—cover NeuroStar TMS for treatment-resistant depression. Tranquil Minds handles all benefit verifications and prior authorizations for you."
+            "text": "Patients with non-removable conductive or ferromagnetic metal implants within 30 cm of the coil—such as cochlear implants, aneurysm clips or coils, deep brain stimulators, or vagus nerve stimulators—cannot receive TMS. Pacemakers or ICDs also require careful safety evaluation. Standard dental fillings, crowns, and braces are safe."
           }
         }
       ]
@@ -702,7 +591,7 @@ $hero_cta2_link   = '#content';
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "How Does NeuroStar TMS Work? Benefits & Treatment Explained",
+          "name": "How Does NeuroStar TMS Work?",
           "item": "https://tranquilmindsmentalhealth.com/blog/how-does-neurostar-tms-work"
         }
       ]

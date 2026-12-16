@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Monticello MN | NeuroStar® TMS & Psychiatry Clinic";
-$page_description = "Looking for premier TMS therapy in Monticello, MN? Tranquil Minds provides FDA-cleared NeuroStar® TMS and psychiatric care at 154 East Broadway Street.";
+$page_title       = "TMS Therapy Monticello MN | 83% Relief & Insurance Covered";
+$page_description = "Top-rated NeuroStar® TMS clinic in downtown Monticello, MN. 83% depression response, 19-min sessions, Medicare/BCBS/HealthPartners covered & 5–7 day intake.";
 $hero_title       = 'TMS Therapy in Monticello, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Your Hometown Mental Health Sanctuary.</span>';
 $hero_subtitle    = 'Walk or drive minutes from anywhere in Monticello. Certified NeuroStar® TMS therapy and compassionate psychiatric care right here on East Broadway Street.';
 $hero_badge       = 'Monticello Home Clinic · 154 E Broadway St';

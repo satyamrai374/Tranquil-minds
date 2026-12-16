@@ -2,8 +2,8 @@
 $default_condition = 'Treatment-Resistant Depression';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "TMS for Treatment-Resistant Depression | Tranquil Minds";
-$page_description = "What treatment-resistant depression means, how TMS sessions work, who may be a candidate, and how Minnesota insurance plans usually cover it.";
+$page_title       = "TMS for Treatment-Resistant Depression: 83% Response & Insurance";
+$page_description = "When antidepressants fall short, NeuroStar® TMS achieves 83% response & 62% remission rates. Learn eligibility, 19-min sessions & MN insurance coverage.";
 $hero_title       = 'TMS Therapy for Treatment-Resistant<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Depression.</span>';
 $hero_subtitle    = 'How non-invasive NeuroStar® TMS restores underactive mood circuits when multiple antidepressant trials fail to bring lasting relief.';
 $hero_badge       = 'November 26, 2026 · 8 min read · Treatment-Resistant Depression';

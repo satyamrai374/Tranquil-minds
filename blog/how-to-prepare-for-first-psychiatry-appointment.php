@@ -2,8 +2,8 @@
 $default_condition = 'Anxiety';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "Your First Psychiatry Appointment: What to Expect";
-$page_description = "Nervous about your first psychiatric evaluation? Learn step by step what happens, what to bring, how long it takes, and fast 5–7 day booking in Minnesota.";
+$page_title       = "First Psychiatry Appointment Checklist: What to Expect & Bring (MN)";
+$page_description = "Preparing for your first psychiatric evaluation? See what happens, what to bring, and how Tranquil Minds schedules MN Telehealth & Monticello visits in 5–7 days.";
 $hero_title       = 'What to Expect at Your First<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Psychiatry Appointment.</span>';
 $hero_subtitle    = 'A calm, practical checklist covering intake questions, diagnosis, collaborative care planning, and Telehealth options across Minnesota.';
 $hero_badge       = 'November 6, 2026 · 7 min read · Patient Guide';

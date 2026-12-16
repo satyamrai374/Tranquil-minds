@@ -1,6 +1,6 @@
 <?php
-$page_title = "Mental Health Clinic Monticello MN | Psychiatry & TMS Therapy";
-$page_description = "Tranquil Minds is a top mental health clinic in Monticello MN offering psychiatry services, Neurostar® TMS, medication management, and personalized care.";
+$page_title = "Psychiatrist & TMS Therapy Monticello MN | Tranquil Minds Clinic";
+$page_description = "Top mental health clinic in Monticello, MN offering same-week psychiatrist care, NeuroStar® TMS (83% depression response), medication management & MN insurance.";
 $page_schema = '
 <script type="application/ld+json">
 {

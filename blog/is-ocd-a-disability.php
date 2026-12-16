@@ -2,8 +2,8 @@
 $default_condition = 'OCD';
 $base_path         = '../';
 $hide_contact      = false;
-$page_title        = "Is OCD a Disability? Benefits, Rights and Support";
-$page_description  = "Is OCD a disability? Learn when OCD qualifies under the ADA and Social Security Listing 12.06, workplace accommodations, disability benefits, and treatment.";
+$page_title        = "Is OCD a Disability? Yes — ADA Rights, SSDI (12.06) & Accommodations";
+$page_description  = "Yes—severe OCD counts as a disability under the ADA and SSA Blue Book 12.06. Learn permanent vs. learning disability status, work accommodations & medical letters.";
 $og_type           = 'article';
 $og_image          = 'https://tranquilmindsmentalhealth.com/assets/blog/is-ocd-a-disability.png';
 $hero_title        = 'Is OCD Considered a Disability?';
@@ -198,6 +198,22 @@ $hero_cta2_link    = '#content';
                             </tbody>
                         </table>
                     </div>
+
+                    <!-- Section 5.5: Disability Classifications & Documentation -->
+                    <h2 id="disability-classification" class="text-3xl text-primary mt-12 mb-5" style="font-family: 'Bauhaus Soft', cursive;">Is OCD a Permanent, Mental Health, or Learning Disability?</h2>
+                    <p>
+                        People researching OCD rights frequently ask whether OCD counts as a <strong>permanent disability</strong>, a <strong>mental health or psychosocial disability</strong>, or a <strong>learning or intellectual disability</strong>. Clinically and legally, the distinctions work like this:
+                    </p>
+                    <ul class="list-disc pl-5 mb-6 space-y-2">
+                        <li><strong>Psychiatric / Mental Health Disability (Yes):</strong> Under the ADA, DSM-5-TR, and SSA Listing 12.06, severe OCD is recognized as a psychiatric (mental health) disability when it limits working, concentrating, or daily routines.</li>
+                        <li><strong>Is OCD a Permanent Disability? (Case-by-Case):</strong> While OCD can be chronic and qualify for long-term protections, many individuals improve significantly with ERP therapy, medication management, and FDA-cleared NeuroStar® TMS.</li>
+                        <li><strong>Is OCD a Learning or Intellectual Disability? (No — Though It Affects Focus):</strong> OCD does not lower intelligence. However, intrusive thoughts and mental rituals can slow reading or testing, making students eligible for 504/IEP academic accommodations. When <strong>ADHD and OCD co-occur</strong>, <a href="../creyos" class="text-accent underline">objective cognitive testing</a> helps document both conditions accurately.</li>
+                    </ul>
+
+                    <h3 class="text-2xl text-primary mt-8 mb-4 font-semibold">Getting Workplace Accommodations or an Unable-to-Work Letter</h3>
+                    <p>
+                        If severe obsessions or checking rituals disrupt your job, an evaluation from a psychiatric clinician documents your functional limitations for an <strong>ADA workplace accommodation request</strong>, intermittent <strong>FMLA leave certificate</strong>, or <strong>unable-to-work / medical documentation packet</strong> without disclosing unnecessary private details to your employer.
+                    </p>
 
                     <!-- Strategic In-Content CTA Card / Box -->
                     <div class="not-prose my-12 p-8 bg-gradient-to-br from-primary to-primary/90 rounded-3xl text-center shadow-xl text-white relative overflow-hidden">

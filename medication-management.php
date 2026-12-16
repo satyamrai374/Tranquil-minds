@@ -52,8 +52,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Medication Management Monticello MN | Psychiatrist Near Me";
-$page_description = "Psychiatric medication management in Monticello, MN for depression, anxiety, ADHD, bipolar disorder and more, with regular follow-up visits.";
+$page_title       = "Medication Management Providers Near Me | Monticello & MN Telehealth";
+$page_description = "Fast-access psychiatric medication management in Monticello, St. Cloud, Maple Grove & statewide MN Telehealth. Seen in 5–7 days—no hospital waitlist, insurance accepted.";
 $hero_title       = 'Medication Management in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'The right medication at the right dose can be life-changing. At Tranquil Minds, prescribing is a careful, ongoing partnership — precise, monitored, and built entirely around you.';
 $hero_badge       = 'Our Services · Medication Management';

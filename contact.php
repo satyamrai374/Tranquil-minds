@@ -1,6 +1,6 @@
 <?php
-$page_title       = "Contact Us | Tranquil Minds Mental Health";
-$page_description = "Call, email or visit Tranquil Minds Mental Health in Monticello, MN, or book a free 15-minute consultation.";
+$page_title       = "Book Free 15-Min Consultation Monticello MN | Call (612) 429-8280";
+$page_description = "Schedule a free 15-minute mental health or NeuroStar® TMS consultation in Monticello, MN or statewide Telehealth. Seen in 5–7 days—call (612) 429-8280.";
 $hero_title       = 'Let’s Start<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">the Conversation.</span>';
 $hero_subtitle    = 'Whether you’re ready to begin or simply exploring your options, we’d love to hear from you. Reaching out is the first step toward feeling like yourself again.';
 $hero_badge       = 'We’re Here to Help';

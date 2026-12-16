@@ -60,10 +60,10 @@ $page_schema = '
 }
 </script>
 ';
-$page_title = "TMS Therapy in Monticello MN | Top TMS Clinic";
-$page_description = "Tranquil Minds is a leading TMS clinic in Monticello MN offering Neurostar® TMS therapy and TMS treatment for depression in Minnesota.";
-$hero_title = 'TMS Therapy in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
-$hero_subtitle = 'Neurostar® TMS is a non-drug, non-invasive TMS treatment in Minnesota that gently reactivates the brain circuits behind mood — no medication, no sedation, no downtime.';
+$page_title = "NeuroStar® TMS Therapy Minnesota | FDA-Cleared Depression Relief";
+$page_description = "Does NeuroStar TMS therapy work? Yes—83% response & 62% full remission rates. FDA-cleared, non-drug NeuroStar TMS near you in Monticello & Central MN.";
+$hero_title = 'NeuroStar® TMS Therapy in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
+$hero_subtitle = 'Looking for certified NeuroStar® TMS near you in Minnesota? Non-drug, non-invasive treatment with an 83% response rate — zero medication side effects, zero downtime.';
 $hero_badge = 'Our Services · TMS Therapy Monticello MN';
 $hero_cta1_text = 'Book a Free Consultation';
 $hero_cta1_link = '#contact';
@@ -148,17 +148,15 @@ HTML;
 
                 <!-- AEO Quick Answer Box -->
                 <div class="bg-white border border-primary/10 rounded-2xl p-5 shadow-sm mb-6">
-                    <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1.5">NeuroStar® TMS at a
-                        Glance</div>
+                    <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1.5">Does NeuroStar® TMS Therapy Work?</div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">
-                        <strong>NeuroStar® TMS</strong> delivers focused MRI-strength magnetic pulses to the left
-                        prefrontal cortex in <strong>19-minute outpatient sessions</strong> (typically 36 sessions over
-                        6 weeks). <strong>83%</strong> of patients experience measurable relief and <strong>62%</strong>
-                        achieve full remission, with zero sedation or downtime.
+                        <strong>Yes—NeuroStar® TMS delivers an 83% clinical response rate and 62% full remission rate</strong> in real-world outcomes using focused MRI-strength pulses to the left prefrontal cortex during <strong>19-minute outpatient sessions</strong> (36 sessions over ~6 weeks), with zero sedation or systemic side effects. Located at 154 E Broadway St in Monticello, we serve patients seeking <strong>NeuroStar near them</strong> across Wright, Sherburne &amp; Hennepin counties.
                     </p>
                     <div class="flex flex-wrap gap-3 text-xs font-bold">
                         <a href="what-is-tms-therapy"
-                            class="text-primary hover:text-accent underline underline-offset-4">How TMS Works &rarr;</a>
+                            class="text-primary hover:text-accent underline underline-offset-4">TMS Process Explained &rarr;</a>
+                        <a href="tms-therapy-near-me"
+                            class="text-primary hover:text-accent underline underline-offset-4">TMS Locations Near Me &rarr;</a>
                         <a href="tms-adults" class="text-primary hover:text-accent underline underline-offset-4">TMS
                             for Adults &rarr;</a>
                         <a href="tms-adolescents"

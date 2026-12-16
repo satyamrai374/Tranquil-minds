@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Osseo MN | Leading NeuroStar TMS & Psychiatry";
-$page_description = "Serving Osseo, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and psychiatric care just 21 Mins west on I-94 in Monticello.";
+$page_title       = "TMS Therapy Osseo MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Osseo, MN (25 mins NW on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Osseo, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">A Peaceful Reverse Commute to Healing.</span>';
 $hero_subtitle    = 'Skip the crowded hospital ramps and long waitlists of Hennepin County. Experience private, boutique psychiatric care just 21 Mins (22 Miles) west in Monticello.';
 $hero_badge       = 'Serving Osseo & Hennepin County';

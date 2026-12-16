@@ -1,7 +1,7 @@
 <?php
 $default_condition = 'Depression';
-$page_title       = "Free Depression Self-Assessment (PHQ-9) | Tranquil Minds";
-$page_description = "Take a free, confidential PHQ-9 depression screening. It is not a diagnosis, but it can help you describe your symptoms. Monticello, MN.";
+$page_title       = "Free 2-Minute PHQ-9 Depression Test Online | Instant Score — MN";
+$page_description = "Take our free, confidential 2-minute PHQ-9 depression self-assessment online. Get immediate symptom insight and optional same-week psychiatric support in Monticello, MN.";
 $hero_title       = 'Depression<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Self-Assessment.</span>';
 $hero_subtitle    = 'Not sure how you’re really doing? The PHQ-9 is a quick, validated questionnaire that can help you understand your symptoms — and whether it may be time to reach out.';
 $hero_badge       = 'Free &amp; Confidential';

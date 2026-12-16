@@ -141,8 +141,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Anxiety TMS Treatment Big Lake MN | Relieve Anxious Depression";
-$page_description = "Care for anxiety and anxious depression near Big Lake, MN, including NeuroStar TMS. Our Monticello clinic is about five minutes away across the river.";
+$page_title       = "Anxiety Treatment Big Lake MN | CBT, Meds & TMS (No Waitlist)";
+$page_description = "Anxiety, panic & brain stimulation care serving Big Lake, MN (10 mins S in Monticello + MN Telehealth). Same-week evaluations & non-sedating NeuroStar® TMS.";
 $hero_title       = 'Anxiety TMS for Big Lake, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Calming the Overactive Mind.</span>';
 $hero_subtitle    = 'Break free from chronic worry, chest tightness, and panic. Discover FDA-cleared NeuroStar® TMS therapy for anxious depression just 5 minutes across the Mississippi bridge.';
 $hero_badge       = 'Non-Sedating Anxiety Care';

@@ -125,8 +125,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Otsego MN | Modern Depression & Anxiety Relief";
-$page_description = "Providing certified NeuroStar® TMS therapy and psychiatric care for Otsego, MN. Located just 12 minutes west in Monticello. In-network with major insurance.";
+$page_title       = "TMS Therapy Otsego MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Otsego, MN (14 mins W on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Otsego, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Restoring Your Mental Peace.</span>';
 $hero_subtitle    = 'Looking for innovative, drug-free depression and OCD treatment near Otsego? Discover personalized NeuroStar® TMS therapy just 12 minutes away in Monticello.';
 $hero_badge       = 'Serving Otsego & Eastern Wright County';

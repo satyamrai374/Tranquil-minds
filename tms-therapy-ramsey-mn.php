@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Ramsey MN | Premier Non-Drug Mental Health Care";
-$page_description = "Serving Ramsey, MN. Tranquil Minds provides certified NeuroStar® TMS therapy and psychiatric care just 24 Mins away in Monticello. In-network insurance.";
+$page_title       = "TMS Therapy Ramsey MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Ramsey, MN (24 mins W in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Ramsey, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Rapid Relief, No Long Waitlists.</span>';
 $hero_subtitle    = 'Escape regional hospital backlogs. Certified NeuroStar® TMS therapy and compassionate psychiatric care just 24 Mins (22 Miles) away in Monticello.';
 $hero_badge       = 'Serving Ramsey & Anoka County';

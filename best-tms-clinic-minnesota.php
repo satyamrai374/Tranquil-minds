@@ -126,8 +126,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Best TMS Clinic in Minnesota | Top Rated NeuroStar Provider";
-$page_description = "How to choose a TMS clinic in Minnesota: what to ask about supervision, equipment, insurance and comfort, and how Tranquil Minds in Monticello works.";
+$page_title       = "TMS Therapy Minnesota | Top-Rated NeuroStar® Clinic Near Twin Cities";
+$page_description = "Looking for top TMS therapy in Minnesota? FDA-cleared NeuroStar® TMS (83% relief, 62% remission) for depression & TRD—serving Monticello, Minneapolis, St. Paul & St. Cloud.";
 $hero_title       = 'Best TMS Clinic in Minnesota:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Personalized Excellence.</span>';
 $hero_subtitle    = 'Advanced NeuroStar® technology meets intimate, compassionate psychiatric care. See why patients travel across Central Minnesota to heal at Tranquil Minds.';
 $hero_badge       = 'Premier NeuroStar Provider in MN';

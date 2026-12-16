@@ -1,6 +1,6 @@
 <?php
-$page_title       = "Patient Testimonials & Reviews | Tranquil Minds Mental Health";
-$page_description = "What patients say about care at Tranquil Minds Mental Health in Monticello, MN, from psychiatry visits to NeuroStar TMS.";
+$page_title       = "Patient Reviews & 4.2★ Testimonials | NeuroStar® TMS Monticello MN";
+$page_description = "Read verified patient testimonials for Tranquil Minds Mental Health in Monticello, MN—real depression, PTSD, anxiety & NeuroStar® TMS recovery stories.";
 $hero_title       = 'Real People,<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Real Stories.</span>';
 $hero_subtitle    = 'Healing looks different for everyone. Here are some of the experiences our patients have chosen to share about their care at Tranquil Minds.';
 $hero_badge       = 'Patient Testimonials';

@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Treatment-Resistant Depression Maple Grove MN | Expert TMS";
-$page_description = "Specialized treatment-resistant depression (TRD) therapy for Maple Grove, MN. Over 83% response rate when multiple medications fail. In-network insurance.";
+$page_title       = "Treatment-Resistant Depression Maple Grove MN | 83% TMS Relief";
+$page_description = "Antidepressants not working in Maple Grove, MN? NeuroStar® TMS achieves 83% response & 62% full remission (22 mins NW on I-94 in Monticello). Medicare & MN plans covered.";
 $hero_title       = 'Treatment-Resistant Depression in Maple Grove:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Biological Recovery Beyond Pills.</span>';
 $hero_subtitle    = 'If multiple medications have failed, physical magnetic brain stimulation offers an 83% response rate. Just 22 minutes west on I-94 in Monticello.';
 $hero_badge       = 'TRD Specialist Center';

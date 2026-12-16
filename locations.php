@@ -130,8 +130,8 @@ $page_schema = '
 </script>
 ';
 $default_condition = 'Depression';
-$page_title       = "TMS & Psychiatry Service Areas in Central Minnesota";
-$page_description = "TMS, psychiatry and medication management for Monticello, Buffalo, Elk River, Big Lake, St. Michael, Maple Grove and nearby towns.";
+$page_title       = "Minnesota TMS & Psychiatry Locations | Monticello, St. Cloud & NW Metro";
+$page_description = "Certified NeuroStar® TMS therapy & same-week psychiatry across Central MN—Monticello, St. Cloud, Maple Grove, Buffalo & Elk River, plus statewide Telehealth.";
 $hero_title       = 'Our Locations &amp;<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Service Areas.</span>';
 $hero_subtitle    = 'Located in Monticello, MN, Tranquil Minds delivers world-class NeuroStar® TMS therapy and compassionate psychiatric care to communities across Wright, Sherburne, and Hennepin counties.';
 $hero_badge       = 'Central Minnesota Mental Health Hub';

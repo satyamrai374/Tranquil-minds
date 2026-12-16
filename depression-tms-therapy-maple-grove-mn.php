@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Depression TMS Therapy Maple Grove MN | Proven Non-Drug Relief";
-$page_description = "Targeted depression TMS therapy for Maple Grove, MN. Over 83% response rate for patients where medications have failed. Located 22 minutes west on I-94.";
+$page_title       = "Depression & TMS Treatment Maple Grove MN | 83% Relief Rate";
+$page_description = "Depression care & NeuroStar® brain stimulation serving Maple Grove, MN (22 mins NW on I-94 in Monticello). 83% clinical relief, zero systemic side effects & MN insurance.";
 $hero_title       = 'Depression TMS for Maple Grove:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Break Free from Failed Antidepressants.</span>';
 $hero_subtitle    = 'Tired of SSRI fatigue, weight gain, and emotional blunting? Experience FDA-cleared NeuroStar® TMS therapy just 22 minutes west on I-94 in Monticello.';
 $hero_badge       = 'Depression Care · 22 Mins West';

@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Wayzata MN | Leading NeuroStar TMS & Psychiatry";
-$page_description = "Serving Wayzata, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and psychiatric care just 30 Mins west on I-94 in Monticello.";
+$page_title       = "TMS Therapy Wayzata MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Wayzata, MN (30 mins NW in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Wayzata, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">A Peaceful Reverse Commute to Healing.</span>';
 $hero_subtitle    = 'Skip the crowded hospital ramps and long waitlists of Hennepin County. Experience private, boutique psychiatric care just 30 Mins (30 Miles) west in Monticello.';
 $hero_badge       = 'Serving Wayzata & Hennepin County';

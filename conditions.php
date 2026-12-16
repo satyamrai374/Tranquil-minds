@@ -1,6 +1,6 @@
 <?php
-$page_title       = "Conditions We Treat Monticello MN | Psychiatrist Near Me";
-$page_description = "Conditions we treat in Monticello, MN: depression, anxiety, ADHD, PTSD, OCD, bipolar disorder and more, with psychiatry, therapy and TMS.";
+$page_title       = "Conditions Treated Monticello MN | Depression, Anxiety, ADHD & OCD";
+$page_description = "Same-week psychiatric care in Monticello & MN Telehealth for depression, anxiety, ADHD, OCD, PTSD, bipolar & sleep disorders—therapy, meds & 83%-relief TMS.";
 $hero_title       = 'Conditions<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">We Treat.</span>';
 $hero_subtitle    = 'Whatever you’re facing, you don’t have to face it alone. Explore the conditions we care for — each with a personalized, evidence-based path to relief.';
 $hero_badge       = 'Conditions We Treat';

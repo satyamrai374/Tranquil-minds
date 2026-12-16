@@ -2,8 +2,8 @@
 $default_condition = 'Depression';
 $base_path         = '../';
 $hide_contact      = false;
-$page_title        = "Does Medicare Cover TMS Therapy? Eligibility and Costs";
-$page_description  = "Does Medicare cover TMS therapy? Learn Medicare Part B & Advantage eligibility, prior authorization, 2026 out-of-pocket costs, and how to verify benefits.";
+$page_title        = "Does Medicare Cover TMS Therapy in 2026? Part B Criteria & Costs";
+$page_description  = "Yes—Medicare Part B & Advantage cover NeuroStar® TMS for qualifying depression. Check 2026 eligibility, prior antidepressant trials, out-of-pocket costs & MN approval.";
 $og_type           = 'article';
 $og_image          = 'https://tranquilmindsmentalhealth.com/assets/blog/medicare-tms.png';
 $hero_title        = 'Does Medicare Cover TMS Therapy?';

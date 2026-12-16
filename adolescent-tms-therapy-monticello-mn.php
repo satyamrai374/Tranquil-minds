@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Adolescent TMS Therapy Monticello MN | Teen Depression (Ages 15+)";
-$page_description = "FDA-cleared TMS for depression in teens aged 15 to 21, in Monticello, MN. How sessions work, how they fit around school, and how to ask about insurance.";
+$page_title       = "Teen & Young Adult TMS Monticello MN (15+) | Non-Drug Care";
+$page_description = "FDA-cleared NeuroStar® TMS for teen & young adult depression (ages 15–21) in Monticello, MN. 19-min sessions, zero weight gain, BCBS & HealthPartners accepted.";
 $hero_title       = 'Adolescent TMS Therapy in Monticello:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Protecting Young Minds & Futures.</span>';
 $hero_subtitle    = 'FDA-cleared for teens ages 15+. Protect your high schooler from antidepressant black-box warnings and side effects with gentle, drug-free magnetic brain therapy.';
 $hero_badge       = 'FDA-Cleared for Teens (15+)';

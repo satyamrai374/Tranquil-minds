@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Montrose MN | Leading Outpatient Psychiatry Clinic";
-$page_description = "Serving Montrose, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and compassionate psychiatric care just 19 Mins away in Monticello.";
+$page_title       = "TMS Therapy Montrose MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Montrose, MN (18 mins N in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Montrose, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Healing Close to Home.</span>';
 $hero_subtitle    = 'Experience breakthrough non-drug depression and anxiety recovery just 19 Mins (17 Miles) away in peaceful Monticello. In-network with Medicare and major insurance.';
 $hero_badge       = 'Serving Montrose & Wright County';

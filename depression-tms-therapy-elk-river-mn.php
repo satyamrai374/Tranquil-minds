@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Depression TMS Therapy Elk River MN | NeuroStar® TMS Clinic";
-$page_description = "Targeted depression TMS therapy for Elk River, MN. Over 83% response rate. FDA-cleared NeuroStar® magnetic stimulation located 15 minutes away in Monticello.";
+$page_title       = "Depression & TMS Treatment Elk River MN | 83% Relief Rate";
+$page_description = "Depression care & NeuroStar® brain stimulation serving Elk River, MN (15 mins W in Monticello). 83% clinical relief, zero systemic side effects & MN insurance.";
 $hero_title       = 'Depression TMS for Elk River, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Wake Up Dormant Brain Circuits.</span>';
 $hero_subtitle    = 'When medications fail to relieve severe depression, NeuroStar® TMS stimulates underactive prefrontal cortex circuits. Just 15 minutes west on Highway 10.';
 $hero_badge       = 'Depression Care · 15 Mins Away';

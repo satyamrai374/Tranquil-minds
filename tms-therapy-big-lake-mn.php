@@ -125,8 +125,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Big Lake, MN | Five Minutes From Town";
-$page_description = "Seeking TMS therapy in Big Lake, MN? Tranquil Minds is located just across the Mississippi River bridge in Monticello. FDA-cleared NeuroStar® TMS and psychiatry.";
+$page_title       = "TMS Therapy Big Lake MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Big Lake, MN (10 mins S in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Big Lake, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Just Across the River.</span>';
 $hero_subtitle    = 'Experience world-class NeuroStar® TMS therapy and compassionate psychiatric care less than 5 minutes from downtown Big Lake. Non-drug, non-invasive, and covered by insurance.';
 $hero_badge       = 'Immediate Neighbor · 3 Miles Away';

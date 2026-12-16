@@ -1,6 +1,6 @@
 <?php
-$page_title = "Psychiatrist in Monticello, MN | Tranquil Minds";
-$page_description = "Psychiatric evaluations and medication management in Monticello, MN for depression, anxiety, ADHD, bipolar disorder and PTSD. Most insurance accepted.";
+$page_title = "Psychiatrist Near Me Monticello & MN Telehealth | 5–7 Day Care";
+$page_description = "Fast-access psychiatric evaluations & medication management in Monticello, MN & Telehealth statewide. Seen in 5–7 days—no hospital waitlist, major MN insurance.";
 ?>
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">

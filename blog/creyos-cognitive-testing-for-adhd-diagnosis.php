@@ -2,8 +2,8 @@
 $default_condition = 'ADHD / ADD';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "Creyos Cognitive Testing for ADHD Diagnosis | Tranquil Minds MN";
-$page_description = "How Creyos cognitive testing measures attention, memory, and executive function to deliver accurate ADHD evaluations in Monticello, MN & Minnesota Telehealth.";
+$page_title       = "Creyos ADHD Testing Near Me: Objective Brain Assessment vs. Guesswork";
+$page_description = "Wondering how Creyos cognitive testing clarifies ADHD? Measure sustained attention, memory & impulse control in 30 mins in Monticello or via MN Telehealth.";
 $hero_title       = 'Creyos Cognitive Testing<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">for ADHD Diagnosis.</span>';
 $hero_subtitle    = 'Moving beyond guesswork and paper checklists with science-backed digital cognitive assessments for teens and adults.';
 $hero_badge       = 'November 20, 2026 · 7 min read · ADHD &amp; Cognition';

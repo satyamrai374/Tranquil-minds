@@ -126,10 +126,10 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Near St. Cloud MN | Advanced Depression Treatment";
-$page_description = "Serving St. Cloud, Clearwater, and Central MN with certified NeuroStar® TMS therapy and psychiatric care, just 24 minutes southeast down I-94 in Monticello.";
-$hero_title       = 'TMS Therapy for St. Cloud, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Central Minnesota Care.</span>';
-$hero_subtitle    = 'Looking for certified NeuroStar® TMS therapy near St. Cloud? Escape long clinic waitlists and receive personalized, non-invasive psychiatric healing just down I-94.';
+$page_title       = "St. Cloud TMS Therapy & Clinic | 83% Relief, Cost & Insurance (MN)";
+$page_description = "Looking for TMS therapy, cost, or brain stimulation in St. Cloud, MN? 83% depression relief with in-network MN insurance & no waitlist—24 mins SE in Monticello.";
+$hero_title       = 'St. Cloud TMS Therapy &amp; Clinic:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Central Minnesota Relief.</span>';
+$hero_subtitle    = 'Certified NeuroStar® TMS brain stimulation near St. Cloud—delivering 83% depression response with Medicare &amp; MN insurance coverage and 5–7 day intake.';
 $hero_badge       = 'Serving St. Cloud & Stearns County';
 $hero_cta1_text   = 'View Route from St. Cloud';
 $hero_cta1_link   = '#st-cloud-route';

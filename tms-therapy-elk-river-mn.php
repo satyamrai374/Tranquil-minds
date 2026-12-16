@@ -125,8 +125,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Elk River MN | NeuroStar® TMS & Psychiatry Clinic";
-$page_description = "Looking for TMS therapy in Elk River, MN? Tranquil Minds provides FDA-cleared NeuroStar® TMS for depression and OCD just 15 minutes away in Monticello.";
+$page_title       = "TMS Therapy Elk River MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Elk River, MN (15 mins W in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Elk River, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Modern Brain Stimulation.</span>';
 $hero_subtitle    = 'Skip the 3-month waitlists at Twin Cities hospital networks. Access compassionate, certified NeuroStar® TMS therapy just 15 minutes west on Highway 10.';
 $hero_badge       = 'Serving Elk River & Sherburne County';

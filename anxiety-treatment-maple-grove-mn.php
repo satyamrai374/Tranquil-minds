@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Anxiety Treatment Maple Grove MN | Non-Sedating Anxiety Care";
-$page_description = "Comprehensive anxiety and panic treatment for Maple Grove, MN. Non-sedating NeuroStar® TMS and psychiatric care just 22 minutes west on I-94.";
+$page_title       = "Anxiety Treatment Maple Grove MN | CBT, Meds & TMS (No Waitlist)";
+$page_description = "Anxiety, panic & brain stimulation care serving Maple Grove, MN (22 mins NW on I-94 in Monticello + MN Telehealth). Same-week evaluations & non-sedating NeuroStar® TMS.";
 $hero_title       = 'Anxiety Treatment for Maple Grove:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Quiet the Chronic Alarm Loops.</span>';
 $hero_subtitle    = 'Stop relying on sedative medications. FDA-cleared NeuroStar® TMS therapy retrains hyperactive brain networks just 22 minutes west on I-94.';
 $hero_badge       = 'Non-Sedating Anxiety Relief';

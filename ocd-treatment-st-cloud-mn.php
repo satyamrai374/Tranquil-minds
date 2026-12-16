@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "OCD Treatment St. Cloud MN | FDA-Cleared NeuroStar® TMS";
-$page_description = "Specialized OCD TMS treatment for St. Cloud and Central MN. Deep magnetic protocols to interrupt compulsive loops and intrusive thoughts in Monticello.";
+$page_title       = "OCD Treatment St. Cloud MN | Deep NeuroStar® TMS & ERP Therapy";
+$page_description = "FDA-cleared deep NeuroStar® TMS & psychiatric care for OCD serving St. Cloud, MN (24 mins SE on I-94 in Monticello). 5–7 day intake, no hospital waitlist, MN insurance.";
 $hero_title       = 'OCD Treatment for St. Cloud, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Disrupt the Obsessive Cycle.</span>';
 $hero_subtitle    = 'Intrusive thoughts and repetitive compulsions are biological brain loop dysfunctions. Experience FDA-cleared NeuroStar® OCD protocols just 24 minutes away.';
 $hero_badge       = 'FDA-Cleared OCD Protocol';

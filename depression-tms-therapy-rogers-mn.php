@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Depression TMS Therapy Rogers MN | Advanced Non-Drug Care";
-$page_description = "Targeted depression TMS therapy for Rogers, MN residents. Over 83% response rate when medications fail. Just 16 minutes west on I-94 in Monticello.";
+$page_title       = "Depression & TMS Treatment Rogers MN | 83% Relief Rate";
+$page_description = "Depression care & NeuroStar® brain stimulation serving Rogers, MN (16 mins NW on I-94 in Monticello). 83% clinical relief, zero systemic side effects & MN insurance.";
 $hero_title       = 'Depression TMS for Rogers, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Relief Beyond Failed Medications.</span>';
 $hero_subtitle    = 'When medications leave you numb, exhausted, or disappointed, NeuroStar® TMS stimulates underactive mood circuits. Just 16 minutes west on I-94.';
 $hero_badge       = 'Depression Care · 16 Mins West';

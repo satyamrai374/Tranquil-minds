@@ -36,8 +36,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy for Teens Monticello MN | Psychiatrist Near Me";
-$page_description = "Neurostar® TMS therapy for adolescents in Monticello, MN — a non-drug option for teen depression from a psychiatrist in Monticello, MN.";
+$page_title       = "Teen & Young Adult Depression TMS (Ages 15–21) | Monticello, MN";
+$page_description = "FDA-cleared NeuroStar® TMS for teen depression and young adults (ages 15–21) in Monticello, MN. Non-drug, 19-minute after-school sessions with MN insurance.";
 $hero_title       = 'TMS Therapy for Teens in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'A non-drug, FDA-cleared option for adolescents with depression — especially when medication hasn\'t been enough. Gentle, non-invasive, and family-involved.';
 $hero_badge       = 'TMS Therapy · Adolescents';

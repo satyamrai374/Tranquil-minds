@@ -124,8 +124,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Becker MN | Local Outpatient TMS & Psychiatry";
-$page_description = "Serving Becker and Clear Lake, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and psychiatric care just 10 minutes away in Monticello.";
+$page_title       = "TMS Therapy Becker MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Becker, MN (12 mins SE in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Becker, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Discreet, Local Healing.</span>';
 $hero_subtitle    = 'Access advanced psychiatric care and drug-free NeuroStar® TMS therapy just 10 minutes southeast down US-10. Safe, confidential, and covered by insurance.';
 $hero_badge       = 'Serving Becker & Sherburne County';

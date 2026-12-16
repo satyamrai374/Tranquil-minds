@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Albertville MN | Leading Outpatient Psychiatry Clinic";
-$page_description = "Serving Albertville, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and compassionate psychiatric care just 9 Mins away in Monticello.";
+$page_title       = "TMS Therapy Albertville MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Albertville, MN (12 mins W on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Albertville, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Healing Close to Home.</span>';
 $hero_subtitle    = 'Experience breakthrough non-drug depression and anxiety recovery just 9 Mins (8 Miles) away in peaceful Monticello. In-network with Medicare and major insurance.';
 $hero_badge       = 'Serving Albertville & Wright County';

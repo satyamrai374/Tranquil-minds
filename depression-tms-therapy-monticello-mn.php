@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Depression TMS Therapy Monticello MN | Advanced Non-Drug Relief";
-$page_description = "FDA-cleared NeuroStar TMS for adults with depression in Monticello, MN. Learn how it works, what sessions are like, and which insurance we accept.";
+$page_title       = "Depression & TMS Treatment Monticello MN | 83% Relief Rate";
+$page_description = "Personalized depression treatment & FDA-cleared NeuroStar® TMS in Monticello, MN. 83% response, 19-min sessions, Medicare/BCBS covered & 5–7 day intake.";
 $hero_title       = 'Depression TMS in Monticello:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Restoring Hope & Brain Health.</span>';
 $hero_subtitle    = 'When antidepressant medications haven’t brought relief, NeuroStar® TMS directly activates underactive mood circuits. Right here in your Monticello community.';
 $hero_badge       = 'Depression Specialty Care · Monticello, MN';

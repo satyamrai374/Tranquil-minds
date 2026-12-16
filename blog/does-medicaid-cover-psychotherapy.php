@@ -2,8 +2,8 @@
 $default_condition = 'Anxiety';
 $base_path         = '../';
 $hide_contact      = false;
-$page_title        = "Does Medicaid Cover Psychotherapy? Benefits and Costs";
-$page_description  = "Does Medicaid cover psychotherapy? Learn about Medicaid therapy benefits, individual, family & online therapy, copays, prior authorization, and how to verify.";
+$page_title        = "Does Medicaid Cover Psychotherapy in MN? Benefits, Copays & Limits";
+$page_description  = "Yes—Medicaid & MN Medical Assistance cover outpatient psychotherapy, CBT & Telehealth. See covered sessions, copays, prior authorization & free benefits verification.";
 $og_type           = 'article';
 $og_image          = 'https://tranquilmindsmentalhealth.com/assets/blog/does-medicaid-cover-psychotherapy.png';
 $hero_title        = 'Does Medicaid Cover Psychotherapy?';

@@ -120,8 +120,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Insurance Covered TMS Therapy MN | Medicare & Private Insurance";
-$page_description = "How insurance covers TMS therapy in Minnesota, including BCBS MN, HealthPartners, Medica, UnitedHealthcare and Medicare, and how pre-authorization works.";
+$page_title       = "Insurance-Covered TMS Therapy MN | BCBS, HealthPartners & Medicare";
+$page_description = "How MN insurance covers NeuroStar® TMS therapy: BCBS MN, HealthPartners, Medica, UHC & Medicare criteria, out-of-pocket estimates & free prior-authorization help.";
 $hero_title       = 'Insurance-Covered TMS Therapy:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Clear, Accessible Care.</span>';
 $hero_subtitle    = 'Worried about the cost of TMS therapy? In Minnesota, over 90% of major insurers and Medicare cover NeuroStar® TMS. Let us verify your benefits for free.';
 $hero_badge       = 'Zero-Surprise Cost Advocacy';

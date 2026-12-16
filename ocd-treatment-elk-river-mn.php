@@ -141,8 +141,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "OCD Treatment Elk River MN | FDA-Cleared TMS Therapy";
-$page_description = "Specialized OCD TMS treatment for Elk River, MN. NeuroStar® deep magnetic protocols to calm obsessive loops and compulsions just 15 minutes away in Monticello.";
+$page_title       = "OCD Treatment Elk River MN | Deep NeuroStar® TMS & ERP Therapy";
+$page_description = "FDA-cleared deep NeuroStar® TMS & psychiatric care for OCD serving Elk River, MN (15 mins W in Monticello). 5–7 day intake, no hospital waitlist, MN insurance.";
 $hero_title       = 'OCD Treatment for Elk River, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Break Free from the Loop.</span>';
 $hero_subtitle    = 'Intrusive thoughts and repetitive compulsions are rooted in hyperactive brain circuits. Experience FDA-cleared NeuroStar® TMS therapy just 15 minutes west on Highway 10.';
 $hero_badge       = 'Specialized OCD & TMS Care';

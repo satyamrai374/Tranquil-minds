@@ -1,6 +1,6 @@
 <?php
-$page_title = "TMS Clinic SEO: Organic Search Growth | Tranquil Minds";
-$page_description = "Learn why SEO and organic search are the most valuable patient acquisition channels for your TMS clinic. Maximize your reach and build topical authority.";
+$page_title = "SEO for TMS Therapy Clinics: Organic Search Patient Growth";
+$page_description = "SEO for TMS clinics explained: how local search, NeuroStar schema, and patient-focused guides drive qualified depression consultations organically.";
 $hero_title = 'TMS Clinic<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">SEO</span>';
 $hero_subtitle = 'Why Organic Search is Your Most Valuable Patient Channel.';
 $hero_badge = 'August 7, 2026 &middot; Practice Growth';

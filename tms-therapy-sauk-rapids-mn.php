@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Sauk Rapids MN | Premier Non-Drug Mental Health Care";
-$page_description = "Serving Sauk Rapids, MN. Tranquil Minds provides certified NeuroStar® TMS therapy and psychiatric care just 26 Mins away in Monticello. In-network insurance.";
+$page_title       = "TMS Therapy Sauk Rapids MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Sauk Rapids, MN (26 mins SE on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Sauk Rapids, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Rapid Relief, No Long Waitlists.</span>';
 $hero_subtitle    = 'Escape regional hospital backlogs. Certified NeuroStar® TMS therapy and compassionate psychiatric care just 26 Mins (27 Miles) away in Monticello.';
 $hero_badge       = 'Serving Sauk Rapids & Benton County';

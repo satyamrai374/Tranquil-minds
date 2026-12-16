@@ -2,8 +2,8 @@
 $default_condition = 'Depression';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "TMS Therapy vs. Antidepressants: How They Compare";
-$page_description = "Compare TMS therapy vs. antidepressants side by side: remission rates, systemic side effects, treatment timeline, insurance coverage, and who benefits most.";
+$page_title       = "TMS Therapy vs. Antidepressants: 83% Response vs. Daily Meds";
+$page_description = "Compare TMS therapy vs. antidepressants side-by-side: 62% TMS remission vs. <15% after 2+ failed pills, zero weight gain/fatigue & MN insurance coverage.";
 $hero_title       = 'TMS Therapy vs.<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Antidepressants.</span>';
 $hero_subtitle    = 'An evidence-based comparison of remission rates, daily side effects, safety, and long-term outcomes for adults with depression.';
 $hero_badge       = 'November 12, 2026 · 8 min read · TMS vs. Medication';

@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Treatment-Resistant Depression Monticello MN | NeuroStar TMS";
-$page_description = "Specialized care for treatment-resistant depression (TRD) in Monticello, MN. Over 83% response rate when 2+ medications have failed. In-network insurance.";
+$page_title       = "Treatment-Resistant Depression Monticello MN | 83% TMS Relief";
+$page_description = "Antidepressants failing in Monticello, MN? FDA-cleared NeuroStar® TMS delivers 83% response & 62% remission rates. Medicare & MN insurance accepted—no waitlist.";
 $hero_title       = 'Treatment-Resistant Depression in Monticello:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Real Relief After Medications Fail.</span>';
 $hero_subtitle    = 'If two or more antidepressants have disappointed you, your brain needs physical stimulation, not more pills. Discover FDA-cleared NeuroStar® TMS in Monticello.';
 $hero_badge       = 'TRD Specialty Center';

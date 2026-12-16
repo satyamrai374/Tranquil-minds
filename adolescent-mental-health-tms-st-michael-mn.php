@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Adolescent TMS Therapy STMA | Teen Mental Health St. Michael MN";
-$page_description = "FDA-cleared adolescent TMS therapy for teens (ages 15+) in St. Michael & Albertville, MN. Drug-free depression care just 10 minutes away in Monticello.";
+$page_title       = "Teen & Young Adult TMS St. Michael MN (15+) | Non-Drug Care";
+$page_description = "FDA-cleared teen & young adult depression TMS (ages 15–21) serving St. Michael, MN (10 mins NW on I-94 in Monticello). 19-min sessions, no sedation, in-network MN insurance.";
 $hero_title       = 'Teen TMS Therapy for STMA:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Safe, Drug-Free Care for Adolescents.</span>';
 $hero_subtitle    = 'FDA-cleared for ages 15+. Protect your STMA high schooler from antidepressant black-box warnings with proven, non-invasive NeuroStar® magnetic therapy.';
 $hero_badge       = 'FDA-Cleared for Teens (15+)';

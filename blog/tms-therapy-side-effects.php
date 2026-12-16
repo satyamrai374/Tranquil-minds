@@ -1,7 +1,7 @@
 <?php
 $default_condition = 'Depression';
-$page_title       = "Common Side Effects of TMS Therapy | Tranquil Minds";
-$page_description = "Learn about the common, mild side effects of TMS therapy, how long they last, and what you can do to ensure a comfortable treatment experience.";
+$page_title       = "TMS Therapy Side Effects: Mild Scalp Sensitivity vs. Antidepressants";
+$page_description = "What are TMS therapy side effects? Mild temporary scalp discomfort vs. zero antidepressant weight gain, fatigue, or sexual side effects. Clinical facts from MN clinic.";
 $hero_title       = 'TMS Therapy Side Effects in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'An in-depth look at the most common and mild side effects of TMS therapy and what you should expect.';
 $hero_badge       = 'August 17, 2026 · TMS Therapy';

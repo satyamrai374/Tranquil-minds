@@ -125,8 +125,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Buffalo MN | Advanced Depression & OCD Treatment";
-$page_description = "Looking for TMS therapy in Buffalo, MN? Tranquil Minds provides FDA-cleared NeuroStar® TMS and psychiatric care just 10 minutes away in Monticello via MN-25.";
+$page_title       = "TMS Therapy Buffalo MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Buffalo, MN (14 mins N in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Buffalo, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Healing 10 Minutes Away.</span>';
 $hero_subtitle    = 'Wright County residents deserve advanced, drug-free relief from depression and OCD without driving into Minneapolis. Discover certified NeuroStar® TMS care right up Highway 25.';
 $hero_badge       = 'Serving Buffalo & Wright County';

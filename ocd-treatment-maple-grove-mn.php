@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "OCD Treatment Maple Grove MN | FDA-Cleared NeuroStar® TMS";
-$page_description = "Targeted OCD treatment for Maple Grove, MN residents. NeuroStar® deep magnetic protocols to calm obsessive loops and checking rituals in Monticello.";
+$page_title       = "OCD Treatment Maple Grove MN | Deep NeuroStar® TMS & ERP Therapy";
+$page_description = "FDA-cleared deep NeuroStar® TMS & psychiatric care for OCD serving Maple Grove, MN (22 mins NW on I-94 in Monticello). 5–7 day intake, no hospital waitlist, MN insurance.";
 $hero_title       = 'OCD Treatment for Maple Grove:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Disrupt Intrusive Loops & Urges.</span>';
 $hero_subtitle    = 'Experience relief from contamination fears, harm checking, and intrusive thoughts. FDA-cleared NeuroStar® TMS therapy just 22 minutes west on I-94.';
 $hero_badge       = 'Specialized OCD Protocol';

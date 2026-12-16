@@ -1,8 +1,8 @@
 <?php
 $cond = [
     'form_condition'   => 'Sleep Disorders',
-    'page_title'       => 'Sleep Disorder Treatment Monticello MN | Psychiatrist Near Me',
-    'page_description' => 'Root-cause treatment for insomnia and sleep disorders in Monticello, MN. Work with a psychiatrist in Monticello, MN to treat anxiety and sleep habits.',
+    'page_title'       => 'Insomnia & Sleep Disorder Treatment Monticello & MN Telehealth',
+    'page_description' => 'Root-cause treatment for chronic insomnia, night anxiety, and sleep disorders in Monticello, MN & Telehealth. CBT-I sleep therapy and psychiatric care in 5–7 days.',
     'hero_title'       => 'Sleep Disorder Treatment in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>',
     'hero_subtitle'    => 'Sleep is the foundation of well-being. We treat the root cause of your sleepless nights — not just the symptom — so deep, restorative rest can return.',
     'hero_badge'       => 'Conditions We Treat · Sleep Disorders',

@@ -124,8 +124,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy St. Michael & Albertville, MN (STMA)";
-$page_description = "Serving St. Michael & Albertville (STMA), MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and psychiatric care just 10 minutes west on I-94.";
+$page_title       = "TMS Therapy St. Michael & Albertville MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near St. Michael & Albertville, MN (11 mins NW on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for STMA:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">St. Michael &amp; Albertville.</span>';
 $hero_subtitle    = 'Experience elite psychiatric care and drug-free NeuroStar® TMS therapy just 10 minutes west on I-94. Reverse commute away from Twin Cities traffic to healing.';
 $hero_badge       = 'Serving STMA & Eastern Wright County';

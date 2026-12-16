@@ -1,7 +1,7 @@
 <?php
 $default_condition = 'Depression';
-$page_title       = "Is NeuroStar® TMS Therapy Safe? What to Know";
-$page_description = "Learn about NeuroStar® TMS safety, side effects, risks, and FDA clearance at Tranquil Minds Mental Health in Monticello, MN.";
+$page_title       = "Is NeuroStar® TMS Therapy Safe? FDA Data, Side Effects & Risks";
+$page_description = "Is NeuroStar® TMS safe? Review FDA clearance data, mild vs. rare side effects, how TMS avoids antidepressant weight gain, and physician-supervised care in MN.";
 $hero_title       = 'Is NeuroStar® TMS Therapy Safe? What to Know';
 $hero_subtitle    = 'An evidence-based guide to NeuroStar TMS safety, FDA clearances, non-systemic benefits, side effects, and patient care in Monticello, MN.';
 $hero_badge       = 'September 25, 2026 · 9 min read · TMS Therapy';

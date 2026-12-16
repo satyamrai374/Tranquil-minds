@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "OCD Treatment Monticello MN | FDA-Cleared NeuroStar® TMS";
-$page_description = "Targeted OCD treatment in Monticello, MN. NeuroStar® deep magnetic protocols to interrupt compulsive loops and intrusive thoughts. In-network with insurance.";
+$page_title       = "OCD Treatment Monticello MN | Deep NeuroStar® TMS & ERP Therapy";
+$page_description = "FDA-cleared OCD TMS therapy, ERP counseling & medication management in Monticello, MN. Interrupt compulsive loops in 5–7 days—major MN insurance covered.";
 $hero_title       = 'OCD Treatment in Monticello:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Disrupt the Compulsive Cycle.</span>';
 $hero_subtitle    = 'Intrusive thoughts and repetitive checking are biological brain loop dysfunctions. Experience FDA-cleared NeuroStar® OCD protocols right here in Monticello.';
 $hero_badge       = 'FDA-Cleared OCD Protocol';

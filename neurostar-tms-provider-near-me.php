@@ -127,8 +127,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "NeuroStar TMS Provider Near Me | Certified MN Clinic";
-$page_description = "Looking for a certified NeuroStar® TMS provider near you? Tranquil Minds in Monticello, MN provides patented Contact Sensing TMS for adults & teens (15+).";
+$page_title       = "NeuroStar® TMS Provider Near Me | Certified MN Clinic (83% Relief)";
+$page_description = "Find a certified NeuroStar® TMS provider near you in Minnesota. Personal PMHNP-BC supervision, 19-min sessions for adults & teens (15+), Medicare & BCBS covered.";
 $hero_title       = 'NeuroStar® TMS Provider Near Me:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Advanced Precision Care.</span>';
 $hero_subtitle    = 'Experience the #1 physician-recommended TMS system in the nation. Patented Contact Sensing, proven clinical remission, and FDA clearances for adults and teens.';
 $hero_badge       = 'Certified NeuroStar® Treatment Center';

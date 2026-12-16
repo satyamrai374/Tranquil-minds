@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Anxiety Treatment Monticello MN | Non-Sedating Anxiety Care";
-$page_description = "Comprehensive anxiety and anxious depression treatment in Monticello, MN. Non-sedating NeuroStar® TMS and psychiatric care. In-network with major insurance.";
+$page_title       = "Anxiety Treatment Monticello MN | CBT, Meds & TMS (No Waitlist)";
+$page_description = "Same-week anxiety & panic treatment in Monticello, MN & Telehealth. Evidence-based therapy, careful medication management & FDA-cleared TMS—insurance accepted.";
 $hero_title       = 'Anxiety Treatment in Monticello:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Calm Your Brain\'s False Alarms.</span>';
 $hero_subtitle    = 'Break free from chronic tension, racing thoughts, and panic without sedatives. FDA-cleared NeuroStar® TMS therapy right here in Monticello, MN.';
 $hero_badge       = 'Non-Sedating Anxiety Relief';

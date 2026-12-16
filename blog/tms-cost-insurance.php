@@ -1,7 +1,7 @@
 <?php
 $default_condition = 'Depression';
-$page_title       = "How Much Does TMS Cost With Insurance? | Tranquil Minds";
-$page_description = "Wondering how much TMS therapy in Monticello, MN costs with insurance? Learn about NeuroStar TMS coverage from a trusted psychiatrist in Monticello, MN.";
+$page_title       = "How Much Does TMS Cost With Insurance in 2026? Copays & Coverage";
+$page_description = "How much does TMS therapy cost with insurance? Most insured MN patients pay only specialist copays or deductible. See BCBS, HealthPartners, Medica & Medicare coverage.";
 $hero_title       = 'TMS Cost & Insurance in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'A Complete Guide to NeuroStar TMS Coverage and out-of-pocket costs.';
 $hero_badge       = 'July 14, 2024 · TMS Therapy';

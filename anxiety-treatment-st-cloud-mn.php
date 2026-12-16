@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Anxiety Treatment St. Cloud MN | Non-Sedating Anxiety Care";
-$page_description = "Comprehensive anxiety and panic disorder treatment for St. Cloud, MN. Non-sedating NeuroStar® TMS and psychiatry just 24 minutes down I-94 in Monticello.";
+$page_title       = "Anxiety Treatment St. Cloud MN | Therapy, Meds & TMS (No Waitlist)";
+$page_description = "Anxiety therapy, panic care & non-sedating NeuroStar® TMS for St. Cloud, MN. Same-week psychiatrist & in-network insurance just 24 mins SE in Monticello.";
 $hero_title       = 'Anxiety Treatment for St. Cloud:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Non-Drug Calm for Central MN.</span>';
 $hero_subtitle    = 'Break free from chronic worry, muscle tension, and panic without sedatives. FDA-cleared NeuroStar® TMS therapy just 24 minutes southeast down I-94.';
 $hero_badge       = 'Non-Sedating Anxiety Relief';

@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Coon Rapids MN | Premier Non-Drug Mental Health Care";
-$page_description = "Serving Coon Rapids, MN. Tranquil Minds provides certified NeuroStar® TMS therapy and psychiatric care just 31 Mins away in Monticello. In-network insurance.";
+$page_title       = "TMS Therapy Coon Rapids MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Coon Rapids, MN (31 mins NW in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Coon Rapids, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Rapid Relief, No Long Waitlists.</span>';
 $hero_subtitle    = 'Escape regional hospital backlogs. Certified NeuroStar® TMS therapy and compassionate psychiatric care just 31 Mins (30 Miles) away in Monticello.';
 $hero_badge       = 'Serving Coon Rapids & Anoka County';

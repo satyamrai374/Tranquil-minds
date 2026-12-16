@@ -1,7 +1,7 @@
 <?php
 $default_condition = 'Depression';
-$page_title       = "How Does TMS Therapy Work? | TMS Therapy in Monticello MN";
-$page_description = "Learn how NeuroStar® TMS therapy works for depression in Monticello, MN — a targeted, non-invasive, medication-free option for lasting relief.";
+$page_title       = "How Does TMS Therapy Work on the Brain? | Step-by-Step Guide";
+$page_description = "How does TMS work? Learn how targeted magnetic pulses activate mood circuits, session timelines & why TMS relieves depression when antidepressants fall short.";
 $hero_title       = 'How Does TMS Therapy Work<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">in Monticello, MN?</span>';
 $hero_subtitle    = 'A Complete Guide to NeuroStar TMS and how it stimulates the brain to improve depression.';
 $hero_badge       = 'July 26, 2024 · TMS Therapy';

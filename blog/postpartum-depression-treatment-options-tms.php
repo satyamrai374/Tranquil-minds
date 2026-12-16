@@ -2,8 +2,8 @@
 $default_condition = 'Postpartum Depression';
 $base_path        = '../';
 $hide_contact     = false;
-$page_title       = "Postpartum Depression: Treatment Options Including TMS";
-$page_description = "Compare postpartum depression treatment options: psychotherapy, breastfeeding-compatible medication management, and non-drug NeuroStar TMS therapy in Minnesota.";
+$page_title       = "Postpartum Depression Treatment Options: Therapy, Safe Meds & TMS";
+$page_description = "Compare postpartum depression care in MN: Telehealth therapy, breastfeeding-compatible meds & non-drug NeuroStar® TMS (zero medication transfer to breast milk).";
 $hero_title       = 'Postpartum Depression<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Treatment Options.</span>';
 $hero_subtitle    = 'Compassionate pathways to maternal recovery—from therapy and carefully selected medication to drug-free NeuroStar® TMS compatible with breastfeeding.';
 $hero_badge       = 'November 3, 2026 · 8 min read · Perinatal Care';

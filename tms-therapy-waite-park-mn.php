@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Waite Park MN | Premier Non-Drug Mental Health Care";
-$page_description = "Serving Waite Park, MN. Tranquil Minds provides certified NeuroStar® TMS therapy and psychiatric care just 25 Mins away in Monticello. In-network insurance.";
+$page_title       = "TMS Therapy Waite Park MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Waite Park, MN (26 mins SE on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Waite Park, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Rapid Relief, No Long Waitlists.</span>';
 $hero_subtitle    = 'Escape regional hospital backlogs. Certified NeuroStar® TMS therapy and compassionate psychiatric care just 25 Mins (26 Miles) away in Monticello.';
 $hero_badge       = 'Serving Waite Park & Stearns County';

@@ -130,8 +130,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Maple Lake MN | Leading Outpatient Psychiatry Clinic";
-$page_description = "Serving Maple Lake, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and compassionate psychiatric care just 14 Mins away in Monticello.";
+$page_title       = "TMS Therapy Maple Lake MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Maple Lake, MN (15 mins E in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Maple Lake, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Healing Close to Home.</span>';
 $hero_subtitle    = 'Experience breakthrough non-drug depression and anxiety recovery just 14 Mins (12 Miles) away in peaceful Monticello. In-network with Medicare and major insurance.';
 $hero_badge       = 'Serving Maple Lake & Wright County';

@@ -124,8 +124,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy Rogers MN | Leading NeuroStar TMS Care";
-$page_description = "Serving Rogers and Dayton, MN. Tranquil Minds provides FDA-cleared NeuroStar® TMS therapy and psychiatric care just 16 minutes west on I-94 in Monticello.";
+$page_title       = "TMS Therapy Rogers MN | 83% Relief & Insurance Covered";
+$page_description = "Certified NeuroStar® TMS & psychiatric care near Rogers, MN (16 mins NW on I-94 in Monticello). 83% depression response, Medicare/MN insurance covered & no waitlist.";
 $hero_title       = 'TMS Therapy for Rogers, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Modern Mental Healing.</span>';
 $hero_subtitle    = 'Discover non-drug, non-invasive depression relief just 16 minutes west on I-94. Certified NeuroStar® TMS therapy in a calm, boutique clinic setting.';
 $hero_badge       = 'Serving Rogers & I-94 Corridor';

@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Depression TMS Therapy St. Cloud MN | NeuroStar® TMS Clinic";
-$page_description = "Targeted depression TMS therapy for St. Cloud, MN residents. Over 83% response rate. Escape clinic waitlists just 24 minutes southeast on I-94 in Monticello.";
+$page_title       = "Depression & TMS Treatment St. Cloud MN | 83% Relief Rate";
+$page_description = "Depression care & NeuroStar® brain stimulation serving St. Cloud, MN (24 mins SE on I-94 in Monticello). 83% clinical relief, zero systemic side effects & MN insurance.";
 $hero_title       = 'Depression TMS for St. Cloud, MN:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Escape Long Clinic Waitlists.</span>';
 $hero_subtitle    = 'Central MN hospital systems often have months-long waitlists. Experience proven NeuroStar® TMS therapy just 24 minutes southeast on I-94 in Monticello.';
 $hero_badge       = 'Depression Care · 24 Mins Away';

@@ -140,8 +140,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Anxiety Treatment Elk River MN | Non-Sedating Anxiety Care";
-$page_description = "Effective anxiety and panic disorder treatment for Elk River, MN. Non-sedating NeuroStar® TMS and psychiatric care just 15 minutes west in Monticello.";
+$page_title       = "Anxiety Treatment Elk River MN | CBT, Meds & TMS (No Waitlist)";
+$page_description = "Anxiety, panic & brain stimulation care serving Elk River, MN (15 mins W in Monticello + MN Telehealth). Same-week evaluations & non-sedating NeuroStar® TMS.";
 $hero_title       = 'Anxiety Treatment in Elk River:<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Restoring Natural Calm & Clarity.</span>';
 $hero_subtitle    = 'Break free from chronic worry, chest tightness, and panic attacks without sedatives. Certified NeuroStar® TMS therapy just 15 minutes away in Monticello.';
 $hero_badge       = 'Non-Sedating Anxiety Relief';

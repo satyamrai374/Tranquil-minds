@@ -2,8 +2,8 @@
 $default_condition = 'Adolescent Mental Health';
 $base_path         = '../';
 $hide_contact      = false;
-$page_title        = "TMS Therapy for Teenagers: What Parents Should Know";
-$page_description  = "TMS therapy for teenagers: learn about FDA clearance for ages 15–21, teen depression treatment options, safety, and when parents should seek help.";
+$page_title        = "TMS for Teenagers (Ages 15+): FDA-Cleared Depression Care (MN)";
+$page_description  = "FDA-cleared NeuroStar® TMS helps teens & young adults (ages 15–21) in Monticello, MN treat depression without sedation, weight gain, or missing high school.";
 $og_type           = 'article';
 $og_image          = 'https://tranquilmindsmentalhealth.com/assets/blog/tms-therapy-for-teenagers-adolescent-depression.png';
 $hero_title        = 'Is TMS Therapy an Option for Teenagers With Depression?';

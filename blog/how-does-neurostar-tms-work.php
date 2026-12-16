@@ -2,8 +2,8 @@
 $default_condition = 'Depression';
 $base_path         = '../';
 $hide_contact      = false;
-$page_title        = "How Does NeuroStar TMS Work? Process and Treatment";
-$page_description  = "How does NeuroStar TMS work? Learn how NeuroStar TMS therapy stimulates targeted brain circuits, plus the treatment process, session time, and side effects.";
+$page_title        = "How Does NeuroStar® TMS Work? 83% Relief & 19-Min Sessions";
+$page_description  = "Does NeuroStar TMS therapy work? Learn how targeted magnetic pulses treat depression with 83% clinical response, 19-minute awake sessions & zero medication side effects.";
 $og_type           = 'article';
 $og_image          = 'https://tranquilmindsmentalhealth.com/assets/blog/how-does-neurostar-tms-work.png';
 $hero_title        = 'How Does NeuroStar TMS Work?';

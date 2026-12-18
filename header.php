@@ -4,6 +4,36 @@ $base_path = $base_path ?? (file_exists('header.php') ? '' : '../');
 $page_title = $page_title ?? "Tranquil Minds Mental Health - Mental Wellness Clinic";
 $page_description = $page_description ?? "Tranquil Minds Mental Health: A sanctuary for mental wellness offering Neurostar® TMS, medication management, and personalized care.";
 
+// Search-snippet length limits: titles 30-65, descriptions 70-160. Only over-long text is shortened.
+if (!function_exists('tm_seo_title')) {
+    function tm_seo_title(string $t): string {
+        $t = trim(preg_replace('/\s+/u', ' ', $t));
+        if (mb_strlen($t) <= 65) return $t;
+        $parts = preg_split('/(\s\|\s|\s—\s|:\s)/u', $t, -1, PREG_SPLIT_DELIM_CAPTURE);
+        while (count($parts) >= 3) {
+            array_pop($parts); array_pop($parts);
+            $c = implode('', $parts);
+            if (mb_strlen($c) < 30) break;
+            if (mb_strlen($c) <= 65) return $c;
+        }
+        $c = mb_substr($t, 0, 65);
+        if (!preg_match('/\s/u', mb_substr($t, 65, 1))) $c = preg_replace('/\s+\S*$/u', '', $c);
+        $c = preg_replace('/(\s+(vs\.?|and|or|&|for|the|a|an|of|to|in|with|&amp;))+$/iu', '', $c);
+        return rtrim($c, " ,;:-—|&");
+    }
+    function tm_seo_desc(string $d): string {
+        $d = trim(preg_replace('/\s+/u', ' ', $d));
+        if (mb_strlen($d) <= 160) return $d;
+        $c = mb_substr($d, 0, 159);
+        if (preg_match('/^(.*[.!?])\s/u', $c . ' ', $m) && mb_strlen($m[1]) >= 90) return $m[1];
+        if (!preg_match('/\s/u', mb_substr($d, 159, 1))) $c = preg_replace('/\s+\S*$/u', '', $c);
+        $c = preg_replace('/(\s+(vs\.?|and|or|&|for|the|a|an|of|to|in|with|at|by))+$/iu', '', $c);
+        return rtrim($c, " ,;:-—|&") . '…';
+    }
+}
+$page_title = tm_seo_title($page_title);
+$page_description = tm_seo_desc($page_description);
+
 // Compute canonical URL dynamically when not explicitly provided
 if (!empty($canonical_url)) {
     $tm_canonical_url = $canonical_url;

@@ -1,6 +1,6 @@
 <?php
-$page_title = "Psychiatrist & TMS Therapy Monticello MN | Tranquil Minds Clinic";
-$page_description = "Top mental health clinic in Monticello, MN offering same-week psychiatrist care, NeuroStar® TMS (83% depression response), medication management & MN insurance.";
+$page_title = "Psychiatry & TMS Therapy in Monticello, MN | Tranquil Minds";
+$page_description = "Mental health clinic in Monticello, MN: psychiatric medication management, psychotherapy and NeuroStar® TMS, in person or by telehealth across Minnesota.";
 $page_schema = '
 <script type="application/ld+json">
 {

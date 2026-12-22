@@ -31,6 +31,8 @@ $page_schema = '
           "name": "Do I need therapy if I’m already on medication?",
           "acceptedAnswer": {"@type": "Answer", "text": "Many people benefit from both. Medication can ease symptoms while therapy helps you understand patterns and build lasting skills — together they often work better than either alone. It is entirely your choice."}
         },
+        {"@type": "Question", "name": "What is the difference between therapy and psychiatry?", "acceptedAnswer": {"@type": "Answer", "text": "Therapy uses talking and practical skills. Psychiatry focuses on diagnosis and medical treatment, including medication. Many people use both, and here one provider can talk through both options with you."}},
+        {"@type": "Question", "name": "How do I know if therapy is right for me?", "acceptedAnswer": {"@type": "Answer", "text": "Consider it if worry, low mood, trauma or stress is affecting your sleep, work or relationships, or if you want help with a hard change. If you are thinking about suicide, do not wait for an appointment: call or text 988, or call 911 in immediate danger."}},
         {
           "@type": "Question",
           "name": "What happens in the first session?",
@@ -52,8 +54,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Psychotherapy Monticello MN | Psychiatrist Near Me";
-$page_description = "Compassionate, evidence-based psychotherapy in Monticello, MN. A safe space to build coping skills with a psychiatrist in Monticello, MN.";
+$page_title       = "Psychotherapy (Talk Therapy) in Monticello, MN";
+$page_description = "Psychotherapy in Monticello, MN for depression, anxiety, PTSD, OCD and more. What therapy involves, how long it takes and how to start with a free consult.";
 $hero_title       = 'Psychotherapy in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'Sometimes the most powerful medicine is being truly heard. Our psychotherapy offers a safe, judgment-free space to understand yourself and grow.';
 $hero_badge       = 'Our Services · Psychotherapy';
@@ -82,6 +84,9 @@ $hero_cta2_link   = '#approach';
                     <h2 class="text-4xl md:text-5xl text-primary mb-6 leading-tight" style="font-family: 'Bauhaus Soft', cursive;">
                         Psychotherapy in Monticello, MN
                     </h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-4">
+                        Psychotherapy is regular, structured conversation with a trained professional to help you change thoughts, feelings and habits that are causing problems. It can be used on its own or with <a href="medication-management" class="text-accent underline underline-offset-4 hover:text-accent-light">medication management</a>. At Tranquil Minds in Monticello, approaches include cognitive behavioral therapy (CBT), and you can start with a free 15-minute consultation.
+                    </p>
                     <p class="text-gray-600 text-lg leading-relaxed mb-4">
                         Psychotherapy — often called talk therapy — is a collaborative, evidence-based process that helps you understand your thoughts and feelings, work through challenges, and build lasting coping skills.
                     </p>
@@ -339,6 +344,8 @@ $hero_cta2_link   = '#approach';
                     $faqs = [
                         ['q' => 'What is psychotherapy, exactly?', 'a' => 'Psychotherapy — or talk therapy — is a collaborative process with a trained professional to help you understand your thoughts and emotions, work through challenges, and develop healthier ways of coping. It’s confidential and tailored to you.'],
                         ['q' => 'Do I need therapy if I’m already on medication?', 'a' => 'Many people benefit from both. Medication can ease symptoms while therapy helps you understand patterns and build lasting skills — together they often work better than either alone. It’s entirely your choice.'],
+                        ['q' => 'What is the difference between therapy and psychiatry?', 'a' => 'Therapy uses talking and practical skills. Psychiatry focuses on diagnosis and medical treatment, including medication. Many people use both, and here one provider can talk through both options with you.'],
+                        ['q' => 'How do I know if therapy is right for me?', 'a' => 'Consider it if worry, low mood, trauma or stress is affecting your sleep, work or relationships, or if you want help with a hard change. If you are thinking about suicide, do not wait for an appointment: call or text 988, or call 911 in immediate danger.'],
                         ['q' => 'What happens in the first session?', 'a' => 'Mostly, we get to know each other. We’ll talk about what brought you in and what you’re hoping for. There’s no pressure to dive into anything you’re not ready to share — it moves at your pace.'],
                         ['q' => 'How long will I need to be in therapy?', 'a' => 'It varies widely. Some people come for a few focused sessions, others for longer-term support. We’ll revisit your goals together and you’re always in control of how long you continue.'],
                         ['q' => 'Is what I say kept private?', 'a' => 'Yes. Therapy is confidential, within the standard legal and safety limits we’ll explain up front. Your privacy and trust are the foundation of the work.'],

@@ -28,6 +28,8 @@ $page_schema = '
         {"@type": "Question", "name": "Does it hurt or require sedation?", "acceptedAnswer": {"@type": "Answer", "text": "No. You feel a light tapping on the scalp, stay fully awake, and need no sedation. Most mild discomfort fades after the first week."}},
         {"@type": "Question", "name": "How long is a course of treatment?", "acceptedAnswer": {"@type": "Answer", "text": "Typically about 36 sessions over six weeks, with each session lasting around 19 minutes."}},
         {"@type": "Question", "name": "Can I keep taking my medication during TMS?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Many adults continue medication during TMS — we coordinate your full plan so everything works together safely."}},
+        {"@type": "Question", "name": "Who should not have TMS?", "acceptedAnswer": {"@type": "Answer", "text": "TMS uses a strong magnetic field, so it may not be safe if you have metal or an electronic device in or near your head or neck, such as a cochlear implant, aneurysm clips or an implanted stimulator. Tell us about pacemakers, other implants, shrapnel and any history of seizures before you start."}},
+        {"@type": "Question", "name": "What are the common side effects of TMS?", "acceptedAnswer": {"@type": "Answer", "text": "The most common are scalp discomfort where the coil rests and headache. They are usually mild and ease over the first week. Seizure is a serious but very rare risk, which is why we ask about your medical history first."}},
         {"@type": "Question", "name": "Is it covered by insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes — most major insurers cover TMS for treatment-resistant depression. Our team helps handle the pre-authorization for you."}}
       ]
     }
@@ -35,8 +37,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "TMS Therapy for Adults Monticello MN | Psychiatrist Near Me";
-$page_description = "Neurostar® TMS therapy for adults in Monticello, MN — a non-drug, FDA-cleared treatment for depression from a trusted psychiatrist in Monticello, MN.";
+$page_title       = "TMS Therapy for Adults in Monticello, MN: What to Expect";
+$page_description = "TMS therapy for adults in Monticello, MN: who it suits, what sessions feel like, side effects and coverage. FDA-cleared for depression and OCD.";
 $hero_title       = 'TMS Therapy for Adults in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'For adults living with depression, anxious depression, or OCD, Neurostar® TMS offers a proven, non-drug path to relief — no medication, no sedation, no downtime.';
 $hero_badge       = 'TMS Therapy · Adults';
@@ -63,6 +65,9 @@ $hero_cta2_link   = '#how';
                     <h2 class="text-4xl md:text-5xl text-primary mb-6 leading-tight" style="font-family: 'Bauhaus Soft', cursive;">
                         TMS for Adults in Monticello, MN
                     </h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-4">
+                        TMS is an outpatient treatment for adults whose depression has not improved enough with medication. A magnetic coil rests on your scalp and sends short pulses while you sit awake in a chair. Sessions here take about 19 minutes, five days a week for roughly six weeks. See <a href="neurostar-tms" class="text-accent underline underline-offset-4 hover:text-accent-light">how NeuroStar® TMS works</a> or <a href="blog/tms-cost-insurance" class="text-accent underline underline-offset-4 hover:text-accent-light">what it costs with insurance</a>.
+                    </p>
                     <p class="text-gray-600 text-lg leading-relaxed mb-4">
                         Neurostar® TMS uses gentle magnetic pulses to reactivate the underactive brain circuits behind depression and related conditions. For many adults — especially those who haven't found relief from antidepressants — it's a genuine turning point.
                     </p>
@@ -283,6 +288,8 @@ $hero_cta2_link   = '#how';
                         ['q' => 'Does it hurt or require sedation?', 'a' => 'No. You feel a light tapping on the scalp, stay fully awake, and need no sedation. Most mild discomfort fades after the first week.'],
                         ['q' => 'How long is a course of treatment?', 'a' => 'Typically about 36 sessions over six weeks, with each session lasting around 19 minutes.'],
                         ['q' => 'Can I keep taking my medication during TMS?', 'a' => 'Often, yes. Many adults continue medication during TMS — we coordinate your full plan so everything works together safely.'],
+                        ['q' => 'Who should not have TMS?', 'a' => 'TMS uses a strong magnetic field, so it may not be safe if you have metal or an electronic device in or near your head or neck, such as a cochlear implant, aneurysm clips or an implanted stimulator. Tell us about pacemakers, other implants, shrapnel and any history of seizures before you start.'],
+                        ['q' => 'What are the common side effects of TMS?', 'a' => 'The most common are scalp discomfort where the coil rests and headache. They are usually mild and ease over the first week. Seizure is a serious but very rare risk, which is why we ask about your medical history first.'],
                         ['q' => 'Is it covered by insurance?', 'a' => 'Usually, yes — most major insurers cover TMS for treatment-resistant depression. Our team helps handle the pre-authorization for you.'],
                     ];
                     foreach ($faqs as $f): ?>

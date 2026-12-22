@@ -44,6 +44,8 @@ $page_schema = '
           "name": "What are the side effects?",
           "acceptedAnswer": {"@type": "Answer", "text": "TMS is very well tolerated. The most common side effect is mild scalp discomfort or headache, which usually resolves after the first week. Serious side effects are rare, and there are none of the systemic effects associated with medication."}
         },
+        {"@type": "Question", "name": "Who should not have TMS?", "acceptedAnswer": {"@type": "Answer", "text": "TMS uses a strong magnetic field, so it may not be safe if you have metal or an electronic device in or near your head or neck, such as a cochlear implant, aneurysm clips or an implanted stimulator. Tell us about pacemakers, other implants, shrapnel and any history of seizures before you start."}},
+        {"@type": "Question", "name": "Can I drive home after a TMS session?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in most cases. There is no sedation, so most people drive themselves home and carry on with their day."}},
         {
           "@type": "Question",
           "name": "Is it covered by insurance?",
@@ -60,8 +62,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title = "NeuroStar® TMS Therapy Minnesota | FDA-Cleared Depression Relief";
-$page_description = "Does NeuroStar TMS therapy work? Yes—83% response & 62% full remission rates. FDA-cleared, non-drug NeuroStar TMS near you in Monticello & Central MN.";
+$page_title = "NeuroStar® TMS Therapy in Monticello, MN | Tranquil Minds";
+$page_description = "NeuroStar® TMS in Monticello, MN: what it treats, what a 19-minute session is like, who should not have it and how insurance works. Free 15-minute consult.";
 $hero_title = 'NeuroStar® TMS Therapy in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle = 'Looking for certified NeuroStar® TMS near you in Minnesota? Non-drug, non-invasive treatment with an 83% response rate — zero medication side effects, zero downtime.';
 $hero_badge = 'Our Services · TMS Therapy Monticello MN';
@@ -150,7 +152,7 @@ HTML;
                 <div class="bg-white border border-primary/10 rounded-2xl p-5 shadow-sm mb-6">
                     <div class="text-[11px] font-bold uppercase tracking-widest text-accent mb-1.5">Does NeuroStar® TMS Therapy Work?</div>
                     <p class="text-sm text-gray-600 leading-relaxed mb-3">
-                        <strong>Yes—NeuroStar® TMS delivers an 83% clinical response rate and 62% full remission rate</strong> in real-world outcomes using focused MRI-strength pulses to the left prefrontal cortex during <strong>19-minute outpatient sessions</strong> (36 sessions over ~6 weeks), with zero sedation or systemic side effects. Located at 154 E Broadway St in Monticello, we serve patients seeking <strong>NeuroStar near them</strong> across Wright, Sherburne &amp; Hennepin counties.
+                        <strong>For many people with depression, yes, but not for everyone.</strong> In outcome data reported by NeuroStar, 83% of patients who completed a full course had measurable improvement and 62% reached remission. Treatment means <strong>19-minute outpatient sessions</strong> (about 36 over roughly six weeks) with no sedation. The National Institute of Mental Health also describes <a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" target="_blank" rel="noopener" class="text-primary underline underline-offset-4">rTMS and the evidence behind it</a>. Located at 154 E Broadway St in Monticello, we serve patients seeking <strong>NeuroStar near them</strong> across Wright, Sherburne &amp; Hennepin counties.
                     </p>
                     <div class="flex flex-wrap gap-3 text-xs font-bold">
                         <a href="what-is-tms-therapy"
@@ -610,6 +612,8 @@ HTML;
                     ['q' => 'Does TMS require sedation or medication?', 'a' => 'No. TMS is non-drug and non-invasive. You stay fully awake and alert throughout, with no sedation and no recovery time.'],
                     ['q' => 'How long does a course of treatment take?', 'a' => 'A typical course is about 36 sessions over roughly six weeks. Each session lasts around 19 minutes, so it fits easily into your daily routine.'],
                     ['q' => 'What are the side effects?', 'a' => 'TMS is very well tolerated. The most common side effect is mild scalp discomfort or headache, which usually resolves after the first week. Serious side effects are rare, and there are none of the systemic effects associated with medication.'],
+                    ['q' => 'Who should not have TMS?', 'a' => 'TMS uses a strong magnetic field, so it may not be safe if you have metal or an electronic device in or near your head or neck, such as a cochlear implant, aneurysm clips or an implanted stimulator. Tell us about pacemakers, other implants, shrapnel and any history of seizures before you start.'],
+                    ['q' => 'Can I drive home after a TMS session?', 'a' => 'Yes, in most cases. There is no sedation, so most people drive themselves home and carry on with their day.'],
                     ['q' => 'Is it covered by insurance?', 'a' => 'Usually, yes. NeuroStar is covered by most major insurance plans, including Medicare and Tricare, for treatment-resistant depression. Our team helps handle the pre-authorization for you.'],
                     ['q' => 'Is TMS FDA-cleared for OCD?', 'a' => 'Yes. In addition to depression and anxious depression, NeuroStar TMS is FDA-cleared as a treatment for OCD in adults.'],
                 ];

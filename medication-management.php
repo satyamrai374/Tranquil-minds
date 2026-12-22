@@ -41,6 +41,9 @@ $page_schema = '
           "name": "Can medication be combined with therapy or TMS?",
           "acceptedAnswer": {"@type": "Answer", "text": "Absolutely, and it often works best that way. We take a whole-person approach and coordinate medication with therapy and, when helpful, Neurostar® TMS."}
         },
+        {"@type": "Question", "name": "Can a nurse practitioner prescribe psychiatric medication in Minnesota?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Minnesota law allows licensed advanced practice registered nurses, which includes psychiatric nurse practitioners, to diagnose and to prescribe medication, including controlled substances."}},
+        {"@type": "Question", "name": "How long do psychiatric medications take to work?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the medication. Antidepressants often take four to eight weeks, and sleep, appetite and concentration may improve before mood does. Do not stop or change a dose on your own, because stopping suddenly can cause withdrawal symptoms."}},
+        {"@type": "Question", "name": "What if I feel worse or have thoughts of suicide?", "acceptedAnswer": {"@type": "Answer", "text": "Call or text 988 at any time to reach the Suicide and Crisis Lifeline. If you or someone else is in immediate danger, call 911. Then let us know so we can review your treatment."}},
         {
           "@type": "Question",
           "name": "Do you accept insurance?",
@@ -52,8 +55,8 @@ $page_schema = '
 }
 </script>
 ';
-$page_title       = "Medication Management Providers Near Me | Monticello & MN Telehealth";
-$page_description = "Fast-access psychiatric medication management in Monticello, St. Cloud, Maple Grove & statewide MN Telehealth. Seen in 5–7 days—no hospital waitlist, insurance accepted.";
+$page_title       = "Psychiatric Medication Management in Monticello, MN";
+$page_description = "Medication management in Monticello, MN and by telehealth across Minnesota: evaluation, careful prescribing and check-ins with a board-certified PMHNP.";
 $hero_title       = 'Medication Management in<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-white/50">Monticello, MN.</span>';
 $hero_subtitle    = 'The right medication at the right dose can be life-changing. At Tranquil Minds, prescribing is a careful, ongoing partnership — precise, monitored, and built entirely around you.';
 $hero_badge       = 'Our Services · Medication Management';
@@ -82,6 +85,9 @@ $hero_cta2_link   = '#approach';
                     <h2 class="text-4xl md:text-5xl text-primary mb-6 leading-tight" style="font-family: 'Bauhaus Soft', cursive;">
                         Medication Management in Monticello, MN
                     </h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-4">
+                        Medication management means a qualified prescriber evaluates your symptoms, chooses a medication with you, then checks how it is working and adjusts it over time. At Tranquil Minds you see Roxanne DoBrava, a board-certified psychiatric nurse practitioner, in Monticello or by telehealth across Minnesota. New here? Read <a href="blog/how-to-prepare-for-first-psychiatry-appointment" class="text-accent underline underline-offset-4 hover:text-accent-light">how to prepare for your first appointment</a> and <a href="blog/psychiatric-nurse-practitioner-vs-psychiatrist" class="text-accent underline underline-offset-4 hover:text-accent-light">how a psychiatric nurse practitioner differs from a psychiatrist</a>.
+                    </p>
                     <p class="text-gray-600 text-lg leading-relaxed mb-4">
                         Medication management is an ongoing, collaborative partnership — not a one-time script. It means carefully selecting the right medication, dialing in the dose, and monitoring how you respond over time.
                     </p>
@@ -341,6 +347,9 @@ $hero_cta2_link   = '#approach';
                         ['q' => 'Will I have to be on medication forever?', 'a' => 'Not necessarily. Some people benefit from short-term support, others from longer-term treatment. We’ll discuss your goals openly and revisit the plan regularly — medication is always a shared decision.'],
                         ['q' => 'What if I’ve had bad side effects in the past?', 'a' => 'Please tell us — that history is valuable. It helps us avoid what didn’t work and choose options more likely to suit you. We start carefully and monitor closely to keep you comfortable.'],
                         ['q' => 'Can medication be combined with therapy or TMS?', 'a' => 'Absolutely, and it often works best that way. We take a whole-person approach and coordinate medication with therapy and, when helpful, Neurostar® TMS.'],
+                        ['q' => 'Can a nurse practitioner prescribe psychiatric medication in Minnesota?', 'a' => 'Yes. Minnesota law allows licensed advanced practice registered nurses, which includes psychiatric nurse practitioners, to diagnose and to prescribe medication, including controlled substances.'],
+                        ['q' => 'How long do psychiatric medications take to work?', 'a' => 'It depends on the medication. Antidepressants often take four to eight weeks, and sleep, appetite and concentration may improve before mood does. Do not stop or change a dose on your own, because stopping suddenly can cause withdrawal symptoms.'],
+                        ['q' => 'What if I feel worse or have thoughts of suicide?', 'a' => 'Call or text 988 at any time to reach the Suicide and Crisis Lifeline. If you or someone else is in immediate danger, call 911. Then let us know so we can review your treatment.'],
                         ['q' => 'Do you accept insurance?', 'a' => 'We accept most major insurance plans. During your consultation, we’ll help you verify your specific benefits.'],
                     ];
                     foreach ($faqs as $f): ?>

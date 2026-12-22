@@ -863,3 +863,9 @@ footer {
 #mobile-menu-overlay details[open] > summary .acc-chevron {
   transform: rotate(180deg);
 }
+
+
+/* White header text stays readable if the 3D background cannot load. */
+#hero-canvas {
+  background: #502882;
+}

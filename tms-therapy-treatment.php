@@ -16,8 +16,8 @@ $hero_subtitle    = 'Neurostar® TMS is a non-drug, non-invasive TMS treatment i
 $hero_badge       = 'Our Services · TMS Therapy Monticello MN';
 $hero_cta1_text   = 'Book a Free Consultation';
 $hero_cta1_link   = '#contact';
-$hero_cta2_text   = 'How It Works';
-$hero_cta2_link   = '#how';
+$hero_cta2_text   = 'Call 612-429-8280';
+$hero_cta2_link   = 'tel:+16124298280';
 
 $form_action = 'https://app.formester.com/forms/feAVzuh2X/submissions';
 $hide_nav    = true; // Ad landing page — no site navigation
